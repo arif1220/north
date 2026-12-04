@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="100%" height="100%">
+  <!-- North Haven Official Logo -->
+  <g fill="currentColor">
+    <!-- North Star / Compass Star -->
+    <path d="M780,65 L788,110 L833,118 L788,126 L780,171 L772,126 L727,118 L772,110 Z" />
+
+    <!-- Polar Bear Silhouette & Base Ice Mound -->
+    <!-- Curved Base Contour -->
+    <path d="M 50,370 C 120,300 200,230 310,180 C 420,130 550,115 670,150 C 750,173 830,220 900,280 C 950,323 980,360 990,370 C 960,395 900,420 810,435 C 700,453 520,455 350,430 C 210,410 90,390 50,370 Z M 250,246 C 210,280 180,310 160,335 C 230,345 350,365 520,380 C 680,394 800,392 880,370 C 800,330 730,280 680,240 C 600,225 500,215 390,225 C 330,230 280,238 250,246 Z" />
+    
+    <!-- Bear Body Detail -->
+    <path d="M 430,110 C 510,110 590,125 660,155 C 700,172 735,200 750,230 C 755,240 758,255 750,265 C 740,278 720,285 695,288 C 670,291 640,290 610,288 C 550,284 505,270 490,250 C 475,230 460,210 420,195 C 390,183 350,190 320,210 C 290,230 270,260 250,285 C 230,310 200,325 170,330 C 200,290 230,250 270,200 C 310,150 365,110 430,110 Z" />
+
+    <!-- Bear Head & Ears -->
+    <path d="M 680,210 C 700,180 720,170 740,175 C 750,177 758,185 760,195 C 762,205 755,215 745,220 C 730,227 710,230 690,225 C 680,222 675,215 680,210 Z" />
+    <path d="M 740,210 C 760,195 780,195 800,205 C 820,215 845,235 850,255 C 855,275 845,295 825,305 C 800,317 760,312 730,295 C 700,278 690,250 710,230 C 720,220 730,215 740,210 Z" />
+
+    <!-- Bear Front & Back Paws -->
+    <path d="M 680,285 C 695,285 710,295 710,310 C 710,325 690,335 670,335 C 650,335 635,325 635,310 C 635,295 655,285 680,285 Z" />
+    <path d="M 215,295 C 230,295 240,305 240,318 C 240,330 225,338 205,338 C 185,338 175,328 175,315 C 175,302 192,295 215,295 Z" />
+
+    <!-- Wordmark "NORTH HAVEN" -->
+    <text x="500" y="505" font-family="'Cinzel', 'Playfair Display', 'Times New Roman', serif" font-size="82" font-weight="800" letter-spacing="14" text-anchor="middle">NORTH HAVEN</text>
+
+    <!-- Tagline "Dream in Luxury, Sleep in Comfort." -->
+    <text x="500" y="575" font-family="'Playfair Display', 'Georgia', 'Times New Roman', serif" font-size="44" font-style="italic" font-weight="500" letter-spacing="2" text-anchor="middle">Dream in Luxury, Sleep in Comfort.</text>
+  </g>
+</svg>

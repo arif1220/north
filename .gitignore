@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+api/config.local.php
+data/store.json
+data/admin_auth.json
+public/uploads/*
+!public/uploads/.htaccess

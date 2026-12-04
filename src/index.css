@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+:root {
+  --nh-primary: #2F2D2A;
+  --nh-accent: #B4925A;
+  --nh-bg: #FAF8F4;
+  --nh-surface: #FFFFFF;
+  --nh-surface-muted: #F3EFE8;
+  --nh-text: #2F2D2A;
+  --nh-btn-bg: #B4925A;
+  --nh-btn-text: #FFFFFF;
+  --nh-radius: 6px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--nh-bg);
+  color: var(--nh-text);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

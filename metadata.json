@@ -1,0 +1,6 @@
+{
+  "name": "North Haven Furniture",
+  "description": "North Haven Luxury Furniture Showroom & AI Product Concierge modeled after Royal Rest",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
