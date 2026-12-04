@@ -1,7 +1,7 @@
+import 'dotenv/config';
 import express from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
-import { createServer as createViteServer } from 'vite';
 import { createApiRouter } from './server/routes/api.js';
 import { closeDatabase } from './server/db.js';
 
@@ -30,13 +30,20 @@ async function startServer() {
   app.use(express.static(path.resolve(process.cwd(), 'public')));
   app.use('/uploads', express.static(uploadsDir));
 
-  if (process.env.NODE_ENV === 'production') {
-    const distPath = path.resolve(process.cwd(), 'dist');
+  const distPath = path.resolve(process.cwd(), 'dist');
+  const runningCompiledEntry = import.meta.url.endsWith('/server.js') || import.meta.url.endsWith('\\server.js');
+  const isProd = process.env.NODE_ENV === 'production' || (runningCompiledEntry && fs.existsSync(distPath));
+
+  if (isProd) {
     app.use(express.static(distPath));
-    app.get('*all', (_req, res) => {
+    app.get('*', (req, res, next) => {
+      if (req.path === '/api' || req.path.startsWith('/api/')) {
+        return next();
+      }
       res.sendFile(path.join(distPath, 'index.html'));
     });
   } else {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true, hmr: false },
       appType: 'spa'

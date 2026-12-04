@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useCMS } from '../../context/CMSContext';
+import { BrandLogo } from '../../components/BrandLogo';
 import { ShieldCheck, Lock, User, AlertCircle, KeyRound, CheckCircle2 } from 'lucide-react';
 
 export const AdminLogin: React.FC = () => {
@@ -74,11 +75,18 @@ export const AdminLogin: React.FC = () => {
     <div className="min-h-[78vh] flex items-center justify-center px-4 py-12 font-sans bg-[#FAF8F4]/85">
       <div className="bg-white p-8 sm:p-10 border border-[#EAE3D7] rounded-xl shadow-[0_16px_40px_rgba(47,45,42,0.08)] max-w-md w-full space-y-6">
         <div className="text-center space-y-2.5">
-          <div className="w-12 h-12 bg-[#2F2D2A] text-[#C5A46D] rounded-full flex items-center justify-center mx-auto shadow-sm">
-            {needsSetup ? <KeyRound className="w-6 h-6" /> : <ShieldCheck className="w-6 h-6" />}
+          <div className="flex justify-center">
+            {needsSetup ? (
+              <div className="w-12 h-12 bg-[#2F2D2A] text-[#C5A46D] rounded-full flex items-center justify-center shadow-sm">
+                <KeyRound className="w-6 h-6" />
+              </div>
+            ) : (
+              <BrandLogo compact align="center" />
+            )}
           </div>
-          <h1 className="font-serif text-2xl font-bold uppercase text-[#2F2D2A] tracking-wider">
-            {needsSetup ? 'SET ADMIN PASSWORD' : 'NORTH HAVEN CMS'}
+          <h1 className="font-serif text-xl font-bold uppercase text-[#2F2D2A] tracking-wider flex items-center justify-center gap-2">
+            {!needsSetup && <ShieldCheck className="w-4 h-4 text-[#B4925A]" />}
+            <span>{needsSetup ? 'SET ADMIN PASSWORD' : 'NORTH HAVEN CMS'}</span>
           </h1>
           <p className="text-xs text-[#7A7165]">
             {needsSetup

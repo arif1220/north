@@ -1580,7 +1580,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
     showAnnouncement: true,
     logoText: 'NORTH HAVEN',
     logoSubtext: 'Dream in Luxury, Sleep in Comfort.',
-    logoImageUrl: '',
+    logoImageUrl: '/assets/aistudio/image_59b37dc8.png',
     phoneNumber: '1.800.555.1234',
     whatsAppNumber: '+14389857452',
     enableSearch: true,
@@ -1630,7 +1630,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   },
   footer: {
     logoText: 'NORTH HAVEN',
-    logoImageUrl: '',
+    logoImageUrl: '/assets/aistudio/image_59b37dc8.png',
     aboutText: 'Luxury furniture and mattresses designed for better living.',
     address: '120 Norfinch Dr, North York, ON M3N, Canada',
     phone: '1.800.555.1234',

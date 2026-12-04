@@ -1,4 +1,6 @@
-import React from 'react';
+import React, { useState } from 'react';
+
+export const DEFAULT_BRAND_LOGO_URL = '/assets/aistudio/image_59b37dc8.png';
 
 interface BrandLogoProps {
   brandName?: string;
@@ -15,12 +17,21 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
   compact = false,
   align = 'left'
 }) => {
-  if (logoImageUrl && logoImageUrl.trim() !== '') {
+  const [imgError, setImgError] = useState(false);
+  const resolvedLogoUrl =
+    logoImageUrl && logoImageUrl.trim() !== ''
+      ? logoImageUrl.trim()
+      : DEFAULT_BRAND_LOGO_URL;
+
+  if (!imgError && resolvedLogoUrl) {
     return (
       <img
-        src={logoImageUrl}
-        alt={brandName}
-        className={`${compact ? 'h-11' : 'h-14 sm:h-16'} w-auto object-contain`}
+        src={resolvedLogoUrl}
+        alt={tagline ? `${brandName} — ${tagline}` : brandName}
+        onError={() => setImgError(true)}
+        className={`${
+          compact ? 'h-12 sm:h-[58px]' : 'h-16 sm:h-20'
+        } w-auto object-contain mix-blend-multiply select-none`}
       />
     );
   }
