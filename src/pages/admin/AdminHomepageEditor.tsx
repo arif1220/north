@@ -80,12 +80,12 @@ export const AdminHomepageEditor: React.FC = () => {
 
   return (
     <div className="space-y-6 font-sans">
-      <div className="bg-white p-4 border border-stone-200 rounded-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div className="bg-white p-4 border border-[#EAE3D7] rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h2 className="font-serif text-xl font-bold uppercase text-stone-900">
+          <h2 className="font-serif text-xl font-bold uppercase text-[#2F2D2A]">
             HOMEPAGE SECTION MANAGER
           </h2>
-          <p className="text-xs text-stone-500 mt-0.5">
+          <p className="text-xs text-[#7A7165] mt-0.5">
             Drag and drop or use arrows to reorder homepage sections, toggle visibility, and customize headings, CTAs, and imagery.
           </p>
         </div>
@@ -94,7 +94,7 @@ export const AdminHomepageEditor: React.FC = () => {
           type="button"
           onClick={handleSave}
           disabled={saving}
-          className="bg-[#1a1d20] hover:bg-[#c5a880] hover:text-stone-950 text-white font-bold px-6 py-2.5 text-xs tracking-wider uppercase flex items-center gap-2 rounded-xs shadow-2xs cursor-pointer disabled:opacity-50"
+          className="bg-[#2F2D2A] hover:bg-[#B4925A] hover:text-white text-white font-bold px-6 py-2.5 text-xs tracking-wider uppercase flex items-center gap-2 rounded-lg shadow-2xs cursor-pointer disabled:opacity-50"
         >
           {saved ? <Check className="w-4 h-4 text-emerald-400" /> : <Save className="w-4 h-4" />}
           <span>{saving ? 'SAVING...' : saved ? 'SECTIONS SAVED!' : 'SAVE HOMEPAGE ORDER'}</span>
@@ -102,7 +102,7 @@ export const AdminHomepageEditor: React.FC = () => {
       </div>
 
       {errorMsg && (
-        <div className="bg-rose-50 border border-rose-200 text-rose-800 text-xs p-3 rounded-xs flex items-center gap-2">
+        <div className="bg-rose-50 border border-rose-200 text-rose-800 text-xs p-3 rounded-lg flex items-center gap-2">
           <AlertCircle className="w-4 h-4 text-rose-600 shrink-0" />
           <span>{errorMsg}</span>
         </div>
@@ -116,15 +116,15 @@ export const AdminHomepageEditor: React.FC = () => {
             onDragStart={(e) => handleDragStart(e, index)}
             onDragOver={handleDragOver}
             onDrop={(e) => handleDrop(e, index)}
-            className={`bg-white border rounded-sm p-5 space-y-4 transition-all shadow-2xs cursor-grab active:cursor-grabbing ${
-              sec.enabled ? 'border-stone-200 hover:border-amber-500' : 'border-stone-200 opacity-60 bg-stone-50'
-            } ${draggedIndex === index ? 'ring-2 ring-amber-500 opacity-40' : ''}`}
+            className={`bg-white border rounded-xl p-5 space-y-4 transition-all shadow-2xs cursor-grab active:cursor-grabbing ${
+              sec.enabled ? 'border-[#EAE3D7] hover:border-[#B4925A]' : 'border-[#EAE3D7] opacity-60 bg-[#FAF8F4]'
+            } ${draggedIndex === index ? 'ring-2 ring-[#B4925A] opacity-40' : ''}`}
           >
-            <div className="flex items-center justify-between border-b border-stone-100 pb-3">
+            <div className="flex items-center justify-between border-b border-[#F3EFE8] pb-3">
               <div className="flex items-center gap-3">
-                <GripVertical className="w-4 h-4 text-stone-400 cursor-grab" />
-                <span className="font-mono text-xs font-bold text-stone-400">#{index + 1}</span>
-                <h3 className="font-serif text-sm font-bold uppercase text-stone-900">
+                <GripVertical className="w-4 h-4 text-[#9B9183] cursor-grab" />
+                <span className="font-mono text-xs font-bold text-[#9B9183]">#{index + 1}</span>
+                <h3 className="font-serif text-sm font-bold uppercase text-[#2F2D2A]">
                   {sec.type.replace(/_/g, ' ')} SECTION
                 </h3>
               </div>
@@ -133,8 +133,8 @@ export const AdminHomepageEditor: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => handleToggleEnable(sec.id)}
-                  className={`flex items-center gap-1 text-xs font-bold px-3 py-1 rounded-xs transition-colors cursor-pointer ${
-                    sec.enabled ? 'bg-emerald-100 text-emerald-800' : 'bg-stone-200 text-stone-700'
+                  className={`flex items-center gap-1 text-xs font-bold px-3 py-1 rounded-lg transition-colors cursor-pointer ${
+                    sec.enabled ? 'bg-emerald-100 text-emerald-800' : 'bg-[#EAE3D7] text-[#5C554C]'
                   }`}
                 >
                   {sec.enabled ? <Eye className="w-3.5 h-3.5" /> : <EyeOff className="w-3.5 h-3.5" />}
@@ -145,7 +145,7 @@ export const AdminHomepageEditor: React.FC = () => {
                   type="button"
                   disabled={index === 0}
                   onClick={() => handleMove(index, 'up')}
-                  className="p-1.5 bg-stone-100 hover:bg-stone-200 text-stone-800 rounded-xs disabled:opacity-30 cursor-pointer"
+                  className="p-1.5 bg-[#F3EFE8] hover:bg-[#EAE3D7] text-[#2F2D2A] rounded-lg disabled:opacity-30 cursor-pointer"
                   title="Move Up"
                 >
                   <ArrowUp className="w-3.5 h-3.5" />
@@ -155,7 +155,7 @@ export const AdminHomepageEditor: React.FC = () => {
                   type="button"
                   disabled={index === localSections.length - 1}
                   onClick={() => handleMove(index, 'down')}
-                  className="p-1.5 bg-stone-100 hover:bg-stone-200 text-stone-800 rounded-xs disabled:opacity-30 cursor-pointer"
+                  className="p-1.5 bg-[#F3EFE8] hover:bg-[#EAE3D7] text-[#2F2D2A] rounded-lg disabled:opacity-30 cursor-pointer"
                   title="Move Down"
                 >
                   <ArrowDown className="w-3.5 h-3.5" />
@@ -165,33 +165,33 @@ export const AdminHomepageEditor: React.FC = () => {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
               <div className="space-y-1">
-                <label className="font-bold text-stone-700 uppercase">Section Heading Title</label>
+                <label className="font-bold text-[#5C554C] uppercase">Section Heading Title</label>
                 <input
                   type="text"
                   value={sec.title || ''}
                   onChange={(e) => handleChangeField(sec.id, 'title', e.target.value)}
-                  className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900 font-medium"
+                  className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-medium"
                 />
               </div>
 
               <div className="space-y-1">
-                <label className="font-bold text-stone-700 uppercase">Subtitle / Lead Line</label>
+                <label className="font-bold text-[#5C554C] uppercase">Subtitle / Lead Line</label>
                 <input
                   type="text"
                   value={sec.subtitle || ''}
                   onChange={(e) => handleChangeField(sec.id, 'subtitle', e.target.value)}
-                  className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900"
+                  className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
                 />
               </div>
 
               {(sec.type === 'hero' || sec.type === 'showroom_banner' || sec.type === 'ai_concierge_banner' || sec.type === 'custom_text' || sec.type === 'promo_split' || sec.type === 'promo_banner') && (
                 <div className="sm:col-span-2 space-y-1">
-                  <label className="font-bold text-stone-700 uppercase">Section Copy / Body</label>
+                  <label className="font-bold text-[#5C554C] uppercase">Section Copy / Body</label>
                   <textarea
                     rows={2}
                     value={sec.content || ''}
                     onChange={(e) => handleChangeField(sec.id, 'content', e.target.value)}
-                    className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900"
+                    className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
                   />
                 </div>
               )}
@@ -199,18 +199,18 @@ export const AdminHomepageEditor: React.FC = () => {
               {(sec.type === 'hero' || sec.type === 'showroom_banner' || sec.type === 'promo_split' || sec.type === 'promo_banner') && (
                 <>
                   <div className="space-y-1">
-                    <label className="font-bold text-stone-700 uppercase">Banner Image URL</label>
+                    <label className="font-bold text-[#5C554C] uppercase">Banner Image URL</label>
                     <div className="flex gap-2">
                       <input
                         type="text"
                         value={sec.image || ''}
                         onChange={(e) => handleChangeField(sec.id, 'image', e.target.value)}
-                        className="flex-1 bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900 font-mono"
+                        className="flex-1 bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
                       />
                       <button
                         type="button"
                         onClick={() => setMediaTargetId(sec.id)}
-                        className="px-3 py-1.5 bg-amber-700 hover:bg-amber-800 text-white rounded-xs font-bold flex items-center gap-1 cursor-pointer"
+                        className="px-3 py-1.5 bg-[#B4925A] hover:bg-[#9E7F4B] text-white rounded-lg font-bold flex items-center gap-1 cursor-pointer"
                       >
                         <ImageIcon className="w-3.5 h-3.5" /> Library
                       </button>
@@ -218,21 +218,21 @@ export const AdminHomepageEditor: React.FC = () => {
                   </div>
                   <div className="grid grid-cols-2 gap-2">
                     <div className="space-y-1">
-                      <label className="font-bold text-stone-700 uppercase">Button Label</label>
+                      <label className="font-bold text-[#5C554C] uppercase">Button Label</label>
                       <input
                         type="text"
                         value={sec.buttonText || ''}
                         onChange={(e) => handleChangeField(sec.id, 'buttonText', e.target.value)}
-                        className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900"
+                        className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
                       />
                     </div>
                     <div className="space-y-1">
-                      <label className="font-bold text-stone-700 uppercase">Button URL</label>
+                      <label className="font-bold text-[#5C554C] uppercase">Button URL</label>
                       <input
                         type="text"
                         value={sec.buttonUrl || ''}
                         onChange={(e) => handleChangeField(sec.id, 'buttonUrl', e.target.value)}
-                        className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900 font-mono"
+                        className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
                       />
                     </div>
                   </div>

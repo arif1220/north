@@ -59,7 +59,6 @@ function blockTypeToSectionType(block: PageBlock): HomepageSection['type'] {
 export const AdminVisualBuilder: React.FC = () => {
   const { pages, savePage, deletePage, products, categories, sections, updateSections } = useCMS();
 
-  // Active Page Selection
   const [selectedPageId, setSelectedPageId] = useState<string>('homepage');
   const [isCreateModalOpen, setIsCreateModalOpen] = useState<boolean>(false);
   const [confirmDeletePage, setConfirmDeletePage] = useState<boolean>(false);
@@ -75,27 +74,15 @@ export const AdminVisualBuilder: React.FC = () => {
     updatedAt: new Date().toISOString()
   });
 
-  // History for Undo / Redo
   const [history, setHistory] = useState<PageBlock[][]>([]);
   const [historyIndex, setHistoryIndex] = useState<number>(-1);
-
-  // Selected Block for Editing in Right Panel
   const [selectedBlockId, setSelectedBlockId] = useState<string | null>(null);
-
-  // Dragging State
   const [draggedBlockIndex, setDraggedBlockIndex] = useState<number | null>(null);
   const [dragOverIndex, setDragOverIndex] = useState<number | null>(null);
-
-  // Media Picker Modal
   const [isMediaOpen, setIsMediaOpen] = useState<boolean>(false);
-
-  // Status Notification
   const [saveStatus, setSaveStatus] = useState<string>('');
-
-  // Viewport mode: Desktop / Mobile preview
   const [viewMode, setViewMode] = useState<'desktop' | 'mobile'>('desktop');
 
-  // Load active page blocks
   useEffect(() => {
     setConfirmDeletePage(false);
     if (selectedPageId === 'homepage') {
@@ -162,7 +149,6 @@ export const AdminVisualBuilder: React.FC = () => {
     }
   };
 
-  // Block palette definition
   const paletteElements = [
     { type: 'heading', label: 'Heading', icon: Heading },
     { type: 'text', label: 'Text Paragraph', icon: Type },
@@ -205,7 +191,6 @@ export const AdminVisualBuilder: React.FC = () => {
     setSelectedBlockId(newBlock.id);
   };
 
-  // Reordering via HTML5 Drag and Drop
   const handleDragStart = (e: React.DragEvent, index: number) => {
     setDraggedBlockIndex(index);
     e.dataTransfer.effectAllowed = 'move';
@@ -289,7 +274,6 @@ export const AdminVisualBuilder: React.FC = () => {
     });
   };
 
-  // Save Draft
   const handleSaveDraft = async () => {
     try {
       setSaveStatus('Saving draft...');
@@ -310,7 +294,6 @@ export const AdminVisualBuilder: React.FC = () => {
     }
   };
 
-  // Publish
   const handlePublish = async () => {
     try {
       setSaveStatus('Publishing live...');
@@ -376,20 +359,19 @@ export const AdminVisualBuilder: React.FC = () => {
   const selectedBlock = (activePage.draftBlocks || []).find(b => b.id === selectedBlockId);
 
   return (
-    <div className="flex flex-col h-[calc(100vh-120px)] bg-slate-900 text-slate-100 rounded-xl overflow-hidden shadow-2xl border border-slate-800">
+    <div className="flex flex-col h-[calc(100vh-140px)] bg-white text-[#2F2D2A] rounded-xl overflow-hidden shadow-xs border border-[#EAE3D7]">
       {/* Top Builder Control Bar */}
-      <div className="bg-slate-950 px-6 py-3 border-b border-slate-800 flex flex-wrap items-center justify-between gap-4">
+      <div className="bg-[#FAF8F4] px-5 py-3 border-b border-[#EAE3D7] flex flex-wrap items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-3">
           <div className="flex items-center gap-2">
-            <Layout className="text-amber-500" size={20} />
-            <span className="font-serif font-bold text-base text-amber-100">Visual Page Builder</span>
+            <Layout className="text-[#B4925A]" size={20} />
+            <span className="font-serif font-bold text-base text-[#2F2D2A]">Visual Page Builder</span>
           </div>
 
-          {/* Page Selector */}
           <select
             value={selectedPageId}
             onChange={(e) => setSelectedPageId(e.target.value)}
-            className="bg-slate-800 text-xs text-slate-200 border border-slate-700 rounded-lg px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-amber-500"
+            className="bg-white text-xs text-[#2F2D2A] border border-[#E5DDD0] rounded-lg px-3 py-1.5 focus:outline-none focus:ring-2 focus:ring-[#B4925A]/30"
           >
             <option value="homepage">Homepage Canvas</option>
             {pages.map(p => (
@@ -400,9 +382,9 @@ export const AdminVisualBuilder: React.FC = () => {
           <button
             type="button"
             onClick={() => setIsCreateModalOpen(true)}
-            className="px-2.5 py-1.5 bg-amber-600/20 hover:bg-amber-600/30 text-amber-400 border border-amber-500/40 text-xs font-semibold rounded-lg flex items-center gap-1 transition-colors cursor-pointer"
+            className="px-3 py-1.5 bg-[#F3EFE8] hover:bg-[#EAE3D7] text-[#2F2D2A] border border-[#E5DDD0] text-xs font-semibold rounded-lg flex items-center gap-1 transition-colors cursor-pointer"
           >
-            <Plus size={14} /> New Page
+            <Plus size={14} className="text-[#B4925A]" /> New Page
           </button>
 
           {selectedPageId !== 'homepage' && (
@@ -418,7 +400,7 @@ export const AdminVisualBuilder: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => setConfirmDeletePage(false)}
-                  className="px-2.5 py-1.5 bg-slate-800 text-slate-300 text-xs font-semibold rounded-lg cursor-pointer"
+                  className="px-2.5 py-1.5 bg-[#F3EFE8] text-[#5C554C] text-xs font-semibold rounded-lg cursor-pointer"
                 >
                   Cancel
                 </button>
@@ -427,7 +409,7 @@ export const AdminVisualBuilder: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setConfirmDeletePage(true)}
-                className="px-2.5 py-1.5 bg-red-950/40 hover:bg-red-900/50 text-red-400 border border-red-800/50 text-xs font-semibold rounded-lg flex items-center gap-1 transition-colors cursor-pointer"
+                className="px-2.5 py-1.5 bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 text-xs font-semibold rounded-lg flex items-center gap-1 transition-colors cursor-pointer"
                 title="Delete current page"
               >
                 <Trash2 size={14} /> Delete Page
@@ -442,28 +424,30 @@ export const AdminVisualBuilder: React.FC = () => {
             type="button"
             onClick={handleUndo}
             disabled={historyIndex <= 0}
-            className="p-2 bg-slate-800 hover:bg-slate-700 disabled:opacity-30 rounded-lg text-slate-300 transition-colors cursor-pointer"
+            className="p-2 bg-white hover:bg-[#F3EFE8] border border-[#E5DDD0] disabled:opacity-35 rounded-lg text-[#5C554C] transition-colors cursor-pointer"
             title="Undo"
           >
-            <Undo size={16} />
+            <Undo size={15} />
           </button>
           <button
             type="button"
             onClick={handleRedo}
             disabled={historyIndex >= history.length - 1}
-            className="p-2 bg-slate-800 hover:bg-slate-700 disabled:opacity-30 rounded-lg text-slate-300 transition-colors cursor-pointer"
+            className="p-2 bg-white hover:bg-[#F3EFE8] border border-[#E5DDD0] disabled:opacity-35 rounded-lg text-[#5C554C] transition-colors cursor-pointer"
             title="Redo"
           >
-            <Redo size={16} />
+            <Redo size={15} />
           </button>
 
-          <div className="h-5 w-px bg-slate-800 mx-2" />
+          <div className="h-5 w-px bg-[#E5DDD0] mx-1.5" />
 
           <button
             type="button"
             onClick={() => setViewMode('desktop')}
-            className={`p-2 rounded-lg text-xs font-medium flex items-center gap-1 transition-colors cursor-pointer ${
-              viewMode === 'desktop' ? 'bg-amber-600 text-white' : 'bg-slate-800 text-slate-400 hover:bg-slate-700'
+            className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition-colors cursor-pointer ${
+              viewMode === 'desktop'
+                ? 'bg-[#2F2D2A] text-white'
+                : 'bg-white text-[#5C554C] border border-[#E5DDD0] hover:bg-[#F3EFE8]'
             }`}
           >
             <Monitor size={14} /> Desktop
@@ -471,8 +455,10 @@ export const AdminVisualBuilder: React.FC = () => {
           <button
             type="button"
             onClick={() => setViewMode('mobile')}
-            className={`p-2 rounded-lg text-xs font-medium flex items-center gap-1 transition-colors cursor-pointer ${
-              viewMode === 'mobile' ? 'bg-amber-600 text-white' : 'bg-slate-800 text-slate-400 hover:bg-slate-700'
+            className={`px-2.5 py-1.5 rounded-lg text-xs font-semibold flex items-center gap-1 transition-colors cursor-pointer ${
+              viewMode === 'mobile'
+                ? 'bg-[#2F2D2A] text-white'
+                : 'bg-white text-[#5C554C] border border-[#E5DDD0] hover:bg-[#F3EFE8]'
             }`}
           >
             <Smartphone size={14} /> Mobile
@@ -482,19 +468,19 @@ export const AdminVisualBuilder: React.FC = () => {
         {/* Save & Publish Actions */}
         <div className="flex items-center gap-3">
           {saveStatus && (
-            <span className="text-xs font-mono text-amber-400">{saveStatus}</span>
+            <span className="text-xs font-mono text-[#8C6D3F]">{saveStatus}</span>
           )}
           <button
             type="button"
             onClick={handleSaveDraft}
-            className="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold rounded-lg flex items-center gap-2 transition-colors border border-slate-700 cursor-pointer"
+            className="px-4 py-2 bg-white hover:bg-[#F3EFE8] text-[#2F2D2A] text-xs font-semibold rounded-lg flex items-center gap-2 transition-colors border border-[#E5DDD0] cursor-pointer"
           >
-            <Save size={14} /> Save Draft
+            <Save size={14} className="text-[#7A7165]" /> Save Draft
           </button>
           <button
             type="button"
             onClick={handlePublish}
-            className="px-5 py-2 bg-amber-600 hover:bg-amber-500 text-white text-xs font-bold rounded-lg flex items-center gap-2 transition-colors shadow-md shadow-amber-600/20 cursor-pointer"
+            className="px-5 py-2 bg-[#B4925A] hover:bg-[#9E7F4B] text-white text-xs font-bold rounded-lg flex items-center gap-2 transition-colors shadow-xs cursor-pointer"
           >
             <Send size={14} /> Publish Live
           </button>
@@ -504,8 +490,8 @@ export const AdminVisualBuilder: React.FC = () => {
       {/* Main Builder Workspace */}
       <div className="flex flex-1 overflow-hidden">
         {/* Left Sidebar: Element Palette */}
-        <div className="w-64 bg-slate-950 border-r border-slate-800 p-4 flex flex-col gap-4 overflow-y-auto shrink-0">
-          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400">Add Page Element</h3>
+        <div className="w-64 bg-[#FAF8F4] border-r border-[#EAE3D7] p-4 flex flex-col gap-3.5 overflow-y-auto shrink-0">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-[#7A7165]">Add Page Element</h3>
           <div className="grid grid-cols-1 gap-2">
             {paletteElements.map((el) => {
               const Icon = el.icon;
@@ -514,14 +500,14 @@ export const AdminVisualBuilder: React.FC = () => {
                   key={el.type}
                   type="button"
                   onClick={() => handleAddBlock(el.type as PageBlock['type'])}
-                  className="flex items-center gap-3 p-2.5 bg-slate-900 hover:bg-slate-800 border border-slate-800 hover:border-amber-500/50 rounded-xl text-left transition-all group cursor-pointer"
+                  className="flex items-center gap-3 p-2.5 bg-white hover:bg-[#F3EFE8] border border-[#EAE3D7] hover:border-[#B4925A] rounded-xl text-left transition-all group cursor-pointer"
                 >
-                  <div className="p-2 bg-slate-800 group-hover:bg-amber-600/20 text-slate-300 group-hover:text-amber-400 rounded-lg transition-colors">
+                  <div className="p-2 bg-[#F3EFE8] group-hover:bg-[#B4925A]/15 text-[#5C554C] group-hover:text-[#9E7F4B] rounded-lg transition-colors">
                     <Icon size={16} />
                   </div>
                   <div>
-                    <p className="text-xs font-medium text-slate-200 group-hover:text-amber-300">{el.label}</p>
-                    <p className="text-[10px] text-slate-500">Click to insert</p>
+                    <p className="text-xs font-semibold text-[#2F2D2A]">{el.label}</p>
+                    <p className="text-[10px] text-[#7A7165]">Click to insert</p>
                   </div>
                 </button>
               );
@@ -530,25 +516,25 @@ export const AdminVisualBuilder: React.FC = () => {
         </div>
 
         {/* Center Live Visual Canvas */}
-        <div className="flex-1 bg-slate-950/80 overflow-y-auto p-6 flex justify-center">
+        <div className="flex-1 bg-[#F3EFE8]/75 overflow-y-auto p-6 flex justify-center">
           <div
-            className={`transition-all duration-300 bg-white text-slate-900 rounded-2xl shadow-2xl min-h-full border border-slate-800 overflow-hidden ${
+            className={`transition-all duration-300 bg-white text-[#2F2D2A] rounded-xl shadow-md min-h-full border border-[#EAE3D7] overflow-hidden ${
               viewMode === 'mobile' ? 'w-[375px]' : 'w-full max-w-5xl'
             }`}
           >
             {/* Canvas Header Bar */}
-            <div className="bg-slate-100 border-b border-slate-200 px-4 py-2 flex items-center justify-between text-xs text-slate-500 font-mono">
+            <div className="bg-[#FAF8F4] border-b border-[#EAE3D7] px-4 py-2 flex items-center justify-between text-xs text-[#7A7165] font-mono">
               <span>Canvas: {activePage.title}</span>
-              <span>{(activePage.draftBlocks || []).length} Blocks</span>
+              <span className="tabular-nums">{(activePage.draftBlocks || []).length} Blocks</span>
             </div>
 
             {/* Canvas Rendered Blocks */}
-            <div className="divide-y divide-slate-100">
+            <div className="divide-y divide-[#F3EFE8]">
               {(activePage.draftBlocks || []).length === 0 ? (
                 <div className="py-20 text-center">
-                  <Plus className="mx-auto text-slate-300 mb-3" size={40} />
-                  <p className="text-sm font-semibold text-slate-600">Canvas is empty</p>
-                  <p className="text-xs text-slate-400 mt-1">Click an element on the left panel to start building</p>
+                  <Plus className="mx-auto text-[#C7BEB2] mb-3" size={40} />
+                  <p className="text-sm font-semibold text-[#5C554C]">Canvas is empty</p>
+                  <p className="text-xs text-[#7A7165] mt-1">Click an element on the left panel to start building</p>
                 </div>
               ) : (
                 (activePage.draftBlocks || []).map((block, index) => {
@@ -564,15 +550,15 @@ export const AdminVisualBuilder: React.FC = () => {
                       onDrop={(e) => handleDrop(e, index)}
                       onClick={() => setSelectedBlockId(block.id)}
                       className={`relative group transition-all ${
-                        isSelected ? 'ring-2 ring-amber-500 bg-amber-50/10' : 'hover:bg-slate-50/50'
-                      } ${isHovered ? 'border-t-4 border-amber-500' : ''} ${block.visible === false ? 'opacity-50' : ''}`}
+                        isSelected ? 'ring-2 ring-[#B4925A] bg-[#FAF8F4]/50' : 'hover:bg-[#FAF8F4]/60'
+                      } ${isHovered ? 'border-t-4 border-[#B4925A]' : ''} ${block.visible === false ? 'opacity-50' : ''}`}
                     >
                       {/* Floating Control Toolbar */}
-                      <div className="absolute top-2 right-2 z-30 opacity-0 group-hover:opacity-100 transition-opacity bg-slate-900 text-white rounded-lg p-1 shadow-lg flex items-center gap-1 border border-slate-700">
+                      <div className="absolute top-2 right-2 z-30 opacity-0 group-hover:opacity-100 transition-opacity bg-[#2F2D2A] text-white rounded-lg p-1 shadow-md flex items-center gap-1 border border-[#3F3B36]">
                         <button
                           type="button"
                           onClick={(e) => { e.stopPropagation(); handleMoveUp(index); }}
-                          className="p-1 hover:bg-slate-800 rounded text-slate-300 cursor-pointer"
+                          className="p-1 hover:bg-[#3F3B36] rounded text-[#EAE4DC] cursor-pointer"
                           title="Move Up"
                         >
                           <ChevronUp size={14} />
@@ -580,7 +566,7 @@ export const AdminVisualBuilder: React.FC = () => {
                         <button
                           type="button"
                           onClick={(e) => { e.stopPropagation(); handleMoveDown(index); }}
-                          className="p-1 hover:bg-slate-800 rounded text-slate-300 cursor-pointer"
+                          className="p-1 hover:bg-[#3F3B36] rounded text-[#EAE4DC] cursor-pointer"
                           title="Move Down"
                         >
                           <ChevronDown size={14} />
@@ -588,7 +574,7 @@ export const AdminVisualBuilder: React.FC = () => {
                         <button
                           type="button"
                           onClick={(e) => { e.stopPropagation(); handleDuplicate(block.id); }}
-                          className="p-1 hover:bg-slate-800 rounded text-slate-300 cursor-pointer"
+                          className="p-1 hover:bg-[#3F3B36] rounded text-[#EAE4DC] cursor-pointer"
                           title="Duplicate"
                         >
                           <Copy size={14} />
@@ -596,7 +582,7 @@ export const AdminVisualBuilder: React.FC = () => {
                         <button
                           type="button"
                           onClick={(e) => { e.stopPropagation(); handleDelete(block.id); }}
-                          className="p-1 hover:bg-rose-900/50 text-rose-400 rounded cursor-pointer"
+                          className="p-1 hover:bg-rose-900/50 text-rose-300 rounded cursor-pointer"
                           title="Delete"
                         >
                           <Trash2 size={14} />
@@ -606,13 +592,16 @@ export const AdminVisualBuilder: React.FC = () => {
                       {/* Visual Component Renderers */}
                       <div className="p-6">
                         {block.type === 'banner' && (
-                          <div className="relative rounded-2xl overflow-hidden bg-slate-900 text-white py-16 px-8 text-center bg-cover bg-center" style={{ backgroundImage: `url(${block.content.imageUrl || '/assets/images/hero_banner_living_1786538805572.jpg'})` }}>
-                            <div className="absolute inset-0 bg-slate-950/60 backdrop-blur-xs" />
+                          <div
+                            className="relative rounded-xl overflow-hidden bg-[#2F2D2A] text-white py-16 px-8 text-center bg-cover bg-center"
+                            style={{ backgroundImage: `url(${block.content.imageUrl || '/assets/images/hero_banner_living_1786538805572.jpg'})` }}
+                          >
+                            <div className="absolute inset-0 bg-[#2F2D2A]/60" />
                             <div className="relative z-10 max-w-2xl mx-auto space-y-4">
-                              <h2 className="font-serif text-3xl font-bold text-amber-100">{block.content.title}</h2>
-                              <p className="text-sm text-slate-200">{block.content.subtitle}</p>
+                              <h2 className="font-serif text-3xl font-bold text-[#FAF8F4]">{block.content.title}</h2>
+                              <p className="text-sm text-[#EAE4DC]">{block.content.subtitle}</p>
                               {block.content.buttonText && (
-                                <button type="button" className="px-6 py-2.5 bg-amber-600 text-white text-xs font-bold rounded-lg uppercase tracking-wider">
+                                <button type="button" className="px-6 py-2.5 bg-[#B4925A] text-white text-xs font-bold rounded-lg uppercase tracking-wider">
                                   {block.content.buttonText}
                                 </button>
                               )}
@@ -622,26 +611,26 @@ export const AdminVisualBuilder: React.FC = () => {
 
                         {block.type === 'heading' && (
                           <div className={`text-${block.style?.alignment || 'center'} space-y-2`}>
-                            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-slate-900">{block.content.title}</h2>
-                            {block.content.subtitle && <p className="text-sm text-slate-500">{block.content.subtitle}</p>}
+                            <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#2F2D2A]">{block.content.title}</h2>
+                            {block.content.subtitle && <p className="text-sm text-[#7A7165]">{block.content.subtitle}</p>}
                           </div>
                         )}
 
                         {block.type === 'text' && (
-                          <div className={`text-${block.style?.alignment || 'left'} text-sm text-slate-700 leading-relaxed max-w-3xl mx-auto`}>
+                          <div className={`text-${block.style?.alignment || 'left'} text-sm text-[#5C554C] leading-relaxed max-w-3xl mx-auto`}>
                             {block.content.body}
                           </div>
                         )}
 
                         {block.type === 'image' && (
                           <div className="flex justify-center">
-                            <img src={block.content.imageUrl} alt="Block" className="rounded-xl shadow-md max-h-80 object-cover" />
+                            <img src={block.content.imageUrl} alt="Block" className="rounded-xl shadow-sm max-h-80 object-cover" />
                           </div>
                         )}
 
                         {block.type === 'product_grid' && (
                           <div className="space-y-4">
-                            <h3 className="font-serif text-xl font-bold text-slate-900 text-center">{block.content.title}</h3>
+                            <h3 className="font-serif text-xl font-bold text-[#2F2D2A] text-center">{block.content.title}</h3>
                             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                               {products.slice(0, block.content.productCount || 4).map(p => (
                                 <ProductCard key={p.id} product={p} />
@@ -652,12 +641,12 @@ export const AdminVisualBuilder: React.FC = () => {
 
                         {block.type === 'category_grid' && (
                           <div className="space-y-4">
-                            <h3 className="font-serif text-xl font-bold text-slate-900 text-center">{block.content.title}</h3>
+                            <h3 className="font-serif text-xl font-bold text-[#2F2D2A] text-center">{block.content.title}</h3>
                             <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                               {categories.slice(0, 4).map(c => (
-                                <div key={c.id} className="relative rounded-xl overflow-hidden shadow-md group h-40">
+                                <div key={c.id} className="relative rounded-xl overflow-hidden shadow-xs group h-40">
                                   <img src={c.image} alt={c.name} className="w-full h-full object-cover" />
-                                  <div className="absolute inset-0 bg-slate-950/40 flex items-center justify-center p-2 text-center">
+                                  <div className="absolute inset-0 bg-[#2F2D2A]/45 flex items-center justify-center p-2 text-center">
                                     <span className="font-serif font-bold text-white text-sm">{c.name}</span>
                                   </div>
                                 </div>
@@ -671,36 +660,36 @@ export const AdminVisualBuilder: React.FC = () => {
                         )}
 
                         {block.type === 'ai_concierge' && (
-                          <div className="bg-slate-900 text-white rounded-2xl p-6 text-center space-y-3">
-                            <Sparkles className="mx-auto text-amber-400" size={28} />
+                          <div className="bg-[#2F2D2A] text-[#FAF8F4] rounded-xl p-6 text-center space-y-3">
+                            <Sparkles className="mx-auto text-[#C5A46D]" size={28} />
                             <h3 className="font-serif text-lg font-bold">{block.content.title || 'AI Furniture Concierge'}</h3>
-                            <p className="text-xs text-slate-300">{block.content.subtitle || 'Ask questions about custom sectionals, dining sets, and fabrics.'}</p>
+                            <p className="text-xs text-[#D3CABD]">{block.content.subtitle || 'Ask questions about custom sectionals, dining sets, and fabrics.'}</p>
                           </div>
                         )}
 
                         {block.type === 'button' && (
                           <div className={`text-${block.style?.alignment || 'center'}`}>
-                            <button type="button" className="px-6 py-2.5 bg-slate-900 text-white text-xs font-bold rounded-lg uppercase tracking-wider">
+                            <button type="button" className="px-6 py-2.5 bg-[#B4925A] text-white text-xs font-bold rounded-lg uppercase tracking-wider">
                               {block.content.buttonText || 'Click Here'}
                             </button>
                           </div>
                         )}
 
                         {block.type === 'spacer' && (
-                          <div className="py-6 text-center text-xs text-slate-400 font-mono border-y border-dashed border-slate-200">
+                          <div className="py-6 text-center text-xs text-[#7A7165] font-mono border-y border-dashed border-[#E5DDD0]">
                             Spacer Gap ({block.style?.paddingTop || '2rem'})
                           </div>
                         )}
 
                         {block.type === 'divider' && (
-                          <hr className="border-slate-200 my-4" />
+                          <hr className="border-[#EAE3D7] my-4" />
                         )}
 
                         {block.type === 'section' && (
-                          <div className="p-4 border border-dashed border-slate-300 rounded-xl text-center space-y-1">
-                            <h3 className="font-serif text-lg font-bold text-slate-900">{block.content.title}</h3>
-                            {block.content.subtitle && <p className="text-xs text-slate-600">{block.content.subtitle}</p>}
-                            {block.content.body && <p className="text-xs text-slate-500">{block.content.body}</p>}
+                          <div className="p-4 border border-dashed border-[#E5DDD0] bg-[#FAF8F4] rounded-xl text-center space-y-1">
+                            <h3 className="font-serif text-lg font-bold text-[#2F2D2A]">{block.content.title}</h3>
+                            {block.content.subtitle && <p className="text-xs text-[#5C554C]">{block.content.subtitle}</p>}
+                            {block.content.body && <p className="text-xs text-[#7A7165]">{block.content.body}</p>}
                           </div>
                         )}
                       </div>
@@ -713,24 +702,24 @@ export const AdminVisualBuilder: React.FC = () => {
         </div>
 
         {/* Right Sidebar: Selected Block Properties Editor */}
-        <div className="w-80 bg-slate-950 border-l border-slate-800 p-5 overflow-y-auto shrink-0">
-          <h3 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-4 flex items-center gap-2">
-            <Sliders size={16} /> Block Inspector
+        <div className="w-80 bg-[#FAF8F4] border-l border-[#EAE3D7] p-5 overflow-y-auto shrink-0">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-[#7A7165] mb-4 flex items-center gap-2">
+            <Sliders size={16} className="text-[#B4925A]" /> Block Inspector
           </h3>
 
           {selectedBlock ? (
             <div className="space-y-5 text-xs">
               <div>
-                <label className="text-slate-400 block mb-1">Block Type</label>
+                <label className="text-[#7A7165] block mb-1 font-semibold">Block Type</label>
                 <input
                   type="text"
                   disabled
                   value={selectedBlock.type.toUpperCase()}
-                  className="w-full bg-slate-900 border border-slate-800 text-amber-400 font-mono text-xs px-3 py-1.5 rounded-lg"
+                  className="w-full bg-[#F3EFE8] border border-[#E5DDD0] text-[#8C6D3F] font-mono text-xs px-3 py-1.5 rounded-lg"
                 />
               </div>
 
-              <label className="flex items-center gap-2 text-slate-200 font-medium cursor-pointer">
+              <label className="flex items-center gap-2 text-[#2F2D2A] font-medium cursor-pointer">
                 <input
                   type="checkbox"
                   checked={selectedBlock.visible !== false}
@@ -740,15 +729,14 @@ export const AdminVisualBuilder: React.FC = () => {
                     );
                     updateBlocksState(updated);
                   }}
-                  className="rounded accent-amber-600"
+                  className="rounded accent-[#B4925A]"
                 />
                 <span>Block Visible</span>
               </label>
 
-              {/* Title Input */}
               {selectedBlock.content.title !== undefined && (
                 <div>
-                  <label className="text-slate-300 font-medium block mb-1">Title</label>
+                  <label className="text-[#5C554C] font-semibold block mb-1">Title</label>
                   <input
                     type="text"
                     value={selectedBlock.content.title || ''}
@@ -758,15 +746,14 @@ export const AdminVisualBuilder: React.FC = () => {
                       );
                       updateBlocksState(updated);
                     }}
-                    className="w-full bg-slate-900 border border-slate-800 text-slate-200 px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                    className="w-full bg-white border border-[#E5DDD0] text-[#2F2D2A] px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#B4925A]/30"
                   />
                 </div>
               )}
 
-              {/* Subtitle Input */}
               {selectedBlock.content.subtitle !== undefined && (
                 <div>
-                  <label className="text-slate-300 font-medium block mb-1">Subtitle</label>
+                  <label className="text-[#5C554C] font-semibold block mb-1">Subtitle</label>
                   <input
                     type="text"
                     value={selectedBlock.content.subtitle || ''}
@@ -776,15 +763,14 @@ export const AdminVisualBuilder: React.FC = () => {
                       );
                       updateBlocksState(updated);
                     }}
-                    className="w-full bg-slate-900 border border-slate-800 text-slate-200 px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                    className="w-full bg-white border border-[#E5DDD0] text-[#2F2D2A] px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#B4925A]/30"
                   />
                 </div>
               )}
 
-              {/* Body Text Input */}
               {selectedBlock.content.body !== undefined && (
                 <div>
-                  <label className="text-slate-300 font-medium block mb-1">Body Text</label>
+                  <label className="text-[#5C554C] font-semibold block mb-1">Body Text</label>
                   <textarea
                     rows={4}
                     value={selectedBlock.content.body || ''}
@@ -794,15 +780,14 @@ export const AdminVisualBuilder: React.FC = () => {
                       );
                       updateBlocksState(updated);
                     }}
-                    className="w-full bg-slate-900 border border-slate-800 text-slate-200 px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                    className="w-full bg-white border border-[#E5DDD0] text-[#2F2D2A] px-3 py-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#B4925A]/30"
                   />
                 </div>
               )}
 
-              {/* Image Picker */}
               {selectedBlock.content.imageUrl !== undefined && (
                 <div>
-                  <label className="text-slate-300 font-medium block mb-1">Image URL</label>
+                  <label className="text-[#5C554C] font-semibold block mb-1">Image URL</label>
                   <div className="flex gap-2">
                     <input
                       type="text"
@@ -813,12 +798,12 @@ export const AdminVisualBuilder: React.FC = () => {
                         );
                         updateBlocksState(updated);
                       }}
-                      className="flex-1 bg-slate-900 border border-slate-800 text-slate-200 px-3 py-2 rounded-lg text-xs"
+                      className="flex-1 bg-white border border-[#E5DDD0] text-[#2F2D2A] px-3 py-2 rounded-lg text-xs"
                     />
                     <button
                       type="button"
                       onClick={() => setIsMediaOpen(true)}
-                      className="px-3 py-2 bg-amber-600 hover:bg-amber-500 text-white rounded-lg text-xs font-semibold cursor-pointer"
+                      className="px-3 py-2 bg-[#B4925A] hover:bg-[#9E7F4B] text-white rounded-lg text-xs font-semibold cursor-pointer"
                     >
                       Media
                     </button>
@@ -826,11 +811,10 @@ export const AdminVisualBuilder: React.FC = () => {
                 </div>
               )}
 
-              {/* Button Text & URL */}
               {selectedBlock.content.buttonText !== undefined && (
                 <div className="space-y-3">
                   <div>
-                    <label className="text-slate-300 font-medium block mb-1">Button Label</label>
+                    <label className="text-[#5C554C] font-semibold block mb-1">Button Label</label>
                     <input
                       type="text"
                       value={selectedBlock.content.buttonText || ''}
@@ -840,11 +824,11 @@ export const AdminVisualBuilder: React.FC = () => {
                         );
                         updateBlocksState(updated);
                       }}
-                      className="w-full bg-slate-900 border border-slate-800 text-slate-200 px-3 py-2 rounded-lg"
+                      className="w-full bg-white border border-[#E5DDD0] text-[#2F2D2A] px-3 py-2 rounded-lg"
                     />
                   </div>
                   <div>
-                    <label className="text-slate-300 font-medium block mb-1">Button Target Link</label>
+                    <label className="text-[#5C554C] font-semibold block mb-1">Button Target Link</label>
                     <input
                       type="text"
                       value={selectedBlock.content.buttonUrl || '/shop'}
@@ -854,15 +838,14 @@ export const AdminVisualBuilder: React.FC = () => {
                         );
                         updateBlocksState(updated);
                       }}
-                      className="w-full bg-slate-900 border border-slate-800 text-slate-200 px-3 py-2 rounded-lg"
+                      className="w-full bg-white border border-[#E5DDD0] text-[#2F2D2A] px-3 py-2 rounded-lg"
                     />
                   </div>
                 </div>
               )}
 
-              {/* Alignment */}
               <div>
-                <label className="text-slate-300 font-medium block mb-1">Text Alignment</label>
+                <label className="text-[#5C554C] font-semibold block mb-1">Text Alignment</label>
                 <div className="grid grid-cols-3 gap-2">
                   {(['left', 'center', 'right'] as const).map((align) => (
                     <button
@@ -876,8 +859,8 @@ export const AdminVisualBuilder: React.FC = () => {
                       }}
                       className={`py-1.5 rounded-lg border text-xs capitalize cursor-pointer ${
                         selectedBlock.style?.alignment === align
-                          ? 'bg-amber-600 text-white border-amber-500'
-                          : 'bg-slate-900 text-slate-400 border-slate-800 hover:bg-slate-800'
+                          ? 'bg-[#2F2D2A] text-white border-[#2F2D2A]'
+                          : 'bg-white text-[#5C554C] border-[#E5DDD0] hover:bg-[#F3EFE8]'
                       }`}
                     >
                       {align}
@@ -887,7 +870,7 @@ export const AdminVisualBuilder: React.FC = () => {
               </div>
             </div>
           ) : (
-            <p className="text-xs text-slate-500 italic">Select a block on the canvas to inspect and edit its properties.</p>
+            <p className="text-xs text-[#7A7165] italic">Select a block on the canvas to inspect and edit its properties.</p>
           )}
         </div>
       </div>
@@ -909,36 +892,36 @@ export const AdminVisualBuilder: React.FC = () => {
 
       {/* Create New Custom Page Modal */}
       {isCreateModalOpen && (
-        <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 flex items-center justify-center p-4">
-          <div className="bg-slate-900 border border-slate-800 rounded-2xl p-6 w-full max-w-md shadow-2xl space-y-4">
-            <h3 className="font-serif text-lg font-bold text-amber-100 flex items-center gap-2">
-              <Plus className="text-amber-500" size={18} /> Create New Custom Page
+        <div className="fixed inset-0 bg-[#2F2D2A]/55 backdrop-blur-xs z-50 flex items-center justify-center p-4">
+          <div className="bg-white border border-[#EAE3D7] rounded-xl p-6 w-full max-w-md shadow-2xl space-y-4">
+            <h3 className="font-serif text-lg font-bold text-[#2F2D2A] flex items-center gap-2">
+              <Plus className="text-[#B4925A]" size={18} /> Create New Custom Page
             </h3>
             <div>
-              <label className="text-xs text-slate-300 font-medium block mb-1">Page Title *</label>
+              <label className="text-xs text-[#5C554C] font-semibold block mb-1">Page Title *</label>
               <input
                 type="text"
                 placeholder="e.g. Summer Furniture Sale"
                 value={newPageTitle}
                 onChange={(e) => setNewPageTitle(e.target.value)}
-                className="w-full bg-slate-800 border border-slate-700 text-slate-100 px-3 py-2 text-xs rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                className="w-full bg-[#FAF8F4] border border-[#E5DDD0] text-[#2F2D2A] px-3 py-2 text-xs rounded-lg focus:outline-none focus:ring-2 focus:ring-[#B4925A]/30"
               />
             </div>
             <div>
-              <label className="text-xs text-slate-300 font-medium block mb-1">URL Slug (optional)</label>
+              <label className="text-xs text-[#5C554C] font-semibold block mb-1">URL Slug (optional)</label>
               <input
                 type="text"
                 placeholder="e.g. summer-sale"
                 value={newPageSlug}
                 onChange={(e) => setNewPageSlug(e.target.value)}
-                className="w-full bg-slate-800 border border-slate-700 text-slate-100 px-3 py-2 text-xs rounded-lg focus:outline-none focus:ring-2 focus:ring-amber-500"
+                className="w-full bg-[#FAF8F4] border border-[#E5DDD0] text-[#2F2D2A] px-3 py-2 text-xs rounded-lg focus:outline-none focus:ring-2 focus:ring-[#B4925A]/30"
               />
             </div>
             <div className="flex justify-end gap-3 pt-2">
               <button
                 type="button"
                 onClick={() => setIsCreateModalOpen(false)}
-                className="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold rounded-lg cursor-pointer"
+                className="px-4 py-2 bg-[#F3EFE8] hover:bg-[#EAE3D7] text-[#5C554C] text-xs font-semibold rounded-lg cursor-pointer"
               >
                 Cancel
               </button>
@@ -946,7 +929,7 @@ export const AdminVisualBuilder: React.FC = () => {
                 type="button"
                 onClick={handleCreatePage}
                 disabled={!newPageTitle.trim()}
-                className="px-5 py-2 bg-amber-600 hover:bg-amber-500 disabled:opacity-40 text-white text-xs font-bold rounded-lg shadow-md cursor-pointer"
+                className="px-5 py-2 bg-[#B4925A] hover:bg-[#9E7F4B] disabled:opacity-40 text-white text-xs font-bold rounded-lg shadow-xs cursor-pointer"
               >
                 Create Page
               </button>

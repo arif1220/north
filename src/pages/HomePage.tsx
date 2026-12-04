@@ -525,8 +525,8 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
             const curatedItems = featuredProducts.filter((p) => !p.isBestseller);
             const displayItems =
               curatedItems.length >= 4
-                ? curatedItems.slice(0, 12)
-                : publishedProducts.slice(0, 12);
+                ? curatedItems.slice(0, 24)
+                : publishedProducts.slice(0, 24);
             return (
               <section key={sec.id} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
                 <ContentSlideCarousel<Product>

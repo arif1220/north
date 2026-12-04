@@ -41,15 +41,15 @@ export const AdminSecurity: React.FC = () => {
 
   return (
     <div className="max-w-xl space-y-6 font-sans">
-      <div className="flex items-center gap-3 border-b border-stone-200 pb-4">
-        <div className="p-2.5 bg-[#1a1d20] text-[#c5a880] rounded-sm">
+      <div className="flex items-center gap-3 border-b border-[#EAE3D7] pb-4">
+        <div className="p-2.5 bg-[#2F2D2A] text-[#B4925A] rounded-xl">
           <Shield className="w-5 h-5" />
         </div>
         <div>
-          <h2 className="font-serif text-xl font-bold uppercase text-stone-900">
+          <h2 className="font-serif text-xl font-bold uppercase text-[#2F2D2A]">
             ADMIN PASSWORD &amp; SECURITY
           </h2>
-          <p className="text-xs text-stone-500">
+          <p className="text-xs text-[#7A7165]">
             Rotate your administrator login password. Credentials are stored using server-side salted cryptographic hashing and are never committed to GitHub.
           </p>
         </div>
@@ -57,7 +57,7 @@ export const AdminSecurity: React.FC = () => {
 
       {statusMsg && (
         <div
-          className={`text-xs p-3.5 rounded-xs border flex items-center gap-2 ${
+          className={`text-xs p-3.5 rounded-lg border flex items-center gap-2 ${
             statusMsg.type === 'ok'
               ? 'bg-emerald-50 border-emerald-200 text-emerald-800'
               : 'bg-rose-50 border-rose-200 text-rose-800'
@@ -74,19 +74,19 @@ export const AdminSecurity: React.FC = () => {
 
       <form onSubmit={handleSubmit} className="space-y-4 text-xs">
         <div className="space-y-1">
-          <label className="font-bold text-stone-700 uppercase">Current Admin Password</label>
+          <label className="font-bold text-[#5C554C] uppercase">Current Admin Password</label>
           <input
             type="password"
             required
             autoComplete="current-password"
             value={currentPassword}
             onChange={(e) => setCurrentPassword(e.target.value)}
-            className="w-full bg-stone-50 border border-stone-200 rounded-xs p-3 text-stone-900 text-sm focus:outline-hidden focus:border-[#c5a880]"
+            className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-3 text-[#2F2D2A] text-sm focus:outline-hidden focus:border-[#B4925A]"
           />
         </div>
 
         <div className="space-y-1">
-          <label className="font-bold text-stone-700 uppercase">New Password (Minimum 8 Characters)</label>
+          <label className="font-bold text-[#5C554C] uppercase">New Password (Minimum 8 Characters)</label>
           <input
             type="password"
             required
@@ -94,12 +94,12 @@ export const AdminSecurity: React.FC = () => {
             autoComplete="new-password"
             value={newPassword}
             onChange={(e) => setNewPassword(e.target.value)}
-            className="w-full bg-stone-50 border border-stone-200 rounded-xs p-3 text-stone-900 text-sm focus:outline-hidden focus:border-[#c5a880]"
+            className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-3 text-[#2F2D2A] text-sm focus:outline-hidden focus:border-[#B4925A]"
           />
         </div>
 
         <div className="space-y-1">
-          <label className="font-bold text-stone-700 uppercase">Confirm New Password</label>
+          <label className="font-bold text-[#5C554C] uppercase">Confirm New Password</label>
           <input
             type="password"
             required
@@ -107,16 +107,16 @@ export const AdminSecurity: React.FC = () => {
             autoComplete="new-password"
             value={confirmPassword}
             onChange={(e) => setConfirmPassword(e.target.value)}
-            className="w-full bg-stone-50 border border-stone-200 rounded-xs p-3 text-stone-900 text-sm focus:outline-hidden focus:border-[#c5a880]"
+            className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-3 text-[#2F2D2A] text-sm focus:outline-hidden focus:border-[#B4925A]"
           />
         </div>
 
         <button
           type="submit"
           disabled={saving}
-          className="inline-flex items-center gap-2 bg-[#1a1d20] hover:bg-[#c5a880] hover:text-stone-950 text-white font-bold px-6 py-3 text-xs tracking-widest uppercase rounded-xs transition-all cursor-pointer disabled:opacity-50"
+          className="inline-flex items-center gap-2 bg-[#2F2D2A] hover:bg-[#B4925A] hover:text-white text-white font-bold px-6 py-3 text-xs tracking-widest uppercase rounded-lg transition-all cursor-pointer disabled:opacity-50"
         >
-          <KeyRound className="w-4 h-4 text-[#c5a880]" />
+          <KeyRound className="w-4 h-4 text-[#B4925A]" />
           <span>{saving ? 'UPDATING PASSWORD...' : 'UPDATE ADMIN PASSWORD'}</span>
         </button>
       </form>

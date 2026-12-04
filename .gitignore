@@ -6,8 +6,9 @@ coverage/
 *.log
 .env*
 !.env.example
-api/config.local.php
-data/store.json
-data/admin_auth.json
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.sqlite*
 public/uploads/*
-!public/uploads/.htaccess
+!public/uploads/.gitkeep

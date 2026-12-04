@@ -76,12 +76,12 @@ export const AdminCategories: React.FC = () => {
 
   return (
     <div className="space-y-6 font-sans">
-      <div className="flex items-center justify-between bg-white p-4 border border-stone-200 rounded-sm">
+      <div className="flex items-center justify-between bg-white p-4 border border-[#EAE3D7] rounded-xl">
         <div>
-          <h2 className="font-serif text-xl font-bold uppercase text-stone-900">
+          <h2 className="font-serif text-xl font-bold uppercase text-[#2F2D2A]">
             CATEGORIES MANAGER ({categories.length})
           </h2>
-          <p className="text-xs text-stone-500">
+          <p className="text-xs text-[#7A7165]">
             Manage showroom room categories, display order, media imagery, and subcategory tags.
           </p>
         </div>
@@ -89,7 +89,7 @@ export const AdminCategories: React.FC = () => {
         <button
           type="button"
           onClick={handleOpenAdd}
-          className="bg-[#1a1d20] hover:bg-[#c5a880] hover:text-stone-950 text-white font-bold px-4 py-2.5 text-xs tracking-wider uppercase flex items-center gap-2 rounded-xs shadow-2xs cursor-pointer"
+          className="bg-[#2F2D2A] hover:bg-[#B4925A] hover:text-white text-white font-bold px-4 py-2.5 text-xs tracking-wider uppercase flex items-center gap-2 rounded-lg shadow-2xs cursor-pointer"
         >
           <Plus className="w-4 h-4" />
           <span>ADD CATEGORY</span>
@@ -98,7 +98,7 @@ export const AdminCategories: React.FC = () => {
 
       {statusMessage && (
         <div
-          className={`p-3 rounded-xs border text-xs flex items-center gap-2 ${
+          className={`p-3 rounded-lg border text-xs flex items-center gap-2 ${
             statusMessage.type === 'error'
               ? 'bg-rose-50 border-rose-200 text-rose-800'
               : 'bg-emerald-50 border-emerald-200 text-emerald-800'
@@ -115,24 +115,24 @@ export const AdminCategories: React.FC = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
         {categories.map((cat) => (
-          <div key={cat.id} className="bg-white border border-stone-200 rounded-sm overflow-hidden shadow-2xs space-y-3 p-4 flex flex-col justify-between">
+          <div key={cat.id} className="bg-white border border-[#EAE3D7] rounded-xl overflow-hidden shadow-2xs space-y-3 p-4 flex flex-col justify-between">
             <div className="space-y-3">
               <img
                 src={cat.image}
                 alt={cat.name}
                 referrerPolicy="no-referrer"
-                className="w-full h-36 object-cover rounded-xs border border-stone-200"
+                className="w-full h-36 object-cover rounded-lg border border-[#EAE3D7]"
               />
               <div>
-                <h3 className="font-serif text-lg font-bold text-stone-900 uppercase">{cat.name}</h3>
-                <span className="text-[10px] text-stone-400 font-mono">Slug: {cat.slug}</span>
-                <p className="text-xs text-stone-600 mt-1 line-clamp-2">{cat.description}</p>
+                <h3 className="font-serif text-lg font-bold text-[#2F2D2A] uppercase">{cat.name}</h3>
+                <span className="text-[10px] text-[#9B9183] font-mono">Slug: {cat.slug}</span>
+                <p className="text-xs text-[#5C554C] mt-1 line-clamp-2">{cat.description}</p>
               </div>
 
               {cat.subcategories && (
-                <div className="flex flex-wrap gap-1 pt-2 border-t border-stone-100">
+                <div className="flex flex-wrap gap-1 pt-2 border-t border-[#F3EFE8]">
                   {cat.subcategories.map((sub, i) => (
-                    <span key={i} className="bg-stone-100 text-stone-700 text-[10px] font-medium px-2 py-0.5 rounded-xs">
+                    <span key={i} className="bg-[#F3EFE8] text-[#5C554C] text-[10px] font-medium px-2 py-0.5 rounded-lg">
                       {sub}
                     </span>
                   ))}
@@ -140,13 +140,13 @@ export const AdminCategories: React.FC = () => {
               )}
             </div>
 
-            <div className="pt-3 border-t border-stone-100 flex items-center justify-between text-xs">
-              <span className="text-[10px] text-stone-400 font-mono">Order: #{cat.displayOrder}</span>
+            <div className="pt-3 border-t border-[#F3EFE8] flex items-center justify-between text-xs">
+              <span className="text-[10px] text-[#9B9183] font-mono">Order: #{cat.displayOrder}</span>
               <div className="space-x-2 flex items-center">
                 <button
                   type="button"
                   onClick={() => handleOpenEdit(cat)}
-                  className="p-1.5 bg-stone-100 text-stone-800 rounded-xs hover:bg-stone-200 cursor-pointer"
+                  className="p-1.5 bg-[#F3EFE8] text-[#2F2D2A] rounded-lg hover:bg-[#EAE3D7] cursor-pointer"
                   title="Edit Category"
                 >
                   <Edit2 className="w-3.5 h-3.5" />
@@ -156,14 +156,14 @@ export const AdminCategories: React.FC = () => {
                     <button
                       type="button"
                       onClick={() => handleDelete(cat.id)}
-                      className="px-2 py-1 bg-rose-600 text-white text-[10px] font-bold rounded-xs hover:bg-rose-700 cursor-pointer"
+                      className="px-2 py-1 bg-rose-600 text-white text-[10px] font-bold rounded-lg hover:bg-rose-700 cursor-pointer"
                     >
                       Confirm
                     </button>
                     <button
                       type="button"
                       onClick={() => setConfirmDeleteId(null)}
-                      className="px-2 py-1 bg-stone-200 text-stone-700 text-[10px] font-bold rounded-xs cursor-pointer"
+                      className="px-2 py-1 bg-[#EAE3D7] text-[#5C554C] text-[10px] font-bold rounded-lg cursor-pointer"
                     >
                       Cancel
                     </button>
@@ -172,7 +172,7 @@ export const AdminCategories: React.FC = () => {
                   <button
                     type="button"
                     onClick={() => setConfirmDeleteId(cat.id)}
-                    className="p-1.5 text-rose-600 hover:bg-rose-50 rounded-xs cursor-pointer"
+                    className="p-1.5 text-rose-600 hover:bg-rose-50 rounded-lg cursor-pointer"
                     title="Delete Category"
                   >
                     <Trash2 className="w-3.5 h-3.5" />
@@ -186,70 +186,70 @@ export const AdminCategories: React.FC = () => {
 
       {/* Modal */}
       {isModalOpen && editingCat && (
-        <div className="fixed inset-0 z-50 bg-stone-900/70 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-white max-w-lg w-full rounded-sm p-6 space-y-4 shadow-2xl border border-stone-200">
-            <h3 className="font-serif text-lg font-bold uppercase text-stone-900">
+        <div className="fixed inset-0 z-50 bg-[#2F2D2A]/55 backdrop-blur-xs flex items-center justify-center p-4">
+          <div className="bg-white max-w-lg w-full rounded-xl p-6 space-y-4 shadow-2xl border border-[#EAE3D7]">
+            <h3 className="font-serif text-lg font-bold uppercase text-[#2F2D2A]">
               {isEditMode ? 'EDIT CATEGORY' : 'ADD CATEGORY'}
             </h3>
 
             <form onSubmit={handleSave} className="space-y-4 text-xs">
               <div className="space-y-1">
-                <label className="font-bold text-stone-700 uppercase">Category Name *</label>
+                <label className="font-bold text-[#5C554C] uppercase">Category Name *</label>
                 <input
                   type="text"
                   required
                   value={editingCat.name || ''}
                   onChange={(e) => setEditingCat({ ...editingCat, name: e.target.value })}
-                  className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900"
+                  className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
                 />
               </div>
 
               <div className="grid grid-cols-2 gap-3">
                 <div className="space-y-1">
-                  <label className="font-bold text-stone-700 uppercase">URL Slug</label>
+                  <label className="font-bold text-[#5C554C] uppercase">URL Slug</label>
                   <input
                     type="text"
                     value={editingCat.slug || ''}
                     onChange={(e) => setEditingCat({ ...editingCat, slug: e.target.value })}
                     placeholder="Auto-generated"
-                    className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900 font-mono"
+                    className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
                   />
                 </div>
                 <div className="space-y-1">
-                  <label className="font-bold text-stone-700 uppercase">Display Order</label>
+                  <label className="font-bold text-[#5C554C] uppercase">Display Order</label>
                   <input
                     type="number"
                     min={1}
                     value={editingCat.displayOrder ?? 1}
                     onChange={(e) => setEditingCat({ ...editingCat, displayOrder: Number(e.target.value) })}
-                    className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900 font-mono"
+                    className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
                   />
                 </div>
               </div>
 
               <div className="space-y-1">
-                <label className="font-bold text-stone-700 uppercase">Description</label>
+                <label className="font-bold text-[#5C554C] uppercase">Description</label>
                 <textarea
                   rows={2}
                   value={editingCat.description || ''}
                   onChange={(e) => setEditingCat({ ...editingCat, description: e.target.value })}
-                  className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900"
+                  className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
                 />
               </div>
 
               <div className="space-y-1">
-                <label className="font-bold text-stone-700 uppercase">Category Image</label>
+                <label className="font-bold text-[#5C554C] uppercase">Category Image</label>
                 <div className="flex gap-2">
                   <input
                     type="text"
                     value={editingCat.image || ''}
                     onChange={(e) => setEditingCat({ ...editingCat, image: e.target.value })}
-                    className="flex-1 bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900 font-mono"
+                    className="flex-1 bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
                   />
                   <button
                     type="button"
                     onClick={() => setIsMediaOpen(true)}
-                    className="px-3 py-2 bg-amber-700 hover:bg-amber-800 text-white font-bold rounded-xs flex items-center gap-1 cursor-pointer"
+                    className="px-3 py-2 bg-[#B4925A] hover:bg-[#9E7F4B] text-white font-bold rounded-lg flex items-center gap-1 cursor-pointer"
                   >
                     <ImageIcon className="w-3.5 h-3.5" /> Library
                   </button>
@@ -257,7 +257,7 @@ export const AdminCategories: React.FC = () => {
               </div>
 
               <div className="space-y-1">
-                <label className="font-bold text-stone-700 uppercase">Subcategories (Comma separated)</label>
+                <label className="font-bold text-[#5C554C] uppercase">Subcategories (Comma separated)</label>
                 <input
                   type="text"
                   value={Array.isArray(editingCat.subcategories) ? editingCat.subcategories.join(', ') : ''}
@@ -267,21 +267,21 @@ export const AdminCategories: React.FC = () => {
                       subcategories: e.target.value.split(',').map(s => s.trim()).filter(Boolean)
                     })
                   }
-                  className="w-full bg-stone-50 border border-stone-200 rounded-xs p-2 text-stone-900"
+                  className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
                 />
               </div>
 
-              <div className="pt-4 border-t border-stone-200 flex justify-end gap-3">
+              <div className="pt-4 border-t border-[#EAE3D7] flex justify-end gap-3">
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
-                  className="bg-stone-100 text-stone-700 px-4 py-2 rounded-xs font-bold uppercase cursor-pointer"
+                  className="bg-[#F3EFE8] text-[#5C554C] px-4 py-2 rounded-lg font-bold uppercase cursor-pointer"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="bg-[#1a1d20] text-white px-6 py-2 rounded-xs font-bold uppercase hover:bg-[#c5a880] hover:text-stone-950 cursor-pointer"
+                  className="bg-[#2F2D2A] text-white px-6 py-2 rounded-lg font-bold uppercase hover:bg-[#B4925A] hover:text-white cursor-pointer"
                 >
                   Save Category
                 </button>

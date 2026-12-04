@@ -60,7 +60,8 @@ interface CMSContextType {
   uploadImage: (base64Image: string, fileName?: string) => Promise<MediaItem>;
   addMediaItem: (item: MediaItem) => Promise<void>;
   deleteMediaItem: (id: string) => Promise<void>;
-  exportHostingerPackage: () => Promise<{ sqlDump: string; sqlSchemaDump?: string; phpApiIndex: string; phpApiSkeleton?: string; instructions: string }>;
+  getDatabaseStatus: () => Promise<{ engine: string; fileSizeBytes: number; tables: Record<string, number> }>;
+  downloadDatabaseBackup: () => Promise<{ exportedAt: string; [key: string]: unknown }>;
 }
 
 const CMSContext = createContext<CMSContextType | undefined>(undefined);
@@ -523,9 +524,15 @@ export const CMSProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setMediaItems(mediaItems.filter(m => m.id !== id));
   };
 
-  const exportHostingerPackage = async () => {
-    const res = await authorizedFetch('/api/export/hostinger');
+  const getDatabaseStatus = async () => {
+    const res = await authorizedFetch('/api/backup/status');
     return await res.json();
+  };
+
+  const downloadDatabaseBackup = async () => {
+    const res = await authorizedFetch('/api/backup/export');
+    const data = await res.json();
+    return data.backup || data;
   };
 
   return (
@@ -568,7 +575,8 @@ export const CMSProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         uploadImage,
         addMediaItem,
         deleteMediaItem,
-        exportHostingerPackage
+        getDatabaseStatus,
+        downloadDatabaseBackup
       }}
     >
       {children}

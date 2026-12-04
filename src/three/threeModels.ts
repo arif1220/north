@@ -80,12 +80,12 @@ export const FURNITURE_MODELS_META: FurnitureModelMeta[] = [
 
 export function mapProductCategoryToModelKey(category = '', subcategory = '', name = ''): FurnitureModelKey {
   const haystack = `${category} ${subcategory} ${name}`.toLowerCase();
-  if (haystack.includes('bunk') || haystack.includes('bedframe')) return 'bunk_bed';
+  if (haystack.includes('bunk')) return 'bunk_bed';
   if (haystack.includes('mattress')) return 'mattress';
   if (haystack.includes('coffee') || haystack.includes('occasional') || haystack.includes('console')) return 'coffee_table';
+  if (haystack.includes('dining chair') || haystack.includes('accent chair') || haystack.includes('lounge chair') || haystack.includes('bench') || haystack.includes('ottoman')) return 'accent_chair';
   if (haystack.includes('dining')) return 'dining_set';
-  if (haystack.includes('accent chair') || haystack.includes('lounge chair')) return 'accent_chair';
-  if (haystack.includes('bed') || haystack.includes('bedroom') || haystack.includes('duvet') || haystack.includes('bedding')) return 'bed';
+  if (haystack.includes('bedframe') || haystack.includes('bed') || haystack.includes('bedroom') || haystack.includes('duvet') || haystack.includes('bedding') || haystack.includes('atelier')) return 'bed';
   return 'sectional';
 }
 

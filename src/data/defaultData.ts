@@ -62,6 +62,46 @@ export const DEFAULT_PRODUCTS: Product[] = [
     tags: ['Luna Sectional', 'Sectionals', 'Sofas', 'Bestseller']
   },
   {
+    id: 'nh-109',
+    name: 'Norfinch NH-1226 Reversible Pull-Out Sleeper Sectional',
+    slug: 'norfinch-nh-1226-reversible-pull-out-sleeper-sectional',
+    sku: 'NH-SOF-109',
+    category: 'Sofas & Sectionals',
+    subcategory: 'Pull-Out Sleeper Sectionals',
+    description:
+      'All-in-one space-saving living centerpiece upholstered in soft-touch stone chenille. Features a reversible left-or-right storage chaise, smooth pull-out steel sleeper trundle bed, flip-down armrest console storage, and hidden extra seating.',
+    shortDescription:
+      'Reversible chenille pull-out sleeper sectional with hidden storage chaise and console arm.',
+    price: '$1,699',
+    material: 'High-Performance Chenille, Solid Oak Plinth, Steel Glider Track',
+    color: 'Warm Stone Grey',
+    finish: 'Textured Matte Chenille & Light Oak',
+    dimensions: '90" W x 60" D x 34" H (Sleeper Open: 80" x 54")',
+    features: [
+      'Smooth pull-out steel rail sleeper drawer converts in seconds',
+      'Reversible left or right chaise with cavernous hidden storage',
+      'Drop-down console arm storage + 3 lumbar pillows included',
+      'Kiln-dried solid hardwood frame built for daily use'
+    ],
+    specifications: {
+      'Model Code': 'NH-1226 Series',
+      'Configuration': 'Reversible Left/Right Storage Chaise',
+      'Mechanism': 'Heavy-Duty Pull-Out Sleeper Trundle'
+    },
+    availability: 'In Stock',
+    leadTime: '2-4 Business Days',
+    image: '/assets/images/product_pullout_sectional_1796391227211.jpg',
+    gallery: [
+      '/assets/images/product_pullout_sectional_1796391227211.jpg',
+      '/assets/images/hero_banner_living_1786538805572.jpg'
+    ],
+    isFeatured: true,
+    isBestseller: true,
+    isNew: true,
+    published: true,
+    tags: ['Pull-Out Sectional', 'NH-1226', 'Sleeper Sofa', 'Storage Chaise']
+  },
+  {
     id: 'nh-102',
     name: 'Royal Comfort Hybrid Mattress',
     slug: 'royal-comfort-hybrid-mattress',
@@ -180,45 +220,6 @@ export const DEFAULT_PRODUCTS: Product[] = [
     tags: ['Sofa', 'Aria Sofa', 'Linen', 'Bestseller']
   },
   {
-    id: 'nh-109',
-    name: 'Norfinch Reversible Pull-Out Sleeper Sectional',
-    slug: 'norfinch-reversible-pull-out-sleeper-sectional',
-    sku: 'NH-SOF-109',
-    category: 'Sofas & Sectionals',
-    subcategory: 'Pull-Out Sleeper Sectionals',
-    description:
-      'Engineered for effortless entertaining and overnight hosting, the Norfinch Sleeper Sectional converts in seconds from a tailored L-shaped lounge into a full pull-out guest bed, complete with a hidden hydraulic storage chaise for blankets and pillows.',
-    shortDescription:
-      'Reversible L-shaped pull-out sleeper sectional with hidden storage chaise.',
-    price: '$1,699',
-    material: 'Heathered Performance Chenille, Solid Oak Plinth, Steel Glider Track',
-    color: 'Warm Stone Grey',
-    finish: 'Textured Matte Chenille & Light Oak',
-    dimensions: '90" W x 60" D x 34" H (Sleeper Open: 80" x 54")',
-    features: [
-      'Smooth pull-out steel rail sleeper drawer converts in seconds',
-      'Reversible left or right chaise with cavernous hidden storage',
-      '3 plush lumbar throw pillows included',
-      'Kiln-dried solid hardwood frame built in Canada'
-    ],
-    specifications: {
-      'Configuration': 'Reversible Left/Right Storage Chaise',
-      'Mechanism': 'Heavy-Duty Pull-Out Sleeper Trundle',
-      'Seating': '4 Adults / Sleeps 2 Comfortably'
-    },
-    availability: 'In Stock',
-    leadTime: '2-4 Business Days',
-    image: '/assets/images/product_pullout_sectional_1796391227211.jpg',
-    gallery: [
-      '/assets/images/product_pullout_sectional_1796391227211.jpg',
-      '/assets/images/hero_banner_living_1786538805572.jpg'
-    ],
-    isFeatured: true,
-    isNew: true,
-    published: true,
-    tags: ['Pull-Out Sectional', 'Sleeper Sofa', 'Storage Chaise', 'Sectionals']
-  },
-  {
     id: 'nh-110',
     name: 'St. Clair Power Reclining Sofa & Loveseat Set',
     slug: 'st-clair-power-reclining-sofa-set',
@@ -295,6 +296,300 @@ export const DEFAULT_PRODUCTS: Product[] = [
     tags: ['Sofa Bed', 'Futon', 'Sleeper', 'Condo Friendly']
   },
   {
+    id: 'nh-201',
+    name: 'Felicia Sculpted 5-Piece Bedroom Suite',
+    slug: 'felicia-sculpted-bedroom-suite',
+    sku: 'NH-BED-201',
+    category: 'Beds & Bedroom Sets',
+    subcategory: 'Bedroom Suites',
+    description:
+      'The signature Felicia Bedroom Suite combines subtle sculpted molding, warm brushed champagne hardware, and smooth dovetail drawers across a Queen/King statement bed, 6-drawer dresser with framed mirror, and twin nightstands.',
+    shortDescription:
+      'Coordinated 5-piece Felicia bedroom suite with sculpted sleigh panel bed, dresser, mirror, and nightstands.',
+    price: '$2,499',
+    material: 'Solid Hardwood & Choice Ash Veneers, Brushed Brass Pulls',
+    color: 'Warm Pearl Ivory / Antique Espresso Option',
+    finish: 'Hand-Rubbed Satin Lacquer',
+    dimensions: 'Queen Bed: 65"W x 88"L | Dresser: 60"W x 18"D x 37"H',
+    features: [
+      'Complete 5-Piece Suite: Bed, Dresser, Mirror & 2 Nightstands',
+      'Full extension English dovetail drawer construction',
+      'Felt-lined upper jewelry & delicate storage drawers',
+      'Available in Queen & King with optional 5-drawer chest'
+    ],
+    specifications: {
+      'Collection': 'Felicia Signature Collection',
+      'Sizes': 'Queen / King',
+      'Hardware': 'Brushed Champagne Metal Pulls'
+    },
+    availability: 'In Stock',
+    leadTime: '3-5 Business Days',
+    image: '/assets/images/product_white_bedroom_set_1796393396586.jpg',
+    gallery: [
+      '/assets/images/product_white_bedroom_set_1796393396586.jpg',
+      '/assets/images/product_bedroom_suite_1796391227352.jpg'
+    ],
+    isFeatured: true,
+    isBestseller: true,
+    published: true,
+    tags: ['Felicia', 'Bedroom Set', 'Bedroom Suite', 'White']
+  },
+  {
+    id: 'nh-202',
+    name: 'Katrina Tufted Velvet & Brass Bedroom Set',
+    slug: 'katrina-tufted-velvet-bedroom-set',
+    sku: 'NH-BED-202',
+    category: 'Beds & Bedroom Sets',
+    subcategory: 'Bedroom Suites',
+    description:
+      'Sophisticated transitional glam meets everyday practicality. The Katrina Bedroom Collection pairs a channel-tufted upholstered headboard framed in warm brushed gold with beveled mirror accents and coordinated case goods.',
+    shortDescription:
+      'Glam channel-tufted velvet bedroom set accented with champagne brass trim and dresser.',
+    price: '$2,699',
+    material: 'Performance Velvet, Solid Hardwood Frame, Brushed Gold Trim',
+    color: 'Warm Champagne Cream',
+    finish: 'Velvet Upholstery & Brushed Brass Accent',
+    dimensions: 'Queen Bed: 66"W x 87"L | Dresser: 62"W x 18"D x 38"H',
+    features: [
+      'Upholstered velvet bed paired with matching dresser, mirror, and nightstands',
+      'Whisper-glide ball-bearing drawer tracks',
+      'Reinforced hardwood center rail support',
+      'Showroom display available at 120 Norfinch Dr'
+    ],
+    specifications: {
+      'Collection': 'Katrina Glamour Suite',
+      'Sizes': 'Queen / King',
+      'Finish': 'Champagne Velvet & Brass Trim'
+    },
+    availability: 'In Stock',
+    leadTime: '3-6 Business Days',
+    image: '/assets/images/product_velvet_storage_bed_1796393397610.jpg',
+    gallery: [
+      '/assets/images/product_velvet_storage_bed_1796393397610.jpg',
+      '/assets/images/product_led_storage_bed_1796391228695.jpg'
+    ],
+    isFeatured: true,
+    isNew: true,
+    published: true,
+    tags: ['Katrina', 'Bedroom Set', 'Velvet Bed', 'Storage']
+  },
+  {
+    id: 'nh-203',
+    name: 'Charley Weathered Oak 5-Piece Bedroom Set',
+    slug: 'charley-weathered-oak-bedroom-set',
+    sku: 'NH-BED-203',
+    category: 'Beds & Bedroom Sets',
+    subcategory: 'Bedroom Suites',
+    description:
+      'Grounded in organic rustic-modern grain, the Charley Bedroom Set brings tactile plank detailing, recessed matte bronze handles, and heavy-duty wood framing into contemporary Canadian bedrooms.',
+    shortDescription:
+      'Rustic-modern 5-piece bedroom set in warm textured oak veneer with matte bronze hardware.',
+    price: '$2,349',
+    material: 'Textured Oak Veneer, Solid Kiln-Dried Poplar',
+    color: 'Weathered Natural Oak',
+    finish: 'Wire-Brushed Low-Sheen Stain',
+    dimensions: 'Queen Bed: 64"W x 86"L | Dresser: 59"W x 17"D x 36"H',
+    features: [
+      'Includes Platform Bed, 6-Drawer Dresser, Mirror & 2 Nightstands',
+      'Full wood slat foundation supports any mattress directly',
+      'Recessed matte black metal drawer pulls',
+      'Dust-proof solid bottom panels on all drawers'
+    ],
+    specifications: {
+      'Collection': 'Charley Contemporary Line',
+      'Sizes': 'Double / Queen / King',
+      'Box Spring Required': 'No'
+    },
+    availability: 'In Stock',
+    leadTime: '3-5 Business Days',
+    image: '/assets/images/product_bedroom_suite_1796391227352.jpg',
+    gallery: [
+      '/assets/images/product_bedroom_suite_1796391227352.jpg',
+      '/assets/images/category_bedroom_1786538819887.jpg'
+    ],
+    published: true,
+    tags: ['Charley', 'Bedroom Set', 'Oak', 'Modern']
+  },
+  {
+    id: 'nh-204',
+    name: 'Jenna Pure White Solid Wood Bedroom Suite',
+    slug: 'jenna-pure-white-bedroom-suite',
+    sku: 'NH-BED-204',
+    category: 'Beds & Bedroom Sets',
+    subcategory: 'Bedroom Suites',
+    description:
+      'Crisp architectural lines and bright white cabinetry define the Jenna Bedroom Suite. Built with paneled headboard millwork, soft-close dovetail storage, and antique brass ring pulls for bright, airy bedrooms.',
+    shortDescription:
+      'Bright crisp white wood bedroom collection featuring paneled bed, 6-drawer dresser & mirror.',
+    price: '$2,449',
+    material: 'Solid Pine & Maple Veneer, Antique Brushed Brass Pulls',
+    color: 'Gallery Warm White',
+    finish: 'Smooth Sealed Matte White',
+    dimensions: 'Twin / Double / Queen (64"W x 86"L) / King',
+    features: [
+      'Brightens primary bedrooms, guest suites, and youth rooms',
+      'Available in Twin, Double, Queen, and King bed configurations',
+      'Center metal glide drawers with French dovetail joinery'
+    ],
+    specifications: {
+      'Collection': 'Jenna Collection',
+      'Sizes': 'Twin, Double, Queen, King',
+      'Finish': 'Warm Gallery White'
+    },
+    availability: 'In Stock',
+    leadTime: '3-5 Business Days',
+    image: '/assets/images/product_white_bedroom_set_1796393396586.jpg',
+    gallery: ['/assets/images/product_white_bedroom_set_1796393396586.jpg'],
+    isFeatured: true,
+    isNew: true,
+    published: true,
+    tags: ['Jenna', 'White Bedroom Set', 'Dresser', 'Nightstand']
+  },
+  {
+    id: 'nh-205',
+    name: 'Olivia Dove Grey Architectural Bedroom Set',
+    slug: 'olivia-dove-grey-bedroom-set',
+    sku: 'NH-BED-205',
+    category: 'Beds & Bedroom Sets',
+    subcategory: 'Bedroom Suites',
+    description:
+      'Designed for minimalist elegance, the Olivia Bedroom Set combines dove grey satin surfaces with soft padded headboard inserts and under-bed storage convenience.',
+    shortDescription:
+      'Minimalist dove grey architectural bedroom suite with padded headboard & coordinated storage.',
+    price: '$2,549',
+    material: 'Solid Hardwood, Engineered Ash Veneers, Linen Insert',
+    color: 'Dove Ash Grey',
+    finish: 'Satin Smoke Lacquer',
+    dimensions: 'Queen: 65"W x 85"L | Dresser: 60"W x 17"D x 37"H',
+    features: [
+      'Neutral dove grey wood grain pairs effortlessly with any palette',
+      'Includes padded upholstered headboard backrest insert',
+      'Complete 4-piece or 5-piece suite options'
+    ],
+    specifications: {
+      'Collection': 'Olivia Architectural Line',
+      'Sizes': 'Queen / King'
+    },
+    availability: 'In Stock',
+    leadTime: '3-5 Business Days',
+    image: '/assets/images/product_bedroom_suite_1796391227352.jpg',
+    gallery: ['/assets/images/product_bedroom_suite_1796391227352.jpg'],
+    published: true,
+    tags: ['Olivia', 'Bedroom Set', 'Grey Bedroom']
+  },
+  {
+    id: 'nh-206',
+    name: 'NH-2196 Low-Profile Winged Linen Platform Bed',
+    slug: 'nh-2196-winged-linen-platform-bed',
+    sku: 'NH-BED-206',
+    category: 'Beds & Bedroom Sets',
+    subcategory: 'Upholstered Beds',
+    description:
+      'Modeled with gentle sloping winged contours, soft rounded footboard corners, and tailored linen upholstery, the NH-2196 platform bed delivers serene Nordic-inspired elegance with sturdy solid wood slat support.',
+    shortDescription:
+      'Subtle sloping wingback platform bed with rounded corners in soft grey/white linen.',
+    price: '$1,199',
+    material: 'Woven Linen Blend, Solid Birch Slats, Tapered Espresso Wood Feet',
+    color: 'Soft Alabaster White / Mist Grey',
+    finish: 'Matte Woven Linen',
+    dimensions: 'Queen: 68"W x 87"L x 46"H | King: 84"W x 87"L x 46"H',
+    features: [
+      'Signature gently sloped low-profile winged headboard',
+      'Rounded safety-padded corners protect shins in tight rooms',
+      'Complete hardwood slat roll included — zero box spring needed'
+    ],
+    specifications: {
+      'Model Code': 'NH-2196 Series',
+      'Sizes': 'Double / Queen / King',
+      'Support': 'Multi-Leg Center Support Spine'
+    },
+    availability: 'In Stock',
+    leadTime: '2-4 Business Days',
+    image: '/assets/images/category_bedroom_1786538819887.jpg',
+    gallery: [
+      '/assets/images/category_bedroom_1786538819887.jpg',
+      '/assets/images/product_tufted_bench_ottoman_1796393398275.jpg'
+    ],
+    isFeatured: true,
+    published: true,
+    tags: ['NH-2196', 'Winged Bed', 'Platform Bed', 'Linen']
+  },
+  {
+    id: 'nh-207',
+    name: 'NH-2334 Velvet Gold-Trim 4-Drawer Storage Bed',
+    slug: 'nh-2334-velvet-gold-trim-storage-bed',
+    sku: 'NH-BED-207',
+    category: 'Beds & Bedroom Sets',
+    subcategory: 'LED & Storage Beds',
+    description:
+      'A dramatic boutique-hotel statement bed upholstered in rich cream or onyx velvet with vertical channel tufting, brushed gold brass trim inlay, and four built-in pull-out under-bed storage drawers on smooth casters.',
+    shortDescription:
+      'Channel-tufted velvet bed framed with brushed gold trim and 4 under-bed storage drawers.',
+    price: '$1,699',
+    material: 'Plush Velvet Upholstery, Brushed Gold Stainless Trim, Steel Drawer Frames',
+    color: 'Cream Ivory Velvet / Noir Charcoal Velvet',
+    finish: 'Vertical Channel Tufting & Brushed Gold',
+    dimensions: 'Queen: 66"W x 87"L x 55"H | King: 82"W x 87"L x 55"H',
+    features: [
+      '4 spacious pull-out storage drawers (2 per side) lock cleanly flush',
+      'Brushed champagne brass edge inlay along headboard & footboard',
+      'Heavy-duty orthopedic slat deck requires no box spring',
+      'Shown in Cream Ivory & Midnight Noir Velvet at showroom'
+    ],
+    specifications: {
+      'Model Code': 'NH-2334 Series',
+      'Storage': '4 Integrated Pull-Out Storage Drawers',
+      'Sizes': 'Queen / King'
+    },
+    availability: 'In Stock',
+    leadTime: '2-5 Business Days',
+    image: '/assets/images/product_velvet_storage_bed_1796393397610.jpg',
+    gallery: [
+      '/assets/images/product_velvet_storage_bed_1796393397610.jpg',
+      '/assets/images/product_led_storage_bed_1796391228695.jpg'
+    ],
+    isFeatured: true,
+    isNew: true,
+    published: true,
+    tags: ['NH-2334', 'Storage Bed', 'Gold Trim', 'Velvet Bed', '4 Drawers']
+  },
+  {
+    id: 'nh-208',
+    name: 'NH-2178 Shelved Tufted Linen Storage Bed',
+    slug: 'nh-2178-shelved-linen-storage-bed',
+    sku: 'NH-BED-208',
+    category: 'Beds & Bedroom Sets',
+    subcategory: 'LED & Storage Beds',
+    description:
+      'Smart condo-engineered grey linen platform bed featuring an adjustable tufted headboard that opens to reveal a recessed bedside shelf, concealed pull-down headboard storage cubby, and deep footboard drawer.',
+    shortDescription:
+      'Tufted grey linen bed with concealed pull-down headboard storage shelf & USB access.',
+    price: '$1,399',
+    material: 'Heathered Slate Linen, Solid Pine Frame, Hydraulic Hinge Cubby',
+    color: 'Heathered Stone Linen',
+    finish: 'Button-Tufted Tailored Linen',
+    dimensions: 'Queen: 65"W x 91"L x 48"H | Double: 59"W x 86"L x 48"H',
+    features: [
+      'Pull-down upholstered headboard conceals shelf & hidden organizer',
+      'Built-in storage compartment perfect for laptops, books & remotes',
+      'Slatted foundation included — fits snug in compact urban bedrooms'
+    ],
+    specifications: {
+      'Model Code': 'NH-2178 Series',
+      'Special Feature': 'Concealed Pull-Down Headboard Storage & Shelf',
+      'Sizes': 'Double / Queen / King'
+    },
+    availability: 'In Stock',
+    leadTime: '2-4 Business Days',
+    image: '/assets/images/product_led_storage_bed_1796391228695.jpg',
+    gallery: [
+      '/assets/images/product_led_storage_bed_1796391228695.jpg',
+      '/assets/images/product_velvet_storage_bed_1796393397610.jpg'
+    ],
+    published: true,
+    tags: ['NH-2178', 'Storage Headboard', 'Linen Bed', 'Condo Bed']
+  },
+  {
     id: 'nh-105',
     name: 'Chateau Upholstered Platform Bed',
     slug: 'chateau-upholstered-platform-bed',
@@ -336,7 +631,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     category: 'Beds & Bedroom Sets',
     subcategory: 'Bedroom Suites',
     description:
-      'A sleek, hardware-free architectural bedroom collection crafted in weathered ash grey veneer over kiln-dried Asian hardwood. Complete with a low-profile storage platform bed (footboard storage drawers + full wooden slat kit), handleless 6-drawer dresser with framed mirror, and matching nightstands.',
+      'A sleek, hardware-free architectural bedroom collection crafted in weathered ash grey veneer over kiln-dried hardwood. Complete with a low-profile storage platform bed, handleless 6-drawer dresser with mirror, and matching nightstands.',
     shortDescription:
       'Handleless weathered ash bedroom suite featuring footboard storage drawers, dresser, mirror, and nightstands.',
     price: '$2,599',
@@ -396,9 +691,9 @@ export const DEFAULT_PRODUCTS: Product[] = [
     },
     availability: 'In Stock',
     leadTime: '3-6 Business Days',
-    image: '/assets/images/category_bedroom_1786538819887.jpg',
+    image: '/assets/images/product_white_bedroom_set_1796393396586.jpg',
     gallery: [
-      '/assets/images/category_bedroom_1786538819887.jpg',
+      '/assets/images/product_white_bedroom_set_1796393396586.jpg',
       '/assets/images/product_bedroom_suite_1796391227352.jpg'
     ],
     published: true,
@@ -436,12 +731,87 @@ export const DEFAULT_PRODUCTS: Product[] = [
     image: '/assets/images/product_led_storage_bed_1796391228695.jpg',
     gallery: [
       '/assets/images/product_led_storage_bed_1796391228695.jpg',
-      '/assets/images/category_bedroom_1786538819887.jpg'
+      '/assets/images/product_velvet_storage_bed_1796393397610.jpg'
     ],
     isFeatured: true,
     isNew: true,
     published: true,
     tags: ['LED Bed', 'Wingback Bed', 'Custom Bed', 'Tufted', 'Canadian Made']
+  },
+  {
+    id: 'nh-209',
+    name: 'North Haven Atelier Custom Scandi Platform Bed',
+    slug: 'atelier-custom-scandi-platform-bed',
+    sku: 'NH-ATL-209',
+    category: 'North Haven Atelier Custom',
+    subcategory: 'Custom Platform Beds',
+    description:
+      'Hand-built to order in Toronto under the North Haven Atelier Canadian workshop program. Customize headboard height (48"–66"), fabric swatch (boucle, Belgian linen, performance velvet, leatherette), and walnut leg stain.',
+    shortDescription:
+      'Custom Canadian-made Scandi low-profile platform bed tailored in 25+ showroom fabrics.',
+    price: '$1,649',
+    material: '100% Canadian Kiln-Dried Softwood, Custom Designer Swatch Textiles',
+    color: '25+ Custom Velvet, Boucle & Linen Swatches',
+    finish: 'Bespoke Tailored Upholstery',
+    dimensions: 'Twin / Double / Queen / King • Custom Headboard 48"–66" H',
+    features: [
+      'Custom built to order right here in Toronto, Ontario',
+      'Choice of low-profile platform base or deep box-spring rail depth',
+      'Over 25 stain-resistant designer fabrics available at 120 Norfinch Dr',
+      'Adjustable headboard height from 48" to 66"'
+    ],
+    specifications: {
+      'Workshop': 'North Haven Atelier — Toronto Custom Benchmade',
+      'Lead Time': '14–21 Days Custom Craftsmanship',
+      'Sizes': 'Twin, Double, Queen, King, Cal King'
+    },
+    availability: 'Custom Order',
+    leadTime: '2-3 Weeks',
+    image: '/assets/images/product_tufted_bench_ottoman_1796393398275.jpg',
+    gallery: [
+      '/assets/images/product_tufted_bench_ottoman_1796393398275.jpg',
+      '/assets/images/category_bedroom_1786538819887.jpg'
+    ],
+    isFeatured: true,
+    isNew: true,
+    published: true,
+    tags: ['Atelier Custom', 'Canadian Made', 'Platform Bed', 'Custom Fabric']
+  },
+  {
+    id: 'nh-210',
+    name: 'North Haven Atelier Hydraulic Storage & Daybed',
+    slug: 'atelier-hydraulic-storage-daybed',
+    sku: 'NH-ATL-210',
+    category: 'North Haven Atelier Custom',
+    subcategory: 'Hydraulic Daybeds & Storage',
+    description:
+      'Dual-purpose Canadian craftsmanship combining deep hydraulic gas-lift under-mattress storage or custom trundle daybeds tailored in luxury tufted upholstery for condos, guest rooms, and primary suites.',
+    shortDescription:
+      'Canadian bespoke hydraulic lift storage bed and custom tufted daybed collection.',
+    price: '$1,899',
+    material: 'Heavy-Duty Pneumatic Gas-Lift Pistons, Solid Spruce Frame, Velvet/Linen',
+    color: 'Custom Oatmeal, Pewter, Sand, Espresso Velvet',
+    finish: 'Button or Diamond-Tufted Custom Upholstery',
+    dimensions: 'Twin / Double / Queen / King • Under-Bed Vault: 10.5" Deep',
+    features: [
+      'Effortless twin pneumatic gas pistons lift entire mattress smoothly',
+      'Seals cleanly against floor dust with full fabric deck cover',
+      'Available in custom headboard silhouettes and trundle daybeds'
+    ],
+    specifications: {
+      'Workshop': 'North Haven Atelier — Toronto',
+      'Storage Vault': 'Full Mattress Footprint (22–34 cu ft)'
+    },
+    availability: 'Custom Order',
+    leadTime: '2-3 Weeks',
+    image: '/assets/images/product_velvet_storage_bed_1796393397610.jpg',
+    gallery: [
+      '/assets/images/product_velvet_storage_bed_1796393397610.jpg',
+      '/assets/images/product_led_storage_bed_1796391228695.jpg'
+    ],
+    isNew: true,
+    published: true,
+    tags: ['Hydraulic Storage Bed', 'Daybed', 'Atelier', 'Canadian Made']
   },
   {
     id: 'nh-115',
@@ -514,6 +884,42 @@ export const DEFAULT_PRODUCTS: Product[] = [
     tags: ['Steel Bunk', 'Bedframe', 'Twin Bunk', 'Metal Frame']
   },
   {
+    id: 'nh-211',
+    name: 'NH-T51 Heavy-Duty Adjustable Steel Bedframe',
+    slug: 'nh-t51-heavy-duty-adjustable-bedframe',
+    sku: 'NH-FRM-211',
+    category: 'Bunk Beds & Bedframes',
+    subcategory: 'Adjustable Metal Frames',
+    description:
+      'Engineered to support Twin, Double, or Queen mattresses and headboards with rock-solid zero-creak stability. Built from reinforced high-carbon angle steel with 4 heavy-duty locking casters, 2 wide floor glides, and triple center support legs.',
+    shortDescription:
+      'Universal Twin/Double/Queen heavy-gauge adjustable steel bedframe with center rail.',
+    price: '$149',
+    material: 'High-Carbon Angle Iron Steel, Anti-Rust Matte Black Finish',
+    color: 'Matte Graphite Black',
+    finish: 'Electrostatic Powder Coated Steel',
+    dimensions: 'Adjustable 39" / 54" / 60" W x 70" L x 7.5" Floor Clearance',
+    features: [
+      'Keyhole slot system adjusts effortlessly across Twin, Full, and Queen',
+      'Includes headboard bracket plates + 4 casters + 2 glides',
+      'Recessed tapered safety leg alignment prevents toe stubs',
+      'Tool-free 5-minute snap-lock assembly'
+    ],
+    specifications: {
+      'Model Code': 'NH-T51 Adjustable Frame',
+      'Fits Sizes': 'Twin (39"), Double (54"), Queen (60")',
+      'Load Rating': '2,200 lbs Static Distributed'
+    },
+    availability: 'In Stock',
+    leadTime: 'Same-Day Showroom Pickup',
+    image: '/assets/images/product_steel_bedframe_1796393397729.jpg',
+    gallery: ['/assets/images/product_steel_bedframe_1796393397729.jpg'],
+    isFeatured: true,
+    isNew: true,
+    published: true,
+    tags: ['Bedframe', 'NH-T51', 'Steel Frame', 'Queen Frame']
+  },
+  {
     id: 'nh-117',
     name: 'Calacatta Sintered Stone 7-Piece Dining Set',
     slug: 'calacatta-sintered-stone-dining-set',
@@ -545,12 +951,117 @@ export const DEFAULT_PRODUCTS: Product[] = [
     image: '/assets/images/product_marble_dining_set_1796391229092.jpg',
     gallery: [
       '/assets/images/product_marble_dining_set_1796391229092.jpg',
+      '/assets/images/product_fauxmarble_dining_1796393399441.jpg',
       '/assets/images/category_dining_1786538832000.jpg'
     ],
     isFeatured: true,
     isNew: true,
     published: true,
     tags: ['Marble Dining', 'Sintered Stone', 'Dining Set', 'Dining Chairs']
+  },
+  {
+    id: 'nh-214',
+    name: 'NH-3201 High-Gloss Faux Marble 5-Piece Dining Set',
+    slug: 'nh-3201-high-gloss-faux-marble-dining-set',
+    sku: 'NH-DNG-214',
+    category: 'Dining Sets & Chairs',
+    subcategory: 'Faux Marble Tables',
+    description:
+      'Sleek modern rectangular dining table crowned with a UV-sealed high-gloss white faux marble slab and anchored by sculptural matte black steel architectural legs, paired with four tailored charcoal linen chairs.',
+    shortDescription:
+      'High-gloss white marble-vein dining table with matte black steel base & 4 linen chairs.',
+    price: '$1,449',
+    material: 'UV High-Gloss Engineered Marble Top, Powder-Coated Black Steel, Linen Chairs',
+    color: 'Carrera High-Gloss / Matte Black Base',
+    finish: 'Mirror-Gloss Sealed Top',
+    dimensions: 'Table: 63" L x 35.5" W x 30" H (Seats 4-6)',
+    features: [
+      'High-gloss sealed tabletop resists moisture and daily dining spills',
+      'Bold geometric open-arch matte black steel undercarriage',
+      'Includes 4 contoured charcoal performance linen chairs'
+    ],
+    specifications: {
+      'Model Code': 'NH-3201 Series',
+      'Seating': '4 to 6 Guests',
+      'Tabletop Finish': 'High-Gloss Engineered Stone Veneer'
+    },
+    availability: 'In Stock',
+    leadTime: '2-4 Business Days',
+    image: '/assets/images/product_fauxmarble_dining_1796393399441.jpg',
+    gallery: [
+      '/assets/images/product_fauxmarble_dining_1796393399441.jpg',
+      '/assets/images/product_marble_dining_set_1796391229092.jpg'
+    ],
+    isFeatured: true,
+    isNew: true,
+    published: true,
+    tags: ['NH-3201', 'Faux Marble', 'Dining Table', '5-Piece Dining Set']
+  },
+  {
+    id: 'nh-212',
+    name: 'NH-3106 Classic Espresso & Linen 5-Piece Dining Set',
+    slug: 'nh-3106-classic-5pc-dining-set',
+    sku: 'NH-DNG-212',
+    category: 'Dining Sets & Chairs',
+    subcategory: 'Solid Wood Tables',
+    description:
+      'Compact architectural proportions meet everyday resilience. Crafted in warm rich espresso hardwood, the NH-3106 5-Piece Dinette includes a 48-inch rectangular table and four cushioned grey/oatmeal linen high-back dining chairs.',
+    shortDescription:
+      'Compact 5-piece espresso wood dinette set with four cushioned linen dining chairs.',
+    price: '$1,199',
+    material: 'Solid Malaysian Rubberwood & Ash Veneer, Performance Linen',
+    color: 'Rich Espresso / Warm Oatmeal Seats',
+    finish: 'Satin Protective Polyurethane',
+    dimensions: 'Table: 48" L x 36" W x 30" H | Chairs: 18"W x 38"H',
+    features: [
+      'Ideal proportions for apartments, breakfast nooks, and townhouses',
+      'Includes 1 Dining Table + 4 Linen Upholstered Chairs',
+      'Wide supportive high-back ergonomic posture frame'
+    ],
+    specifications: {
+      'Model Code': 'NH-3106 / 248 Series',
+      'Set Pieces': '5-Piece Set (Table + 4 Chairs)'
+    },
+    availability: 'In Stock',
+    leadTime: '2-4 Business Days',
+    image: '/assets/images/category_dining_1786538832000.jpg',
+    gallery: ['/assets/images/category_dining_1786538832000.jpg'],
+    isFeatured: true,
+    published: true,
+    tags: ['NH-3106', 'Dinette', '5-Piece Dining', 'Condo Dining']
+  },
+  {
+    id: 'nh-213',
+    name: 'NH-3107 Extended Espresso Solid Wood 7-Piece Dining Set',
+    slug: 'nh-3107-espresso-7pc-dining-set',
+    sku: 'NH-DNG-213',
+    category: 'Dining Sets & Chairs',
+    subcategory: 'Solid Wood Tables',
+    description:
+      'Built for family dinners and formal hosting, the NH-3107 pairs an espresso solid-wood expandable dining table (with removable 18-inch butterfly extension leaf) with six beige/taupe linen upholstered dining chairs.',
+    shortDescription:
+      'Extendable espresso wood dining table (66"–84") complete with 6 upholstered chairs.',
+    price: '$1,599',
+    material: 'Solid Hardwood & Acacia Veneer, High-Density Cushioned Chairs',
+    color: 'Deep Espresso Walnut / Taupe Linen',
+    finish: 'Hand-Rubbed Satin Walnut',
+    dimensions: 'Table: 66" (84" w/ Leaf) L x 40" W x 30" H (Seats 6-8)',
+    features: [
+      'Self-storing 18" extension leaf expands seating from 6 to 8 effortlessly',
+      'Padded beige linen seats & tufted backs for multi-hour dining comfort',
+      'Corner-blocked apron joinery prevents wobbling over time'
+    ],
+    specifications: {
+      'Model Code': 'NH-3107 / 250 Series',
+      'Extension Leaf': 'Yes — 18" Butterfly Leaf Included',
+      'Set Pieces': '7-Piece Set (Table + 6 Chairs)'
+    },
+    availability: 'In Stock',
+    leadTime: '3-5 Business Days',
+    image: '/assets/images/category_dining_1786538832000.jpg',
+    gallery: ['/assets/images/category_dining_1786538832000.jpg'],
+    published: true,
+    tags: ['NH-3107', 'Extendable Table', '7-Piece Dining', 'Espresso']
   },
   {
     id: 'nh-108',
@@ -587,6 +1098,40 @@ export const DEFAULT_PRODUCTS: Product[] = [
     isFeatured: true,
     published: true,
     tags: ['Dining Set', 'Solid Oak', 'Dining Room']
+  },
+  {
+    id: 'nh-215',
+    name: 'Vaughan Champagne Velvet Dining Chairs (Set of 2)',
+    slug: 'vaughan-velvet-dining-chairs-pair',
+    sku: 'NH-CHR-215',
+    category: 'Dining Sets & Chairs',
+    subcategory: 'Dining Chairs',
+    description:
+      'Curved ergonomic wrap-around dining chairs upholstered in velvety champagne taupe microfiber over high-resilience pocket foam, supported by tapered bronze steel legs tipped with brushed brass feet.',
+    shortDescription:
+      'Pair of ergonomic champagne velvet dining chairs with bronze & brushed brass legs.',
+    price: '$429',
+    material: 'Performance Champagne Velvet, Powder-Coated Steel, Brass Caps',
+    color: 'Champagne Taupe / Brushed Brass Tips',
+    finish: 'Soft Micro-Velvet & Matte Bronze',
+    dimensions: '20.5" W x 23" D x 34" H (Seat Height: 18.5")',
+    features: [
+      'Sold as matched pair of 2 chairs (Mix & Match with any Dining Table)',
+      'Welted contrast piping & lumbar hug curve for long dinners',
+      'Water-repellent wipe-clean performance velvet pile'
+    ],
+    specifications: {
+      'Sold As': 'Set of 2 Chairs',
+      'Weight Capacity': '300 lbs per chair',
+      'Seat Height': '18.5 Inches (Standard Dining Height)'
+    },
+    availability: 'In Stock',
+    leadTime: '2-3 Business Days',
+    image: '/assets/images/product_dining_chairs_pair_1796393397758.jpg',
+    gallery: ['/assets/images/product_dining_chairs_pair_1796393397758.jpg'],
+    isNew: true,
+    published: true,
+    tags: ['Dining Chairs', 'Velvet Chairs', 'Pair', 'Brass']
   },
   {
     id: 'nh-118',
@@ -664,7 +1209,7 @@ export const DEFAULT_PRODUCTS: Product[] = [
     name: 'Belgrave Sculptural Lounge Chair',
     slug: 'belgrave-sculptural-lounge-chair',
     sku: 'NH-CHR-107',
-    category: 'Accent Chairs',
+    category: 'Accent Chairs & Benches',
     subcategory: 'Lounge Chairs',
     description:
       'Sculptural solid walnut frame cradling an enveloping taupe boucle seat. Designed to anchor a reading corner, primary bedroom, or living room seating arrangement.',
@@ -693,37 +1238,38 @@ export const DEFAULT_PRODUCTS: Product[] = [
     tags: ['Accent Chair', 'Lounge Chair', 'Walnut']
   },
   {
-    id: 'nh-106',
-    name: 'Organic Washed Linen Duvet Set',
-    slug: 'organic-washed-linen-duvet-set',
-    sku: 'NH-BDD-106',
-    category: 'Bedding',
-    subcategory: 'Linen Duvet Sets',
+    id: 'nh-217',
+    name: 'Eglinton Boucle Hinged Storage Bench & Ottoman',
+    slug: 'eglinton-boucle-storage-bench',
+    sku: 'NH-ACC-217',
+    category: 'Accent Chairs & Benches',
+    subcategory: 'Storage Benches & Ottomans',
     description:
-      'Stonewashed European flax linen woven for effortless drape, natural thermoregulation, and cloud-soft texture that grows even softer with every wash.',
+      'Handcrafted end-of-bed and entryway storage bench wrapped in heavy textured oatmeal boucle over a warm solid walnut plinth with turned brass-capped feet and safety soft-close lid hinges.',
     shortDescription:
-      'Stonewashed 100% organic flax linen duvet cover and two matching shams.',
-    price: '$289',
-    material: '100% OEKO-TEX Certified European Flax Linen',
-    color: 'Warm Oatmeal & Pure White',
-    finish: 'Stonewashed Matte Finish',
-    dimensions: 'Queen (90" x 92") | King (106" x 92")',
+      'Soft-close hinged boucle storage bench on solid walnut & brass-tipped legs.',
+    price: '$499',
+    material: 'Heathered Oatmeal Boucle, Solid Walnut Base, Brass Leg Caps',
+    color: 'Warm Oatmeal Boucle / Walnut',
+    finish: 'Tailored French Welted Edges',
+    dimensions: '52" W x 18.5" D x 19" H',
     features: [
-      'Breathable all-season temperature regulation',
-      'Interior corner duvet ties and hidden coconut buttons',
-      'Includes duvet cover and two envelope pillow shams'
+      'Generous blanket & throw storage interior compartment',
+      'Dual safety soft-close lid stays prevent sudden slamming',
+      'Perfect width for Queen or King bed footboards & mudrooms'
     ],
     specifications: {
-      'Weave Weight': '175 GSM Luxury Linen',
-      'Certification': 'OEKO-TEX Standard 100'
+      'Storage Volume': '4.6 Cubic Feet',
+      'Lid Hinge': 'Twin Soft-Close Stay Arms'
     },
     availability: 'In Stock',
-    leadTime: '1-3 Business Days',
-    image: '/assets/images/category_bedding_linen_1796358998498.jpg',
-    gallery: ['/assets/images/category_bedding_linen_1796358998498.jpg'],
+    leadTime: '2-3 Business Days',
+    image: '/assets/images/product_tufted_bench_ottoman_1796393398275.jpg',
+    gallery: ['/assets/images/product_tufted_bench_ottoman_1796393398275.jpg'],
+    isFeatured: true,
     isNew: true,
     published: true,
-    tags: ['Bedding', 'Linen', 'Duvet Set']
+    tags: ['Storage Bench', 'Ottoman', 'Bedroom Bench', 'Accessories']
   },
   {
     id: 'nh-120',
@@ -760,6 +1306,73 @@ export const DEFAULT_PRODUCTS: Product[] = [
     ],
     published: true,
     tags: ['Mattress', 'Orthopedic', 'Firm Support']
+  },
+  {
+    id: 'nh-216',
+    name: 'NH-10" High-Density Canadian Foam Mattress (T12/T22/T32)',
+    slug: 'nh-10-high-density-foam-mattress',
+    sku: 'NH-MAT-216',
+    category: 'Mattresses',
+    subcategory: 'High-Density Foam',
+    description:
+      'Practical Canadian high-density therapeutic foam core mattress ideal for bunk beds, guest bedrooms, platform bases, and kids rooms. Available in Twin (39"x74"), Double (54"x74"), and Queen (60"x80") profiles.',
+    shortDescription:
+      'CertiPUR-US 10" high-density Canadian foam mattress built for bunks, trundles, and platform beds.',
+    price: 'From $399',
+    material: 'High-Density Canadian Support Foam, Breathable Organic Stretch Knit',
+    color: 'Soft Cream Knit',
+    finish: 'Low-Profile Quilted Top',
+    dimensions: 'Twin (39"x74"x10") / Double (54"x74"x10") / Queen (60"x80"x10")',
+    features: [
+      'Model sizes NH-T12-S (Twin), NH-T22-D (Double), NH-T32-Q (Queen)',
+      '10-inch safety height approved for upper staircase bunk beds',
+      'Zero spring squeak — quiet motion isolation & firm body support'
+    ],
+    specifications: {
+      'Model Codes': 'NH-T12-S / NH-T22-D / NH-T32-Q',
+      'Height': '10 Inches (Bunk Safe)',
+      'Origin': 'Made in Canada'
+    },
+    availability: 'In Stock',
+    leadTime: 'Free Delivery Canada Wide',
+    image: '/assets/images/product_cloud_mattress_1796358996894.jpg',
+    gallery: ['/assets/images/product_cloud_mattress_1796358996894.jpg'],
+    isNew: true,
+    published: true,
+    tags: ['10-Inch Mattress', 'Bunk Mattress', 'Foam Mattress', 'Canadian Made']
+  },
+  {
+    id: 'nh-106',
+    name: 'Organic Washed Linen Duvet Set',
+    slug: 'organic-washed-linen-duvet-set',
+    sku: 'NH-BDD-106',
+    category: 'Bedding',
+    subcategory: 'Linen Duvet Sets',
+    description:
+      'Stonewashed European flax linen woven for effortless drape, natural thermoregulation, and cloud-soft texture that grows even softer with every wash.',
+    shortDescription:
+      'Stonewashed 100% organic flax linen duvet cover and two matching shams.',
+    price: '$289',
+    material: '100% OEKO-TEX Certified European Flax Linen',
+    color: 'Warm Oatmeal & Pure White',
+    finish: 'Stonewashed Matte Finish',
+    dimensions: 'Queen (90" x 92") | King (106" x 92")',
+    features: [
+      'Breathable all-season temperature regulation',
+      'Interior corner duvet ties and hidden coconut buttons',
+      'Includes duvet cover and two envelope pillow shams'
+    ],
+    specifications: {
+      'Weave Weight': '175 GSM Luxury Linen',
+      'Certification': 'OEKO-TEX Standard 100'
+    },
+    availability: 'In Stock',
+    leadTime: '1-3 Business Days',
+    image: '/assets/images/category_bedding_linen_1796358998498.jpg',
+    gallery: ['/assets/images/category_bedding_linen_1796358998498.jpg'],
+    isNew: true,
+    published: true,
+    tags: ['Bedding', 'Linen', 'Duvet Set']
   }
 ];
 
@@ -768,45 +1381,45 @@ export const DEFAULT_CATEGORIES: Category[] = [
     id: 'cat-1',
     name: 'Sofas & Sectionals',
     slug: 'sofas-and-sectionals',
-    description: 'Modular sectionals, reversible pull-out sleeper sectionals, power reclining sets, and tailored sofas.',
+    description: 'Modular sectionals, reversible pull-out sleeper sectionals (NH-1226), power reclining sets, and sofa beds.',
     image: '/assets/images/hero_luna_sectional_1796358996933.jpg',
     subcategories: ['Sectionals', 'Pull-Out Sleeper Sectionals', 'Sofas', 'Power Reclining Sets', 'Sofa Beds & Futons'],
     displayOrder: 1
   },
   {
-    id: 'cat-2',
-    name: 'Mattresses',
-    slug: 'mattresses',
-    description: 'Hybrid pocket-coil, orthopedic firm, and pressure-relieving plush mattresses with a 120-night trial.',
-    image: '/assets/images/product_royal_mattress_1796358997224.jpg',
-    subcategories: ['Hybrid Mattresses', 'Plush Memory Foam', 'Orthopedic Support'],
-    displayOrder: 2
-  },
-  {
     id: 'cat-3',
     name: 'Beds & Bedroom Sets',
     slug: 'beds-and-bedroom-sets',
-    description: 'Complete contemporary bedroom suites, sleigh beds, custom LED wingback storage beds, and upholstered frames.',
-    image: '/assets/images/product_bedroom_suite_1796391227352.jpg',
+    description: 'Complete bedroom suites (Felicia, Katrina, Charley, Jenna, Olivia, Ashford, Wellington) and velvet/LED storage beds.',
+    image: '/assets/images/product_velvet_storage_bed_1796393397610.jpg',
     subcategories: ['Bedroom Suites', 'Upholstered Beds', 'LED & Storage Beds', 'Sleigh Beds'],
+    displayOrder: 2
+  },
+  {
+    id: 'cat-9',
+    name: 'North Haven Atelier Custom',
+    slug: 'north-haven-atelier',
+    description: 'Custom Canadian-made Scandi platform beds, adjustable headboards, and hydraulic storage beds crafted in 25+ fabrics.',
+    image: '/assets/images/product_led_storage_bed_1796391228695.jpg',
+    subcategories: ['Custom Platform Beds', 'Hydraulic Daybeds & Storage'],
     displayOrder: 3
   },
   {
     id: 'cat-7',
     name: 'Bunk Beds & Bedframes',
     slug: 'bunk-beds',
-    description: 'Solid wood storage staircase bunk beds, steel twin bunk frames, and heavy-duty foundations.',
+    description: 'Solid pine storage staircase bunk beds, steel twin bunk beds, and NH-T51 heavy-duty adjustable metal bedframes.',
     image: '/assets/images/category_bunk_bed_1796391226305.jpg',
-    subcategories: ['Staircase Bunks', 'Metal Bunks & Bedframes'],
+    subcategories: ['Staircase Bunks', 'Metal Bunks & Bedframes', 'Adjustable Metal Frames'],
     displayOrder: 4
   },
   {
     id: 'cat-6',
     name: 'Dining Sets & Chairs',
     slug: 'dining-sets',
-    description: 'Sintered Calacatta marble tables, solid white oak dining tables, and upholstered dining chairs.',
-    image: '/assets/images/product_marble_dining_set_1796391229092.jpg',
-    subcategories: ['Marble & Glass Dining', 'Solid Wood Tables', 'Dining Chairs'],
+    description: 'Calacatta sintered stone tables, NH-3201 high-gloss faux marble tables, NH-3106/3107 wood sets, and dining chairs.',
+    image: '/assets/images/product_fauxmarble_dining_1796393399441.jpg',
+    subcategories: ['Marble & Glass Dining', 'Faux Marble Tables', 'Solid Wood Tables', 'Dining Chairs'],
     displayOrder: 5
   },
   {
@@ -820,12 +1433,21 @@ export const DEFAULT_CATEGORIES: Category[] = [
   },
   {
     id: 'cat-5',
-    name: 'Accent Chairs',
+    name: 'Accent Chairs & Benches',
     slug: 'accent-chairs',
-    description: 'Sculptural solid walnut lounge chairs and plush swivel accents.',
-    image: '/assets/images/category_accent_chair_1796358998526.jpg',
-    subcategories: ['Lounge Chairs', 'Swivel Chairs'],
+    description: 'Sculptural solid walnut lounge chairs, swivel seating, and boucle hinged storage benches.',
+    image: '/assets/images/product_tufted_bench_ottoman_1796393398275.jpg',
+    subcategories: ['Lounge Chairs', 'Storage Benches & Ottomans'],
     displayOrder: 7
+  },
+  {
+    id: 'cat-2',
+    name: 'Mattresses',
+    slug: 'mattresses',
+    description: 'Hybrid pocket-coil, orthopedic firm, plush Eurotop, and 10" high-density Canadian foam mattresses.',
+    image: '/assets/images/product_royal_mattress_1796358997224.jpg',
+    subcategories: ['Hybrid Mattresses', 'Plush Memory Foam', 'Orthopedic Support', 'High-Density Foam'],
+    displayOrder: 8
   },
   {
     id: 'cat-4',
@@ -834,7 +1456,7 @@ export const DEFAULT_CATEGORIES: Category[] = [
     description: 'Stonewashed organic flax linen duvet covers, sheets, and supportive down pillows.',
     image: '/assets/images/category_bedding_linen_1796358998498.jpg',
     subcategories: ['Linen Duvet Sets', 'Sheet Sets', 'Down Pillows'],
-    displayOrder: 8
+    displayOrder: 9
   }
 ];
 
@@ -894,8 +1516,8 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
   {
     id: 'sec-featured',
     type: 'featured_products',
-    title: 'CURATED ROOM ESSENTIALS',
-    subtitle: 'New arrivals across Dining, Bunk Beds, Bedroom Suites & Occasional Tables',
+    title: 'FULL TORONTO SHOWROOM CATALOG',
+    subtitle: 'Bedroom Suites (Felicia, Katrina, Jenna), Pull-Out Sectionals, Bunk Beds, Bedframes & Dining Sets',
     buttonText: 'EXPLORE ALL',
     buttonUrl: '/shop',
     enabled: true,
@@ -973,10 +1595,11 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
           { label: 'All Furniture & Mattresses', url: '/shop' },
           { label: 'Sofas & Sectionals', url: '/category/sofas-and-sectionals' },
           { label: 'Beds & Bedroom Sets', url: '/category/beds-and-bedroom-sets' },
+          { label: 'North Haven Atelier Custom', url: '/category/north-haven-atelier' },
           { label: 'Bunk Beds & Bedframes', url: '/category/bunk-beds' },
           { label: 'Dining Sets & Chairs', url: '/category/dining-sets' },
           { label: 'Coffee & Occasional Tables', url: '/category/coffee-tables' },
-          { label: 'Accent Chairs', url: '/category/accent-chairs' }
+          { label: 'Accent Chairs & Benches', url: '/category/accent-chairs' }
         ]
       },
       {
@@ -987,7 +1610,8 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
           { label: 'All Mattresses', url: '/category/mattresses' },
           { label: 'Hybrid Mattresses', url: '/category/mattresses?sub=Hybrid%20Mattresses' },
           { label: 'Plush Memory Foam', url: '/category/mattresses?sub=Plush%20Memory%20Foam' },
-          { label: 'Orthopedic Support', url: '/category/mattresses?sub=Orthopedic%20Support' }
+          { label: 'Orthopedic Support', url: '/category/mattresses?sub=Orthopedic%20Support' },
+          { label: 'High-Density Foam (T12/T22/T32)', url: '/category/mattresses?sub=High-Density%20Foam' }
         ]
       },
       {
@@ -1027,10 +1651,10 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
         links: [
           { id: 'lnk-sofas', label: 'Sofas & Sectionals', url: '/category/sofas-and-sectionals' },
           { id: 'lnk-beds', label: 'Beds & Bedroom Sets', url: '/category/beds-and-bedroom-sets' },
+          { id: 'lnk-atelier', label: 'Atelier Custom Beds', url: '/category/north-haven-atelier' },
           { id: 'lnk-bunks', label: 'Bunk Beds & Bedframes', url: '/category/bunk-beds' },
-          { id: 'lnk-mattresses', label: 'Mattresses', url: '/category/mattresses' },
           { id: 'lnk-dining', label: 'Dining Sets & Chairs', url: '/category/dining-sets' },
-          { id: 'lnk-coffee', label: 'Coffee & Occasional Tables', url: '/category/coffee-tables' }
+          { id: 'lnk-mattresses', label: 'Mattresses', url: '/category/mattresses' }
         ]
       },
       {
@@ -1064,13 +1688,13 @@ export const DEFAULT_AI_SETTINGS: AISettings = {
   enabled: true,
   botName: 'North Haven Concierge',
   welcomeMessage:
-    'Hello! Welcome to North Haven. How can I help you choose the right sofa, bedroom suite, bunk bed, dining table, or mattress today?',
+    'Hello! Welcome to North Haven. How can I help you choose the right sofa, bedroom suite (Felicia, Katrina, Ashford), bunk bed, dining set, or mattress today?',
   systemInstructions:
-    'You are the official Furniture & Sleep Concierge for NORTH HAVEN (northhavenca.com). Be warm, articulate, and helpful. Reference our real catalog items (Luna Modular Sectional Sofa, Norfinch Reversible Pull-Out Sleeper Sectional, St. Clair Power Reclining Sofa Set, Ashford Contemporary 5-Piece Bedroom Suite, Wellington Sleigh Solid Wood Bedroom Set, Champagne Wingback LED Halo Storage Bed, Muskoka Twin-Over-Full Staircase Bunk Bed, Calacatta Sintered Stone Dining Set, Kensington 3-Piece Marble & Brass Table Set, Royal Comfort Mattress, Cloud Plush Mattress) and mention our 120-night sleep trial, 15-year warranty, free Canada-wide delivery, and North York showroom at 120 Norfinch Dr.',
+    'You are the official Furniture & Sleep Concierge for NORTH HAVEN (northhavenca.com). Be warm, articulate, and helpful. Reference our full North Haven catalog: Sofas & Sectionals (Luna Modular Sectional, Norfinch NH-1226 Reversible Pull-Out Sleeper Sectional, St. Clair Power Reclining Set, Aria Linen Sofa, Yorkville Click-Clack Sofa Bed), Beds & Bedroom Suites (Felicia, Katrina, Charley, Jenna, Olivia, Ashford, Wellington, NH-2196 Winged Bed, NH-2334 Velvet Gold-Trim 4-Drawer Storage Bed, NH-2178 Shelved Storage Bed, Champagne Wingback LED Bed, North Haven Atelier Custom Scandi & Hydraulic Lift Beds), Bunk Beds & Bedframes (Muskoka Twin-Over-Full Staircase Bunk, Aurora Steel Bunk, NH-T51 Adjustable Steel Frame), Dining Sets (Calacatta Sintered Stone, NH-3201 High-Gloss Faux Marble, NH-3106 Classic Espresso, NH-3107 Extended Espresso, Montcalm Solid Oak, Vaughan Champagne Velvet Dining Chairs), Coffee Tables (Kensington 3-Piece Marble Set, Halifax Wood Set), Accent Chairs & Benches (Belgrave Lounge Chair, Eglinton Boucle Storage Bench), and Mattresses (Royal Comfort, Cloud Plush, Orthopedic Firm, NH-10" High-Density Canadian Foam). Mention our 120-night sleep trial, 15-year warranty, free Canada-wide delivery, and North York showroom at 120 Norfinch Dr.',
   suggestedQuestions: [
-    'Show me pull-out sleeper sectionals with storage',
-    'Compare Ashford vs Wellington Bedroom Suites',
-    'Tell me about the Muskoka Staircase Bunk Bed',
+    'Show me pull-out sleeper sectionals (NH-1226)',
+    'Compare Felicia, Katrina, and Ashford Bedroom Suites',
+    'Tell me about NH-2334 Velvet Storage Bed',
     'Where is your North York showroom located?'
   ],
   whatsAppCtaText: 'Inquire on WhatsApp (+1 438-985-7452)',
@@ -1083,7 +1707,7 @@ export const DEFAULT_PAGES: CustomPage[] = [
     title: 'Our Story',
     slug: 'our-story',
     content:
-      'Founded in Canada with a passion for quiet luxury and restorative rest, North Haven crafts enduring sofas, pull-out sectionals, solid wood bedroom suites, bunk beds, sintered stone dining sets, and hybrid mattresses. Every silhouette combines kiln-dried hardwood joinery, OEKO-TEX certified textiles, and timeless proportions made for everyday living.\n\nVisit our flagship showroom at 120 Norfinch Dr, North York, or explore online with free delivery Canada wide.',
+      'Founded in Canada with a passion for quiet luxury and restorative rest, North Haven crafts enduring sofas, pull-out sectionals, complete bedroom suites, bunk beds, sintered stone dining sets, and hybrid mattresses. Every silhouette combines kiln-dried hardwood joinery, OEKO-TEX certified textiles, and timeless proportions made for everyday living.\n\nVisit our flagship showroom at 120 Norfinch Dr, North York, or explore online with free delivery Canada wide.',
     seoTitle: 'Our Story | North Haven Fine Furniture',
     seoDescription: 'Discover the craftsmanship, Canadian heritage, and materials behind North Haven furniture and mattresses.',
     published: true,
