@@ -53,6 +53,7 @@ export interface HomepageSection {
     | 'promo_split'
     | 'location_map'
     | 'studio_3d'
+    | 'mattresses'
     | 'custom_text';
   title: string;
   subtitle?: string;
@@ -224,4 +225,57 @@ export interface AIMessage {
   role: 'user' | 'model';
   content: string;
   recommendedProductIds?: string[];
+}
+
+export interface OrderItem {
+  productId: string;
+  name: string;
+  sku: string;
+  image: string;
+  price: string;
+  unitPrice: number;
+  quantity: number;
+  selectedVariant?: string;
+}
+
+export type OrderStatus = 'pending' | 'confirmed' | 'out_for_delivery' | 'delivered' | 'cancelled';
+
+export interface Order {
+  id: string;
+  orderNumber: string;
+  userId?: number | null;
+  customerName: string;
+  customerPhone: string;
+  customerEmail: string;
+  deliveryAddress: string;
+  city: string;
+  province: string;
+  postalCode: string;
+  paymentMethod: 'Cash on Delivery';
+  items: OrderItem[];
+  subtotal: number;
+  deliveryFee: number;
+  total: number;
+  status: OrderStatus;
+  notes?: string;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface UserAccount {
+  id: number;
+  name: string;
+  username: string;
+  email: string;
+  phone: string;
+  address: string;
+  city: string;
+  province: string;
+  role: 'customer' | 'admin';
+  status: 'active' | 'suspended';
+  notes?: string;
+  orderCount?: number;
+  hasPassword?: boolean;
+  createdAt: string;
+  updatedAt: string;
 }

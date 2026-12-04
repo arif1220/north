@@ -5,6 +5,9 @@ import {
   CustomPage,
   HomepageSection,
   MediaItem,
+  Order,
+  OrderItem,
+  OrderStatus,
   Product,
   SiteSettings
 } from '../src/types/index.js';
@@ -239,4 +242,88 @@ export function sanitizeAISettings(current: AISettings, incoming: Partial<AISett
 
 export function isValidMediaItem(item: unknown): item is MediaItem {
   return Boolean(item && typeof item === 'object' && 'id' in item && 'url' in item);
+}
+
+export const VALID_ORDER_STATUSES = new Set<OrderStatus>([
+  'pending',
+  'confirmed',
+  'out_for_delivery',
+  'delivered',
+  'cancelled'
+]);
+
+export function parseNumericPrice(priceStr?: string | number | null): number {
+  if (typeof priceStr === 'number') return Number.isFinite(priceStr) && priceStr > 0 ? priceStr : 0;
+  if (!priceStr) return 0;
+  const cleaned = String(priceStr).replace(/[^0-9.]/g, '');
+  const num = parseFloat(cleaned);
+  return Number.isFinite(num) && num > 0 ? num : 0;
+}
+
+export function normalizeOrderInput(
+  input: Record<string, unknown>,
+  userId?: number | null
+): Order | null {
+  const customerName = sanitizeText(input.customerName, 140);
+  const customerPhone = sanitizeText(input.customerPhone, 60);
+  const deliveryAddress = sanitizeText(input.deliveryAddress, 300);
+  const city = sanitizeText(input.city, 120);
+  if (!customerName || !customerPhone || !deliveryAddress) return null;
+
+  const rawItems = Array.isArray(input.items) ? input.items : [];
+  const items: OrderItem[] = [];
+  for (const raw of rawItems) {
+    if (!raw || typeof raw !== 'object') continue;
+    const item = raw as Record<string, unknown>;
+    const name = sanitizeText(item.name, 200);
+    if (!name) continue;
+    const qty = Math.max(1, Math.min(99, Math.floor(Number(item.quantity) || 1)));
+    const unitPrice = parseNumericPrice(
+      (item.unitPrice as number | string | undefined) ?? (item.price as string | undefined)
+    );
+    items.push({
+      productId: sanitizeText(item.productId, 100) || `custom-${items.length + 1}`,
+      name,
+      sku: sanitizeText(item.sku, 80) || 'NH-ITEM',
+      image: sanitizeSafeUrl(item.image, '/assets/images/hero_luna_sectional_1796358996933.jpg'),
+      price: sanitizeText(item.price, 60) || (unitPrice > 0 ? `$${unitPrice.toLocaleString()}` : '$0'),
+      unitPrice,
+      quantity: qty,
+      selectedVariant: sanitizeText(item.selectedVariant, 120) || undefined
+    });
+  }
+
+  if (items.length === 0) return null;
+
+  const subtotal = items.reduce((sum, i) => sum + i.unitPrice * i.quantity, 0);
+  const deliveryFee = 0; // Free Delivery Canada Wide
+  const total = subtotal + deliveryFee;
+  const now = new Date().toISOString();
+  const suffix = Math.floor(1000 + Math.random() * 9000);
+  const id = `ord-${Date.now()}-${suffix}`;
+  const orderNumber = `NH-${new Date().getFullYear()}-${suffix}`;
+  const requestedStatus = sanitizeText(input.status, 40) as OrderStatus;
+  const status: OrderStatus = VALID_ORDER_STATUSES.has(requestedStatus) ? requestedStatus : 'pending';
+
+  return {
+    id,
+    orderNumber,
+    userId: userId ?? null,
+    customerName,
+    customerPhone,
+    customerEmail: sanitizeText(input.customerEmail, 160),
+    deliveryAddress,
+    city: city || 'North York',
+    province: sanitizeText(input.province, 60) || 'ON',
+    postalCode: sanitizeText(input.postalCode, 30),
+    paymentMethod: 'Cash on Delivery',
+    items,
+    subtotal,
+    deliveryFee,
+    total,
+    status,
+    notes: sanitizeText(input.notes, 1000) || undefined,
+    createdAt: now,
+    updatedAt: now
+  };
 }

@@ -16,8 +16,12 @@ import {
   CustomPage,
   HomepageSection,
   MediaItem,
+  Order,
+  OrderItem,
+  OrderStatus,
   Product,
-  SiteSettings
+  SiteSettings,
+  UserAccount
 } from '../src/types/index.js';
 import {
   normalizeCategoryInput,
@@ -44,8 +48,16 @@ db.exec(`
   CREATE TABLE IF NOT EXISTS users (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     username TEXT NOT NULL UNIQUE COLLATE NOCASE,
+    name TEXT NOT NULL DEFAULT '',
+    email TEXT NOT NULL DEFAULT '',
+    phone TEXT NOT NULL DEFAULT '',
+    address TEXT NOT NULL DEFAULT '',
+    city TEXT NOT NULL DEFAULT '',
+    province TEXT NOT NULL DEFAULT 'ON',
     password_hash TEXT NOT NULL,
-    role TEXT NOT NULL DEFAULT 'admin',
+    role TEXT NOT NULL DEFAULT 'customer',
+    status TEXT NOT NULL DEFAULT 'active',
+    notes TEXT NOT NULL DEFAULT '',
     created_at TEXT NOT NULL,
     updated_at TEXT NOT NULL
   );
@@ -57,6 +69,29 @@ db.exec(`
     expires_at INTEGER NOT NULL,
     created_at TEXT NOT NULL,
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+  );
+
+  CREATE TABLE IF NOT EXISTS orders (
+    id TEXT PRIMARY KEY,
+    order_number TEXT NOT NULL UNIQUE,
+    user_id INTEGER,
+    customer_name TEXT NOT NULL,
+    customer_phone TEXT NOT NULL,
+    customer_email TEXT NOT NULL DEFAULT '',
+    delivery_address TEXT NOT NULL,
+    city TEXT NOT NULL DEFAULT '',
+    province TEXT NOT NULL DEFAULT 'ON',
+    postal_code TEXT NOT NULL DEFAULT '',
+    payment_method TEXT NOT NULL DEFAULT 'Cash on Delivery',
+    items_json TEXT NOT NULL DEFAULT '[]',
+    subtotal REAL NOT NULL DEFAULT 0,
+    delivery_fee REAL NOT NULL DEFAULT 0,
+    total REAL NOT NULL DEFAULT 0,
+    status TEXT NOT NULL DEFAULT 'pending',
+    notes TEXT NOT NULL DEFAULT '',
+    created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL,
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE SET NULL
   );
 
   CREATE TABLE IF NOT EXISTS categories (
@@ -177,7 +212,31 @@ db.exec(`
   CREATE INDEX IF NOT EXISTS idx_products_published ON products(published);
   CREATE INDEX IF NOT EXISTS idx_admin_sessions_expires ON admin_sessions(expires_at);
   CREATE INDEX IF NOT EXISTS idx_inquiries_created ON inquiries(created_at DESC);
+  CREATE INDEX IF NOT EXISTS idx_orders_created ON orders(created_at DESC);
+  CREATE INDEX IF NOT EXISTS idx_orders_user ON orders(user_id);
 `);
+
+// Safe additive migration for existing SQLite databases created prior to customer profile columns
+(() => {
+  const cols = new Set(
+    (db.prepare('PRAGMA table_info(users)').all() as unknown as { name: string }[]).map(c => c.name)
+  );
+  const additions: [string, string][] = [
+    ['name', "TEXT NOT NULL DEFAULT ''"],
+    ['email', "TEXT NOT NULL DEFAULT ''"],
+    ['phone', "TEXT NOT NULL DEFAULT ''"],
+    ['address', "TEXT NOT NULL DEFAULT ''"],
+    ['city', "TEXT NOT NULL DEFAULT ''"],
+    ['province', "TEXT NOT NULL DEFAULT 'ON'"],
+    ['status', "TEXT NOT NULL DEFAULT 'active'"],
+    ['notes', "TEXT NOT NULL DEFAULT ''"]
+  ];
+  for (const [col, def] of additions) {
+    if (!cols.has(col)) {
+      db.exec(`ALTER TABLE users ADD COLUMN ${col} ${def};`);
+    }
+  }
+})();
 
 export function runInTransaction<T>(fn: () => T): T {
   db.exec('BEGIN IMMEDIATE');
@@ -457,28 +516,39 @@ function seedInitialDataIfEmpty() {
   const prodCount = (db.prepare('SELECT COUNT(*) AS count FROM products').get() as { count: number }).count;
   const secCount = (db.prepare('SELECT COUNT(*) AS count FROM homepage_sections').get() as { count: number }).count;
   const pageCount = (db.prepare('SELECT COUNT(*) AS count FROM pages').get() as { count: number }).count;
-  const siteSet = db.prepare('SELECT id FROM site_settings WHERE id = 1').get();
+  const siteSet = db.prepare('SELECT settings_json FROM site_settings WHERE id = 1').get() as { settings_json?: string } | undefined;
   const aiSet = db.prepare('SELECT id FROM ai_settings WHERE id = 1').get();
 
   runInTransaction(() => {
-    if (catCount === 0) {
+    // Seed or upgrade categories when initial or upgrading from pre-catalog DB
+    if (catCount === 0 || prodCount < 100) {
+      const existingCatIds = new Set(
+        (db.prepare('SELECT id FROM categories').all() as unknown as { id: string }[]).map((r) => r.id)
+      );
       DEFAULT_CATEGORIES.forEach((cat, idx) => {
-        const clean = normalizeCategoryInput(cat, idx);
-        insertCategoryStmt.run(
-          clean.id,
-          clean.name,
-          clean.slug,
-          clean.description,
-          clean.image,
-          JSON.stringify(clean.subcategories),
-          clean.displayOrder,
-          now
-        );
+        if (!existingCatIds.has(cat.id) || cat.id === 'cat-2') {
+          const clean = normalizeCategoryInput(cat, idx);
+          insertCategoryStmt.run(
+            clean.id,
+            clean.name,
+            clean.slug,
+            clean.description,
+            clean.image,
+            JSON.stringify(clean.subcategories),
+            clean.displayOrder,
+            now
+          );
+        }
       });
     }
 
-    if (prodCount === 0) {
+    // Seed all 570 products if empty or upgrading from legacy 37-product seed
+    if (prodCount === 0 || prodCount < 100) {
+      const existingProdIds = new Set(
+        (db.prepare('SELECT id FROM products').all() as unknown as { id: string }[]).map((r) => r.id)
+      );
       DEFAULT_PRODUCTS.forEach((prod, idx) => {
+        if (existingProdIds.has(prod.id)) return;
         const clean = normalizeProductInput(prod);
         insertProductStmt.run(
           clean.id,
@@ -533,6 +603,30 @@ function seedInitialDataIfEmpty() {
           now
         );
       });
+    } else if (prodCount < 100) {
+      const hasMattressSec = db.prepare("SELECT id FROM homepage_sections WHERE id = 'sec-mattresses' OR type = 'mattresses'").get();
+      if (!hasMattressSec) {
+        const mattressSec = DEFAULT_HOMEPAGE_SECTIONS.find((s) => s.id === 'sec-mattresses');
+        if (mattressSec) {
+          db.prepare('UPDATE homepage_sections SET sort_order = sort_order + 1 WHERE sort_order >= 3').run();
+          const clean = normalizeHomepageSection(mattressSec, 2);
+          insertSectionStmt.run(
+            clean.id,
+            clean.type,
+            clean.title,
+            clean.subtitle ?? null,
+            clean.content ?? null,
+            clean.image ?? null,
+            clean.buttonText ?? null,
+            clean.buttonUrl ?? null,
+            clean.secondaryButtonText ?? null,
+            clean.secondaryButtonUrl ?? null,
+            clean.enabled ? 1 : 0,
+            clean.order,
+            now
+          );
+        }
+      }
     }
 
     if (pageCount === 0) {
@@ -559,6 +653,27 @@ function seedInitialDataIfEmpty() {
         JSON.stringify(DEFAULT_SITE_SETTINGS),
         now
       );
+    } else {
+      const currentSettings = safeJsonParse<SiteSettings>(siteSet.settings_json, DEFAULT_SITE_SETTINGS);
+      let changed = false;
+      if (currentSettings.header?.announcementText?.includes('|')) {
+        currentSettings.header.announcementText = 'Free Delivery Canada Wide';
+        changed = true;
+      }
+      if (!currentSettings.header?.logoImageUrl) {
+        currentSettings.header = { ...currentSettings.header, logoImageUrl: '/assets/aistudio/image_59b37dc8.png' };
+        changed = true;
+      }
+      if (!currentSettings.footer?.logoImageUrl) {
+        currentSettings.footer = { ...currentSettings.footer, logoImageUrl: '/assets/aistudio/image_59b37dc8.png' };
+        changed = true;
+      }
+      if (changed) {
+        db.prepare('UPDATE site_settings SET settings_json = ?, updated_at = ? WHERE id = 1').run(
+          JSON.stringify(currentSettings),
+          now
+        );
+      }
     }
 
     if (!aiSet) {
@@ -886,6 +1001,195 @@ export function logAIConversation(userMessage: string, aiReply: string, recommen
   }
 }
 
+interface OrderRow {
+  id: string;
+  order_number: string;
+  user_id: number | null;
+  customer_name: string;
+  customer_phone: string;
+  customer_email: string;
+  delivery_address: string;
+  city: string;
+  province: string;
+  postal_code: string;
+  payment_method: string;
+  items_json: string;
+  subtotal: number;
+  delivery_fee: number;
+  total: number;
+  status: string;
+  notes: string;
+  created_at: string;
+  updated_at: string;
+}
+
+function mapOrderRow(row: OrderRow): Order {
+  return {
+    id: row.id,
+    orderNumber: row.order_number,
+    userId: row.user_id ?? null,
+    customerName: row.customer_name,
+    customerPhone: row.customer_phone,
+    customerEmail: row.customer_email || '',
+    deliveryAddress: row.delivery_address,
+    city: row.city || '',
+    province: row.province || 'ON',
+    postalCode: row.postal_code || '',
+    paymentMethod: 'Cash on Delivery',
+    items: safeJsonParse<OrderItem[]>(row.items_json, []),
+    subtotal: Number(row.subtotal) || 0,
+    deliveryFee: Number(row.delivery_fee) || 0,
+    total: Number(row.total) || 0,
+    status: (row.status as OrderStatus) || 'pending',
+    notes: row.notes || undefined,
+    createdAt: row.created_at,
+    updatedAt: row.updated_at
+  };
+}
+
+export function listOrders(): Order[] {
+  const rows = db.prepare('SELECT * FROM orders ORDER BY created_at DESC').all() as unknown as OrderRow[];
+  return rows.map(mapOrderRow);
+}
+
+export function listOrdersByUserId(userId: number): Order[] {
+  const rows = db.prepare('SELECT * FROM orders WHERE user_id = ? ORDER BY created_at DESC').all(userId) as unknown as OrderRow[];
+  return rows.map(mapOrderRow);
+}
+
+export function findOrderById(id: string): Order | null {
+  const row = db.prepare('SELECT * FROM orders WHERE id = ? OR order_number = ? LIMIT 1').get(id, id) as unknown as OrderRow | undefined;
+  return row ? mapOrderRow(row) : null;
+}
+
+export function createOrderRecord(order: Order): Order {
+  db.prepare(`
+    INSERT INTO orders (
+      id, order_number, user_id, customer_name, customer_phone, customer_email,
+      delivery_address, city, province, postal_code, payment_method,
+      items_json, subtotal, delivery_fee, total, status, notes, created_at, updated_at
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+  `).run(
+    order.id,
+    order.orderNumber,
+    order.userId ?? null,
+    order.customerName,
+    order.customerPhone,
+    order.customerEmail || '',
+    order.deliveryAddress,
+    order.city || '',
+    order.province || 'ON',
+    order.postalCode || '',
+    order.paymentMethod,
+    JSON.stringify(order.items),
+    order.subtotal,
+    order.deliveryFee,
+    order.total,
+    order.status,
+    order.notes || '',
+    order.createdAt,
+    order.updatedAt
+  );
+  return order;
+}
+
+export function updateOrderRecord(
+  id: string,
+  patch: Partial<{
+    customerName: string;
+    customerPhone: string;
+    customerEmail: string;
+    deliveryAddress: string;
+    city: string;
+    province: string;
+    postalCode: string;
+    status: OrderStatus;
+    notes: string;
+  }>
+): Order | null {
+  const existing = findOrderById(id);
+  if (!existing) return null;
+  const now = new Date().toISOString();
+  db.prepare(`
+    UPDATE orders SET
+      customer_name = ?,
+      customer_phone = ?,
+      customer_email = ?,
+      delivery_address = ?,
+      city = ?,
+      province = ?,
+      postal_code = ?,
+      status = ?,
+      notes = ?,
+      updated_at = ?
+    WHERE id = ?
+  `).run(
+    patch.customerName ?? existing.customerName,
+    patch.customerPhone ?? existing.customerPhone,
+    patch.customerEmail ?? existing.customerEmail,
+    patch.deliveryAddress ?? existing.deliveryAddress,
+    patch.city ?? existing.city,
+    patch.province ?? existing.province,
+    patch.postalCode ?? existing.postalCode,
+    patch.status ?? existing.status,
+    patch.notes ?? existing.notes ?? '',
+    now,
+    existing.id
+  );
+  return findOrderById(existing.id);
+}
+
+export function deleteOrderById(id: string): boolean {
+  const res = db.prepare('DELETE FROM orders WHERE id = ?').run(id);
+  return Number(res.changes) > 0;
+}
+
+export function listAllUsers(): UserAccount[] {
+  const rows = db.prepare(`
+    SELECT
+      u.id, u.username, u.name, u.email, u.phone, u.address, u.city, u.province,
+      u.role, u.status, u.notes, u.created_at, u.updated_at,
+      CASE WHEN u.password_hash != '' THEN 1 ELSE 0 END AS has_password,
+      (SELECT COUNT(*) FROM orders o WHERE o.user_id = u.id) AS order_count
+    FROM users u
+    ORDER BY CASE WHEN u.role = 'admin' THEN 0 ELSE 1 END, u.created_at DESC
+  `).all() as unknown as Array<{
+    id: number;
+    username: string;
+    name: string;
+    email: string;
+    phone: string;
+    address: string;
+    city: string;
+    province: string;
+    role: string;
+    status: string;
+    notes: string;
+    created_at: string;
+    updated_at: string;
+    has_password: number;
+    order_count: number;
+  }>;
+
+  return rows.map(r => ({
+    id: r.id,
+    name: r.name || r.username,
+    username: r.username,
+    email: r.email || '',
+    phone: r.phone || '',
+    address: r.address || '',
+    city: r.city || '',
+    province: r.province || 'ON',
+    role: (r.role === 'admin' ? 'admin' : 'customer'),
+    status: (r.status === 'suspended' ? 'suspended' : 'active'),
+    notes: r.notes || undefined,
+    orderCount: Number(r.order_count) || 0,
+    hasPassword: Boolean(r.has_password),
+    createdAt: r.created_at,
+    updatedAt: r.updated_at
+  }));
+}
+
 export function getDatabaseSummary() {
   const countTable = (table: string) =>
     (db.prepare(`SELECT COUNT(*) AS count FROM ${table}`).get() as { count: number }).count;
@@ -902,8 +1206,9 @@ export function getDatabaseSummary() {
       pages: countTable('pages'),
       media: countTable('media'),
       inquiries: countTable('inquiries'),
+      orders: countTable('orders'),
       aiConversations: countTable('ai_conversations'),
-      adminUsers: countTable('users'),
+      users: countTable('users'),
       activeSessions: countTable('admin_sessions')
     }
   };
@@ -921,7 +1226,9 @@ export function exportFullDatabaseBackup() {
     settings: getSiteSettings(),
     aiSettings: getAISettings(),
     media: listMediaItems(),
-    inquiries: listInquiries()
+    inquiries: listInquiries(),
+    orders: listOrders(),
+    users: listAllUsers()
   };
 }
 

@@ -3,6 +3,7 @@ import { useLocation, useParams } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { useCMS } from '../context/CMSContext';
 import { ProductCard } from '../components/ProductCard';
+import { BrandedProductImage } from '../components/BrandedProductImage';
 import { Product } from '../types';
 import { useCart } from '../context/CartContext';
 import { Search, Filter, RefreshCw, Layers, ShoppingCart } from 'lucide-react';
@@ -23,12 +24,14 @@ export const ShopPage: React.FC = () => {
   const [selectedSubcategory, setSelectedSubcategory] = useState(initialSub);
   const [selectedMaterial, setSelectedMaterial] = useState('');
   const [quickViewProduct, setQuickViewProduct] = useState<Product | null>(null);
+  const [visibleLimit, setVisibleLimit] = useState(24);
 
   useEffect(() => {
     const params = new URLSearchParams(location.search);
     setSelectedCategory(slug || params.get('category') || '');
     setSelectedSubcategory(params.get('sub') || '');
     setSearch(params.get('search') || '');
+    setVisibleLimit(24);
   }, [slug, location.search]);
 
   // Extract available materials dynamically
@@ -238,21 +241,35 @@ export const ShopPage: React.FC = () => {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {filteredProducts.map((product, idx) => (
-                <motion.div
-                  key={product.id}
-                  initial={{ opacity: 0, y: 14 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.35, delay: Math.min(idx * 0.04, 0.3) }}
-                >
-                  <ProductCard
-                    product={product}
-                    onQuickView={(p) => setQuickViewProduct(p)}
-                  />
-                </motion.div>
-              ))}
-            </div>
+            <>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                {filteredProducts.slice(0, visibleLimit).map((product, idx) => (
+                  <motion.div
+                    key={product.id}
+                    initial={{ opacity: 0, y: 14 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.35, delay: Math.min((idx % 24) * 0.03, 0.25) }}
+                  >
+                    <ProductCard
+                      product={product}
+                      onQuickView={(p) => setQuickViewProduct(p)}
+                    />
+                  </motion.div>
+                ))}
+              </div>
+
+              {visibleLimit < filteredProducts.length && (
+                <div className="pt-4 text-center">
+                  <button
+                    type="button"
+                    onClick={() => setVisibleLimit((prev) => prev + 24)}
+                    className="bg-[#2F2D2A] hover:bg-[#B4925A] text-white px-7 py-3 rounded-[4px] text-xs font-semibold uppercase tracking-[0.12em] transition-colors cursor-pointer"
+                  >
+                    Load More Products ({filteredProducts.length - visibleLimit} remaining)
+                  </button>
+                </div>
+              )}
+            </>
           )}
         </div>
       </div>
@@ -268,12 +285,14 @@ export const ShopPage: React.FC = () => {
               ✕
             </button>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-              <img
-                src={quickViewProduct.image}
-                alt={quickViewProduct.name}
-                referrerPolicy="no-referrer"
-                className="w-full h-64 object-cover rounded-sm border border-stone-200"
-              />
+              <div className="w-full h-64 rounded-sm overflow-hidden border border-stone-200">
+                <BrandedProductImage
+                  src={quickViewProduct.image}
+                  alt={quickViewProduct.name}
+                  className="w-full h-64 object-cover"
+                  badgePosition="bottom-right"
+                />
+              </div>
               <div className="space-y-3">
                 <span className="text-[10px] font-bold text-[#c5a880] uppercase tracking-wider">
                   {quickViewProduct.category}

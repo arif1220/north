@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useCMS } from '../../context/CMSContext';
 import { HomepageSection } from '../../types';
-import { ArrowUp, ArrowDown, Eye, EyeOff, GripVertical, Save, Check, AlertCircle, Image as ImageIcon } from 'lucide-react';
+import { ArrowUp, ArrowDown, Eye, EyeOff, GripVertical, Save, Check, AlertCircle, Image as ImageIcon, Plus, Trash2 } from 'lucide-react';
 import { MediaPickerModal } from '../../components/admin/MediaPickerModal';
 
 export const AdminHomepageEditor: React.FC = () => {
@@ -78,6 +78,25 @@ export const AdminHomepageEditor: React.FC = () => {
     setLocalSections(prev => prev.map(s => (s.id === id ? { ...s, [field]: value } : s)));
   };
 
+  const handleAddSection = () => {
+    const newSec: HomepageSection = {
+      id: `sec-custom-${Date.now()}`,
+      type: 'promo_banner',
+      title: 'NEW FEATURED PROMO',
+      subtitle: 'Custom promotional banner editable from Admin CMS',
+      image: '/assets/images/nh_mattress_12in_1796406068456.jpg',
+      buttonText: 'EXPLORE COLLECTION',
+      buttonUrl: '/shop',
+      enabled: true,
+      order: localSections.length + 1
+    };
+    setLocalSections(prev => [...prev, newSec]);
+  };
+
+  const handleDeleteSection = (id: string) => {
+    setLocalSections(prev => prev.filter(s => s.id !== id).map((sec, idx) => ({ ...sec, order: idx + 1 })));
+  };
+
   return (
     <div className="space-y-6 font-sans">
       <div className="bg-white p-4 border border-[#EAE3D7] rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -86,19 +105,30 @@ export const AdminHomepageEditor: React.FC = () => {
             HOMEPAGE SECTION MANAGER
           </h2>
           <p className="text-xs text-[#7A7165] mt-0.5">
-            Drag and drop or use arrows to reorder homepage sections, toggle visibility, and customize headings, CTAs, and imagery.
+            Add, edit, delete, reorder, or toggle homepage sections including Mattresses, Best Sellers, and 3D Studio.
           </p>
         </div>
 
-        <button
-          type="button"
-          onClick={handleSave}
-          disabled={saving}
-          className="bg-[#2F2D2A] hover:bg-[#B4925A] hover:text-white text-white font-bold px-6 py-2.5 text-xs tracking-wider uppercase flex items-center gap-2 rounded-lg shadow-2xs cursor-pointer disabled:opacity-50"
-        >
-          {saved ? <Check className="w-4 h-4 text-emerald-400" /> : <Save className="w-4 h-4" />}
-          <span>{saving ? 'SAVING...' : saved ? 'SECTIONS SAVED!' : 'SAVE HOMEPAGE ORDER'}</span>
-        </button>
+        <div className="flex items-center gap-2">
+          <button
+            type="button"
+            onClick={handleAddSection}
+            className="bg-[#B4925A] hover:bg-[#9D7D49] text-white font-bold px-4 py-2.5 text-xs tracking-wider uppercase flex items-center gap-1.5 rounded-lg shadow-2xs cursor-pointer"
+          >
+            <Plus className="w-4 h-4" />
+            <span>ADD SECTION</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={handleSave}
+            disabled={saving}
+            className="bg-[#2F2D2A] hover:bg-[#B4925A] hover:text-white text-white font-bold px-6 py-2.5 text-xs tracking-wider uppercase flex items-center gap-2 rounded-lg shadow-2xs cursor-pointer disabled:opacity-50"
+          >
+            {saved ? <Check className="w-4 h-4 text-emerald-400" /> : <Save className="w-4 h-4" />}
+            <span>{saving ? 'SAVING...' : saved ? 'SECTIONS SAVED!' : 'SAVE HOMEPAGE ORDER'}</span>
+          </button>
+        </div>
       </div>
 
       {errorMsg && (
@@ -160,6 +190,15 @@ export const AdminHomepageEditor: React.FC = () => {
                 >
                   <ArrowDown className="w-3.5 h-3.5" />
                 </button>
+
+                <button
+                  type="button"
+                  onClick={() => handleDeleteSection(sec.id)}
+                  className="p-1.5 text-rose-600 hover:bg-rose-50 rounded-lg border border-rose-200 cursor-pointer"
+                  title="Delete Section (click Save to apply)"
+                >
+                  <Trash2 className="w-3.5 h-3.5" />
+                </button>
               </div>
             </div>
 
@@ -196,26 +235,28 @@ export const AdminHomepageEditor: React.FC = () => {
                 </div>
               )}
 
-              {(sec.type === 'hero' || sec.type === 'showroom_banner' || sec.type === 'promo_split' || sec.type === 'promo_banner') && (
+              {(sec.type === 'hero' || sec.type === 'showroom_banner' || sec.type === 'promo_split' || sec.type === 'promo_banner' || sec.type === 'mattresses' || sec.type === 'categories' || sec.type === 'bestsellers' || sec.type === 'featured_products') && (
                 <>
-                  <div className="space-y-1">
-                    <label className="font-bold text-[#5C554C] uppercase">Banner Image URL</label>
-                    <div className="flex gap-2">
-                      <input
-                        type="text"
-                        value={sec.image || ''}
-                        onChange={(e) => handleChangeField(sec.id, 'image', e.target.value)}
-                        className="flex-1 bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
-                      />
-                      <button
-                        type="button"
-                        onClick={() => setMediaTargetId(sec.id)}
-                        className="px-3 py-1.5 bg-[#B4925A] hover:bg-[#9E7F4B] text-white rounded-lg font-bold flex items-center gap-1 cursor-pointer"
-                      >
-                        <ImageIcon className="w-3.5 h-3.5" /> Library
-                      </button>
+                  {(sec.type === 'hero' || sec.type === 'showroom_banner' || sec.type === 'promo_split' || sec.type === 'promo_banner') && (
+                    <div className="space-y-1">
+                      <label className="font-bold text-[#5C554C] uppercase">Banner Image URL</label>
+                      <div className="flex gap-2">
+                        <input
+                          type="text"
+                          value={sec.image || ''}
+                          onChange={(e) => handleChangeField(sec.id, 'image', e.target.value)}
+                          className="flex-1 bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
+                        />
+                        <button
+                          type="button"
+                          onClick={() => setMediaTargetId(sec.id)}
+                          className="px-3 py-1.5 bg-[#B4925A] hover:bg-[#9E7F4B] text-white rounded-lg font-bold flex items-center gap-1 cursor-pointer"
+                        >
+                          <ImageIcon className="w-3.5 h-3.5" /> Library
+                        </button>
+                      </div>
                     </div>
-                  </div>
+                  )}
                   <div className="grid grid-cols-2 gap-2">
                     <div className="space-y-1">
                       <label className="font-bold text-[#5C554C] uppercase">Button Label</label>

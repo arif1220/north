@@ -178,6 +178,9 @@ export const Footer: React.FC = () => {
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between text-[11px] text-[#7A7165] gap-4">
           <p>{settings.footer.copyright}</p>
           <div className="flex items-center flex-wrap gap-6">
+            <Link to="/account" className="hover:text-[#B4925A] transition-colors font-medium text-[#2F2D2A]">
+              Customer Account
+            </Link>
             <Link to="/page/privacy-policy" className="hover:text-[#2F2D2A] transition-colors">
               Privacy Policy
             </Link>
@@ -189,7 +192,7 @@ export const Footer: React.FC = () => {
               className="hover:text-[#B4925A] inline-flex items-center gap-1 transition-colors"
             >
               {isAdminLoggedIn && <ShieldCheck className="w-3.5 h-3.5 text-[#B4925A]" />}
-              <span>{isAdminLoggedIn ? 'Admin Dashboard' : 'Admin Login'}</span>
+              <span>{isAdminLoggedIn ? 'Admin Dashboard' : 'Admin CMS'}</span>
             </Link>
           </div>
         </div>

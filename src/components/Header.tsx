@@ -11,9 +11,6 @@ import {
   X,
   ChevronDown,
   Truck,
-  Moon,
-  ShieldCheck,
-  Phone,
   Bot,
   MessageSquare
 } from 'lucide-react';
@@ -23,7 +20,7 @@ interface HeaderProps {
 }
 
 export const Header: React.FC<HeaderProps> = ({ onOpenAIChat }) => {
-  const { settings, categories, isAdminLoggedIn } = useCMS();
+  const { settings, categories, isAdminLoggedIn, currentCustomer } = useCMS();
   const { totalCount, setIsCartOpen } = useCart();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -62,10 +59,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAIChat }) => {
     'Hello North Haven, I am inquiring about your luxury furniture and mattresses.'
   )}`;
 
-  const announcementParts = (settings.header.announcementText || '')
-    .split('|')
-    .map(p => p.trim())
-    .filter(Boolean);
+  const tickerText = (settings.header.announcementText || 'Free Delivery Canada Wide').trim() || 'Free Delivery Canada Wide';
 
   const navItems =
     settings.header.navItems && settings.header.navItems.length > 0
@@ -81,38 +75,21 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAIChat }) => {
 
   return (
     <header className="w-full sticky top-0 z-40 font-sans shadow-[0_1px_8px_rgba(47,45,42,0.04)]">
-      {/* Top Dark Espresso Utility Bar */}
+      {/* Continuous Non-Stopping Top Sliding Announcement Strip */}
       {settings.header.showAnnouncement && (
-        <div className="bg-[#2F2D2A] text-[#EAE4DC] text-[11px] tracking-wide py-2 px-4">
-          <div className="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
-            <div className="hidden md:block w-32" />
-            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-1 mx-auto">
-              {announcementParts.length >= 3 ? (
-                <>
-                  <span className="inline-flex items-center gap-1.5">
-                    <Truck className="w-3.5 h-3.5 text-[#C5A46D]" />
-                    <span>{announcementParts[0]}</span>
-                  </span>
-                  <span className="inline-flex items-center gap-1.5">
-                    <Moon className="w-3.5 h-3.5 text-[#C5A46D]" />
-                    <span>{announcementParts[1]}</span>
-                  </span>
-                  <span className="inline-flex items-center gap-1.5">
-                    <ShieldCheck className="w-3.5 h-3.5 text-[#C5A46D]" />
-                    <span>{announcementParts[2]}</span>
-                  </span>
-                </>
-              ) : (
-                <span>{settings.header.announcementText}</span>
-              )}
-            </div>
-            <a
-              href={`tel:${settings.header.phoneNumber || settings.phone}`}
-              className="hidden sm:inline-flex items-center gap-1.5 text-[#EAE4DC] hover:text-[#C5A46D] transition-colors text-[11px]"
-            >
-              <Phone className="w-3 h-3 text-[#C5A46D]" />
-              <span>Need Help? {settings.header.phoneNumber || settings.phone}</span>
-            </a>
+        <div className="bg-[#2F2D2A] text-[#EAE4DC] text-[11px] font-semibold tracking-[0.16em] uppercase py-2 overflow-hidden border-b border-[#3D3A35]">
+          <div className="animate-nh-marquee" aria-label={tickerText}>
+            {Array.from({ length: 12 }).map((_, idx) => (
+              <span
+                key={idx}
+                aria-hidden={idx >= 6}
+                className="inline-flex items-center gap-2.5 px-8 whitespace-nowrap shrink-0"
+              >
+                <Truck className="w-3.5 h-3.5 text-[#C5A46D] shrink-0" />
+                <span>{tickerText}</span>
+                <span className="text-[#B4925A] opacity-60 ml-4">•</span>
+              </span>
+            ))}
           </div>
         </div>
       )}
@@ -221,12 +198,17 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAIChat }) => {
             )}
 
             <Link
-              to={isAdminLoggedIn ? '/admin' : '/admin/login'}
-              className="p-2 text-[#2F2D2A] hover:text-[#B4925A] hover:bg-[#EFEAE0] rounded-full transition-colors"
-              aria-label="Admin Account"
-              title={isAdminLoggedIn ? 'Open Admin CMS Panel' : 'Admin Login'}
+              to="/account"
+              className="flex items-center gap-1.5 px-2.5 py-2 text-[#2F2D2A] hover:text-[#B4925A] hover:bg-[#EFEAE0] rounded-full transition-colors"
+              aria-label="Customer Account"
+              title={currentCustomer ? `${currentCustomer.name} · My Account & Orders` : 'Sign In / Create Account'}
             >
               <User className="w-[19px] h-[19px]" strokeWidth={1.6} />
+              {currentCustomer && (
+                <span className="hidden xl:inline text-[11px] font-semibold text-[#2F2D2A] max-w-[90px] truncate">
+                  {currentCustomer.name.split(' ')[0]}
+                </span>
+              )}
             </Link>
 
             <button
@@ -319,11 +301,18 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAIChat }) => {
               Showroom (120 Norfinch Dr)
             </Link>
             <Link
+              to="/account"
+              onClick={() => setMobileMenuOpen(false)}
+              className="block py-2.5 border-b border-[#EAE3D7] hover:text-[#B4925A] font-semibold"
+            >
+              {currentCustomer ? `My Account (${currentCustomer.name.split(' ')[0]})` : 'My Account / Sign In'}
+            </Link>
+            <Link
               to={isAdminLoggedIn ? '/admin' : '/admin/login'}
               onClick={() => setMobileMenuOpen(false)}
               className="block py-2.5 border-b border-[#EAE3D7] text-[#8F6F3D] font-semibold"
             >
-              {isAdminLoggedIn ? 'Admin CMS Dashboard' : 'Admin Login'}
+              {isAdminLoggedIn ? 'Admin CMS Dashboard' : 'Admin CMS'}
             </Link>
           </div>
 

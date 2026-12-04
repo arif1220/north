@@ -30,3 +30,19 @@ body {
 .tabular-nums {
   font-variant-numeric: tabular-nums;
 }
+
+@keyframes nh-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-nh-marquee {
+  display: flex;
+  width: max-content;
+  animation: nh-marquee 26s linear infinite;
+  will-change: transform;
+}

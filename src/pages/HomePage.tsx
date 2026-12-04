@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { useCMS } from '../context/CMSContext';
 import { useCart } from '../context/CartContext';
 import { ProductCard } from '../components/ProductCard';
+import { BrandedProductImage } from '../components/BrandedProductImage';
 import { ShowroomSection } from '../components/ShowroomSection';
 import { ContentSlideCarousel } from '../components/ContentSlideCarousel';
 import {
@@ -112,6 +113,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
   const [heroSlideIdx, setHeroSlideIdx] = useState(0);
   const [heroDir, setHeroDir] = useState(1);
   const [heroPaused, setHeroPaused] = useState(false);
+  const [mattressFilter, setMattressFilter] = useState<'all' | '12in' | '9in' | '7in' | 'hybrid'>('all');
 
   const activeSections = [...sections]
     .filter((s) => s.enabled)
@@ -119,6 +121,21 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
 
   const publishedProducts = products.filter((p) => p.published !== false);
   const featuredProducts = publishedProducts.filter((p) => p.isFeatured || p.isBestseller);
+  const mattressProducts = useMemo(
+    () => publishedProducts.filter((p) => p.category.toLowerCase() === 'mattresses'),
+    [publishedProducts]
+  );
+  const filteredMattresses = useMemo(() => {
+    if (mattressFilter === 'all') return mattressProducts;
+    return mattressProducts.filter((p) => {
+      const hay = `${p.name} ${p.subcategory || ''} ${p.dimensions || ''} ${p.sku}`.toLowerCase();
+      if (mattressFilter === '12in') return hay.includes('12"') || hay.includes('12-inch') || hay.includes('13.5') || hay.includes('14.5') || hay.includes('t32');
+      if (mattressFilter === '9in') return hay.includes('9"') || hay.includes('9-inch') || hay.includes('t22');
+      if (mattressFilter === '7in') return hay.includes('7"') || hay.includes('7-inch') || hay.includes('6"') || hay.includes('6-inch') || hay.includes('t12');
+      if (mattressFilter === 'hybrid') return hay.includes('hybrid') || hay.includes('bamboo') || hay.includes('eurotop') || hay.includes('orthopedic');
+      return true;
+    });
+  }, [mattressProducts, mattressFilter]);
   const orderedCategories = [...categories].sort((a, b) => a.displayOrder - b.displayOrder);
 
   const formattedWhatsAppUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(
@@ -411,6 +428,71 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
                 />
               </section>
             );
+
+          case 'mattresses': {
+            const mattressList = filteredMattresses.length > 0 ? filteredMattresses : mattressProducts;
+            return (
+              <section key={sec.id} id="mattresses-showcase" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                <div className="bg-[#F3EFE8]/85 border border-[#E6DFD3] rounded-xl p-5 sm:p-7 space-y-5 shadow-2xs">
+                  <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-4 border-b border-[#E5DDD0] pb-4">
+                    <div>
+                      <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#B4925A] block mb-1">
+                        CANADIAN SLEEP COLLECTION · 120-NIGHT TRIAL
+                      </span>
+                      <h2 className="font-serif text-2xl sm:text-3xl font-normal text-[#2F2D2A]">
+                        {sec.title || 'LUXURY CANADIAN MATTRESSES'}
+                      </h2>
+                      {sec.subtitle && (
+                        <p className="text-xs sm:text-sm text-[#5C554C] mt-1 max-w-2xl">
+                          {sec.subtitle}
+                        </p>
+                      )}
+                    </div>
+
+                    <div className="flex flex-wrap items-center gap-1.5">
+                      {([
+                        { id: 'all', label: `All (${mattressProducts.length})` },
+                        { id: '12in', label: '12" Luxury' },
+                        { id: '9in', label: '9" Comfort' },
+                        { id: '7in', label: '7" Everyday' },
+                        { id: 'hybrid', label: 'Hybrid & Bamboo' }
+                      ] as const).map((tab) => (
+                        <button
+                          key={tab.id}
+                          type="button"
+                          onClick={() => setMattressFilter(tab.id)}
+                          className={`px-3 py-1.5 rounded-[4px] text-[11px] font-semibold tracking-wide transition-colors cursor-pointer ${
+                            mattressFilter === tab.id
+                              ? 'bg-[#2F2D2A] text-[#FAF8F4]'
+                              : 'bg-white text-[#5C554C] border border-[#E2D9CB] hover:border-[#B4925A] hover:text-[#2F2D2A]'
+                          }`}
+                        >
+                          {tab.label}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+
+                  <ContentSlideCarousel<Product>
+                    title=""
+                    viewAllUrl={sec.buttonUrl || '/category/mattresses'}
+                    viewAllLabel={sec.buttonText || 'VIEW ALL MATTRESSES'}
+                    items={mattressList}
+                    keyExtractor={(p) => p.id}
+                    desktopCols={4}
+                    tabletCols={2}
+                    mobileCols={1}
+                    renderItem={(product) => (
+                      <ProductCard
+                        product={product}
+                        onQuickView={(p) => setQuickViewProduct(p)}
+                      />
+                    )}
+                  />
+                </div>
+              </section>
+            );
+          }
 
           case 'studio_3d':
             return (
@@ -741,11 +823,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
               ✕
             </button>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 items-center">
-              <img
-                src={quickViewProduct.image}
-                alt={quickViewProduct.name}
-                className="w-full h-64 object-cover rounded-sm border border-[#E5DDD0]"
-              />
+              <div className="w-full h-64 rounded-sm overflow-hidden border border-[#E5DDD0]">
+                <BrandedProductImage
+                  src={quickViewProduct.image}
+                  alt={quickViewProduct.name}
+                  className="w-full h-64 object-cover"
+                  badgePosition="bottom-right"
+                />
+              </div>
               <div className="space-y-3">
                 <span className="text-[11px] font-semibold text-[#B4925A] uppercase tracking-wider">
                   {quickViewProduct.category}

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Product } from '../types';
 import { useCart } from '../context/CartContext';
+import { BrandedProductImage } from './BrandedProductImage';
 import { ShoppingCart, Eye, Check } from 'lucide-react';
 
 interface ProductCardProps {
@@ -23,6 +24,11 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
     setTimeout(() => setJustAdded(false), 1400);
   };
 
+  const displaySrc =
+    imgHover && product.gallery && product.gallery.length > 1
+      ? product.gallery[1]
+      : product.image;
+
   return (
     <motion.div
       whileHover={{ y: -4 }}
@@ -31,15 +37,13 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
       onMouseEnter={() => setImgHover(true)}
       onMouseLeave={() => setImgHover(false)}
     >
-      {/* Clean Photo Area */}
+      {/* Branded Photo Area */}
       <Link to={`/product/${product.slug}`} className="relative aspect-[4/3] overflow-hidden bg-[#F3EFE8] block">
-        <img
-          src={
-            imgHover && product.gallery && product.gallery.length > 1
-              ? product.gallery[1]
-              : product.image
-          }
+        <BrandedProductImage
+          src={displaySrc}
           alt={product.name}
+          badgePosition="top-left"
+          compactBadge
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ease-out"
         />
 
@@ -51,7 +55,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
               e.stopPropagation();
               onQuickView(product);
             }}
-            className="absolute bottom-2.5 right-2.5 bg-white/95 hover:bg-[#2F2D2A] hover:text-white text-[#2F2D2A] p-2 rounded-full shadow-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer"
+            className="absolute bottom-2.5 right-2.5 z-20 bg-white/95 hover:bg-[#2F2D2A] hover:text-white text-[#2F2D2A] p-2 rounded-full shadow-sm opacity-0 group-hover:opacity-100 transition-opacity duration-300 cursor-pointer"
             title="Quick View"
             aria-label={`Quick view ${product.name}`}
           >

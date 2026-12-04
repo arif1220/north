@@ -5,35 +5,48 @@ import crypto from 'node:crypto';
 import { GoogleGenAI } from '@google/genai';
 import {
   authenticateAdmin,
+  authenticateCustomer,
   checkAuthRateLimit,
   claimFirstAdmin,
   clearAuthRateLimit,
+  createUserByAdmin,
+  deleteUserByAdmin,
   getAuthenticatedSession,
+  getCustomerSession,
   hasConfiguredAdmin,
   isAuthenticatedAdmin,
+  registerCustomer,
   requireAdminAuth,
   revokeAdminSession,
-  updateAdminPassword
+  updateAdminPassword,
+  updateCustomerProfile,
+  updateUserByAdmin
 } from '../auth.js';
 import {
   createInquiry,
+  createOrderRecord,
   deleteCategoryById,
   deleteInquiryById,
   deleteMediaItemById,
+  deleteOrderById,
   deletePageById,
   deleteProductById,
   exportFullDatabaseBackup,
   findMediaItemById,
+  findOrderById,
   findPageBySlugOrId,
   findProductBySlugOrId,
   getAISettings,
   getDatabaseSummary,
   getSiteSettings,
   insertMediaItem,
+  listAllUsers,
   listCategories,
   listHomepageSections,
   listInquiries,
   listMediaItems,
+  listOrders,
+  listOrdersByUserId,
   listPages,
   listProducts,
   logAIConversation,
@@ -42,6 +55,7 @@ import {
   saveAISettings,
   saveSiteSettings,
   updateInquiryStatusById,
+  updateOrderRecord,
   upsertCategory,
   upsertPage,
   upsertProduct
@@ -50,13 +64,15 @@ import {
   normalizeCategoryInput,
   normalizeHomepageSection,
   normalizeInquiryInput,
+  normalizeOrderInput,
   normalizePageInput,
   normalizeProductInput,
   sanitizeAISettings,
   sanitizeSiteSettings,
-  sanitizeText
+  sanitizeText,
+  VALID_ORDER_STATUSES
 } from '../validators.js';
-import { MediaItem } from '../../src/types/index.js';
+import { MediaItem, OrderStatus } from '../../src/types/index.js';
 
 const UPLOADS_DIR = path.resolve(process.cwd(), 'public', 'uploads');
 
@@ -152,7 +168,7 @@ export function createApiRouter() {
 
     const result = updateAdminPassword(session.userId, currentPassword, newPassword);
     if (!result.success) {
-      return res.status(400).json({ success: false, error: result.error });
+      return res.status(400).json({ success: false, error: 'error' in result ? result.error : 'Registration failed.' });
     }
 
     return res.json({ success: true });
@@ -168,6 +184,170 @@ export function createApiRouter() {
 
   router.post('/admin/logout', requireAdminAuth, (req, res) => {
     revokeAdminSession(req);
+    res.json({ success: true });
+  });
+
+  // ---- Customer Account Auth ----
+  router.post('/auth/register', (req, res) => {
+    if (!checkAuthRateLimit(req)) {
+      return res.status(429).json({ success: false, error: 'Too many requests. Please wait a few minutes.' });
+    }
+    const result = registerCustomer({
+      name: String(req.body?.name || ''),
+      email: String(req.body?.email || ''),
+      phone: String(req.body?.phone || ''),
+      password: String(req.body?.password || ''),
+      address: typeof req.body?.address === 'string' ? req.body.address : '',
+      city: typeof req.body?.city === 'string' ? req.body.city : '',
+      province: typeof req.body?.province === 'string' ? req.body.province : 'ON'
+    });
+    if (!result.success) {
+      return res.status(400).json({ success: false, error: 'error' in result ? result.error : 'Could not create user.' });
+    }
+    clearAuthRateLimit(req);
+    return res.status(201).json({ success: true, user: result.user, token: result.token });
+  });
+
+  router.post('/auth/login', (req, res) => {
+    if (!checkAuthRateLimit(req)) {
+      return res.status(429).json({ success: false, error: 'Too many login attempts. Please try again shortly.' });
+    }
+    const identifier = String(req.body?.identifier || req.body?.email || req.body?.username || '');
+    const password = String(req.body?.password || '');
+    const result = authenticateCustomer(identifier, password);
+    if (!result) {
+      return res.status(401).json({ success: false, error: 'Invalid email, phone, or password.' });
+    }
+    clearAuthRateLimit(req);
+    return res.json({ success: true, user: result.user, token: result.token });
+  });
+
+  router.get('/auth/me', (req, res) => {
+    const customer = getCustomerSession(req);
+    if (!customer) {
+      return res.status(401).json({ success: false, error: 'Not signed in' });
+    }
+    const orders = listOrdersByUserId(customer.id);
+    return res.json({ success: true, user: customer, orders });
+  });
+
+  router.put('/auth/me', (req, res) => {
+    const customer = getCustomerSession(req);
+    if (!customer) {
+      return res.status(401).json({ success: false, error: 'Not signed in' });
+    }
+    const updated = updateCustomerProfile(customer.id, req.body || {});
+    return res.json({ success: true, user: updated });
+  });
+
+  router.post('/auth/logout', (req, res) => {
+    revokeAdminSession(req);
+    return res.json({ success: true });
+  });
+
+  // ---- Admin Users Management ----
+  router.get('/admin/users', requireAdminAuth, (_req, res) => {
+    res.json(listAllUsers());
+  });
+
+  router.post('/admin/users', requireAdminAuth, (req, res) => {
+    const result = createUserByAdmin(req.body || {});
+    if (!result.success) {
+      return res.status(400).json({ success: false, error: result.error });
+    }
+    return res.status(201).json({ success: true, user: result.user, users: result.users });
+  });
+
+  router.put('/admin/users/:id', requireAdminAuth, (req, res) => {
+    const session = getAuthenticatedSession(req);
+    const targetId = Number(req.params.id);
+    if (!Number.isFinite(targetId)) {
+      return res.status(400).json({ success: false, error: 'Invalid user ID' });
+    }
+    try {
+      const result = updateUserByAdmin(targetId, req.body || {}, session?.userId || -1);
+      if (!result.success) {
+        return res.status(400).json({ success: false, error: 'error' in result ? result.error : 'Could not update user.' });
+      }
+      return res.json({ success: true, user: result.user, users: result.users });
+    } catch (err: any) {
+      if (err?.message === 'PASSWORD_TOO_SHORT') {
+        return res.status(400).json({ success: false, error: 'Password must be at least 6 characters.' });
+      }
+      return res.status(500).json({ success: false, error: 'Failed to update user.' });
+    }
+  });
+
+  router.delete('/admin/users/:id', requireAdminAuth, (req, res) => {
+    const session = getAuthenticatedSession(req);
+    const targetId = Number(req.params.id);
+    if (!Number.isFinite(targetId)) {
+      return res.status(400).json({ success: false, error: 'Invalid user ID' });
+    }
+    const result = deleteUserByAdmin(targetId, session?.userId || -1);
+    if (!result.success) {
+      return res.status(400).json({ success: false, error: result.error || 'Failed to delete user.' });
+    }
+    return res.json({ success: true });
+  });
+
+  // ---- Website Orders (Cash on Delivery) ----
+  router.post('/orders', (req, res) => {
+    const customer = getCustomerSession(req);
+    const order = normalizeOrderInput(req.body || {}, customer?.id ?? null);
+    if (!order) {
+      return res.status(400).json({
+        success: false,
+        error: 'Full name, phone number, delivery address, and at least one cart item are required.'
+      });
+    }
+    createOrderRecord(order);
+    return res.status(201).json({ success: true, order });
+  });
+
+  router.get('/orders', requireAdminAuth, (_req, res) => {
+    res.json(listOrders());
+  });
+
+  router.post('/admin/orders', requireAdminAuth, (req, res) => {
+    const userId = req.body?.userId ? Number(req.body.userId) : null;
+    const order = normalizeOrderInput(req.body || {}, Number.isFinite(userId) ? userId : null);
+    if (!order) {
+      return res.status(400).json({
+        success: false,
+        error: 'Customer name, phone, delivery address, and at least one item are required.'
+      });
+    }
+    createOrderRecord(order);
+    return res.status(201).json({ success: true, order });
+  });
+
+  router.put('/orders/:id', requireAdminAuth, (req, res) => {
+    const id = String(req.params.id);
+    const existing = findOrderById(id);
+    if (!existing) {
+      return res.status(404).json({ success: false, error: 'Order not found' });
+    }
+    const nextStatus = req.body?.status;
+    if (nextStatus !== undefined && !VALID_ORDER_STATUSES.has(nextStatus as OrderStatus)) {
+      return res.status(400).json({ success: false, error: 'Invalid order status' });
+    }
+    const updated = updateOrderRecord(existing.id, {
+      customerName: typeof req.body?.customerName === 'string' ? sanitizeText(req.body.customerName, 140) : undefined,
+      customerPhone: typeof req.body?.customerPhone === 'string' ? sanitizeText(req.body.customerPhone, 60) : undefined,
+      customerEmail: typeof req.body?.customerEmail === 'string' ? sanitizeText(req.body.customerEmail, 160) : undefined,
+      deliveryAddress: typeof req.body?.deliveryAddress === 'string' ? sanitizeText(req.body.deliveryAddress, 300) : undefined,
+      city: typeof req.body?.city === 'string' ? sanitizeText(req.body.city, 120) : undefined,
+      province: typeof req.body?.province === 'string' ? sanitizeText(req.body.province, 60) : undefined,
+      postalCode: typeof req.body?.postalCode === 'string' ? sanitizeText(req.body.postalCode, 30) : undefined,
+      status: nextStatus as OrderStatus | undefined,
+      notes: typeof req.body?.notes === 'string' ? sanitizeText(req.body.notes, 1000) : undefined
+    });
+    return res.json({ success: true, order: updated });
+  });
+
+  router.delete('/orders/:id', requireAdminAuth, (req, res) => {
+    deleteOrderById(String(req.params.id));
     res.json({ success: true });
   });
 

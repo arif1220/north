@@ -5,22 +5,29 @@ import { MessageSquare } from 'lucide-react';
 export const WhatsAppButton: React.FC = () => {
   const { settings } = useCMS();
 
-  if (!settings.header.enableWhatsApp) return null;
+  if (settings.header.enableWhatsApp === false) return null;
 
-  const whatsappMessage = `Hello North Haven Furniture, I am inquiring from your website about showroom inventory at 120 Norfinch Dr.`;
-  const whatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(whatsappMessage)}`;
+  const cleanPhone = (settings.whatsAppNumber || '+14389857452').replace(/[^0-9]/g, '');
+  const whatsappMessage =
+    'Hello North Haven Fine Furniture, I would like assistance with furniture or mattresses from your website.';
+  const whatsappUrl = `https://wa.me/${cleanPhone}?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
     <a
       href={whatsappUrl}
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 left-6 z-40 bg-[#25D366] hover:bg-[#1ebd59] text-white p-3.5 rounded-full shadow-2xl transition-all duration-300 hover:scale-110 flex items-center justify-center group"
-      title="Chat on WhatsApp (+1 438-985-7452)"
+      aria-label="Chat on WhatsApp"
+      title={`Chat on WhatsApp (${settings.whatsAppNumber || '+1 438-985-7452'})`}
+      className="fixed bottom-5 left-5 z-40 bg-[#25D366] hover:bg-[#1ebe5d] text-white px-4 py-3 rounded-full shadow-[0_10px_28px_rgba(37,211,102,0.35)] transition-all duration-300 hover:scale-105 flex items-center gap-2 group"
     >
-      <MessageSquare className="w-6 h-6" />
-      <span className="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 whitespace-nowrap text-xs font-bold pl-0 group-hover:pl-2">
-        WHATSAPP INQUIRY
+      <span className="relative flex h-2.5 w-2.5 shrink-0">
+        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75" />
+        <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-white" />
+      </span>
+      <MessageSquare className="w-5 h-5 shrink-0" />
+      <span className="text-xs font-bold tracking-wide whitespace-nowrap">
+        WhatsApp
       </span>
     </a>
   );

@@ -6,6 +6,8 @@ import { AdminHomepageEditor } from './AdminHomepageEditor';
 import { AdminHeaderFooter } from './AdminHeaderFooter';
 import { AdminAISettings } from './AdminAISettings';
 import { AdminInquiries } from './AdminInquiries';
+import { AdminOrders } from './AdminOrders';
+import { AdminUsers } from './AdminUsers';
 import { AdminDatabaseBackup } from './AdminDatabaseBackup';
 import { AdminVisualBuilder } from './AdminVisualBuilder';
 import { AdminThemeCustomizer } from './AdminThemeCustomizer';
@@ -25,12 +27,14 @@ import {
   Palette,
   Image as ImageIcon,
   Sparkles,
-  KeyRound
+  KeyRound,
+  ShoppingBag,
+  Users
 } from 'lucide-react';
 import { Link, useNavigate } from 'react-router-dom';
 
 export const AdminDashboard: React.FC = () => {
-  const { logoutAdmin, products, categories, inquiries, mediaItems } = useCMS();
+  const { logoutAdmin, products, categories, inquiries, orders, users, mediaItems } = useCMS();
   const [activeTab, setActiveTab] = useState<
     | 'builder'
     | 'homepage'
@@ -39,6 +43,8 @@ export const AdminDashboard: React.FC = () => {
     | 'header-footer'
     | 'products'
     | 'categories'
+    | 'orders'
+    | 'users'
     | 'ai'
     | 'inquiries'
     | 'security'
@@ -52,15 +58,17 @@ export const AdminDashboard: React.FC = () => {
   };
 
   const navTabs = [
-    { id: 'builder' as const, label: 'Visual Builder', icon: Sparkles },
+    { id: 'orders' as const, label: `Orders (${orders.length})`, icon: ShoppingBag },
+    { id: 'users' as const, label: `Users (${users.length})`, icon: Users },
+    { id: 'products' as const, label: `Products (${products.length})`, icon: Package },
+    { id: 'categories' as const, label: `Categories (${categories.length})`, icon: Grid },
     { id: 'homepage' as const, label: 'Homepage', icon: Layout },
+    { id: 'builder' as const, label: 'Visual Builder', icon: Sparkles },
     { id: 'theme' as const, label: 'Theme Customizer', icon: Palette },
     { id: 'media' as const, label: `Media Library (${mediaItems.length})`, icon: ImageIcon },
     { id: 'header-footer' as const, label: 'Header & Footer', icon: Settings },
-    { id: 'products' as const, label: `Products (${products.length})`, icon: Package },
-    { id: 'categories' as const, label: `Categories (${categories.length})`, icon: Grid },
-    { id: 'ai' as const, label: 'AI Concierge', icon: Bot },
     { id: 'inquiries' as const, label: `Inquiries (${inquiries.length})`, icon: Inbox },
+    { id: 'ai' as const, label: 'AI Concierge', icon: Bot },
     { id: 'security' as const, label: 'Password & Security', icon: KeyRound },
     { id: 'database' as const, label: 'Database & Backup', icon: Database }
   ];
@@ -74,7 +82,7 @@ export const AdminDashboard: React.FC = () => {
             North Haven Atelier · Management Studio
           </span>
           <span className="text-[#C7BEB2] hidden sm:inline tabular-nums">
-            {products.length} Products · {categories.length} Categories · {inquiries.length} Inquiries
+            {products.length} Products · {categories.length} Categories · {orders.length} Orders · {users.length} Users
           </span>
         </div>
       </div>
@@ -159,6 +167,16 @@ export const AdminDashboard: React.FC = () => {
         {activeTab === 'products' && (
           <div className="bg-white text-[#2F2D2A] border border-[#EAE3D7] rounded-xl p-6 shadow-xs">
             <AdminProducts />
+          </div>
+        )}
+        {activeTab === 'orders' && (
+          <div className="bg-white text-[#2F2D2A] border border-[#EAE3D7] rounded-xl p-6 shadow-xs">
+            <AdminOrders />
+          </div>
+        )}
+        {activeTab === 'users' && (
+          <div className="bg-white text-[#2F2D2A] border border-[#EAE3D7] rounded-xl p-6 shadow-xs">
+            <AdminUsers />
           </div>
         )}
         {activeTab === 'categories' && (

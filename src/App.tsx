@@ -16,6 +16,7 @@ import { ProductDetailPage } from './pages/ProductDetailPage';
 import { ShowroomPage } from './pages/ShowroomPage';
 import { ContactPage } from './pages/ContactPage';
 import { CustomPageView } from './pages/CustomPageView';
+import { AccountPage } from './pages/AccountPage';
 
 import { AdminLogin } from './pages/admin/AdminLogin';
 import { AdminDashboard } from './pages/admin/AdminDashboard';
@@ -118,6 +119,14 @@ export function App() {
               element={
                 <AppLayout>
                   <CustomPageView />
+                </AppLayout>
+              }
+            />
+            <Route
+              path="/account"
+              element={
+                <AppLayout>
+                  <AccountPage />
                 </AppLayout>
               }
             />

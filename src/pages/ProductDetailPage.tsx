@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { useCMS } from '../context/CMSContext';
 import { useCart } from '../context/CartContext';
 import { ProductCard } from '../components/ProductCard';
+import { BrandedProductImage } from '../components/BrandedProductImage';
 import { mapProductCategoryToModelKey } from '../three/threeModels';
 import { MessageSquare, Phone, MapPin, CheckCircle2, Truck, ShieldCheck, ShoppingCart, Image as ImageIcon, Box } from 'lucide-react';
 
@@ -131,16 +132,22 @@ Thank you.`;
             <>
               <div className="bg-[#F3EFE8] border border-[#E6DFD3] rounded-md overflow-hidden aspect-4/3 relative">
                 <AnimatePresence mode="wait">
-                  <motion.img
+                  <motion.div
                     key={currentMainImage}
-                    src={currentMainImage}
-                    alt={product.name}
                     initial={{ opacity: 0.4, x: 28 }}
                     animate={{ opacity: 1, x: 0 }}
                     exit={{ opacity: 0.4, x: -28 }}
                     transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-                    className="w-full h-full object-cover"
-                  />
+                    className="w-full h-full"
+                  >
+                    <BrandedProductImage
+                      src={currentMainImage}
+                      alt={product.name}
+                      badgePosition="bottom-right"
+                      compactBadge={false}
+                      className="w-full h-full object-cover"
+                    />
+                  </motion.div>
                 </AnimatePresence>
               </div>
 

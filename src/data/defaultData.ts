@@ -1,4 +1,5 @@
 import { Product, Category, HomepageSection, SiteSettings, AISettings, CustomPage, ThemeSettings } from '../types';
+import { IMPORTED_CATALOG_PRODUCTS } from './importedCatalog';
 
 export const DEFAULT_THEME_SETTINGS: ThemeSettings = {
   primaryColor: '#2F2D2A',
@@ -19,7 +20,7 @@ export const DEFAULT_THEME_SETTINGS: ThemeSettings = {
   buttonRadius: '4px'
 };
 
-export const DEFAULT_PRODUCTS: Product[] = [
+const CURATED_PRODUCTS: Product[] = [
   {
     id: 'nh-101',
     name: 'Luna Modular Sectional Sofa',
@@ -1376,6 +1377,16 @@ export const DEFAULT_PRODUCTS: Product[] = [
   }
 ];
 
+export const DEFAULT_PRODUCTS: Product[] = (() => {
+  const seenSlugs = new Set(CURATED_PRODUCTS.map(p => p.slug));
+  const extra = IMPORTED_CATALOG_PRODUCTS.filter(p => {
+    if (seenSlugs.has(p.slug)) return false;
+    seenSlugs.add(p.slug);
+    return true;
+  });
+  return [...CURATED_PRODUCTS, ...extra];
+})();
+
 export const DEFAULT_CATEGORIES: Category[] = [
   {
     id: 'cat-1',
@@ -1444,10 +1455,10 @@ export const DEFAULT_CATEGORIES: Category[] = [
     id: 'cat-2',
     name: 'Mattresses',
     slug: 'mattresses',
-    description: 'Hybrid pocket-coil, orthopedic firm, plush Eurotop, and 10" high-density Canadian foam mattresses.',
-    image: '/assets/images/product_royal_mattress_1796358997224.jpg',
-    subcategories: ['Hybrid Mattresses', 'Plush Memory Foam', 'Orthopedic Support', 'High-Density Foam'],
-    displayOrder: 8
+    description: '6", 7", 9" & 12" high-density Canadian foam, cooling bamboo, orthopedic, and pocket-coil hybrid mattresses (Twin to Cal King).',
+    image: '/assets/images/nh_mattress_12in_1796406068456.jpg',
+    subcategories: ['12-Inch Luxury Foam', '9-Inch Comfort Foam', '7-Inch Everyday Foam', '6-Series Slim Foam', 'Hybrid Mattresses', 'Plush Memory Foam', 'Orthopedic Support', 'High-Density Foam'],
+    displayOrder: 2
   },
   {
     id: 'cat-4',
@@ -1457,6 +1468,24 @@ export const DEFAULT_CATEGORIES: Category[] = [
     image: '/assets/images/category_bedding_linen_1796358998498.jpg',
     subcategories: ['Linen Duvet Sets', 'Sheet Sets', 'Down Pillows'],
     displayOrder: 9
+  },
+  {
+    id: 'cat-10',
+    name: 'Sofa Beds & Futons',
+    slug: 'sofa-beds-and-futons',
+    description: 'Convertible klick-klack sofa beds, pull-out trundle sleepers, and solid frame futon mattresses.',
+    image: '/assets/images/product_pullout_sectional_1796391227211.jpg',
+    subcategories: ['Convertible Sofa Beds', 'Futon Loungers'],
+    displayOrder: 10
+  },
+  {
+    id: 'cat-11',
+    name: 'TV Stands, Desks & Storage',
+    slug: 'tv-stands-storage',
+    description: 'Modern media consoles, home office writing desks, and matching bedroom storage pieces.',
+    image: '/assets/images/category_dining_1786538832000.jpg',
+    subcategories: ['Media Consoles & Storage', 'Home Office Desks'],
+    displayOrder: 11
   }
 ];
 
@@ -1466,7 +1495,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     type: 'hero',
     title: 'Elevate Your Space.\nElevate Your Life.',
     subtitle: 'Luxury furniture, complete bedroom suites, and hybrid mattresses crafted for unmatched comfort across Canada.',
-    content: 'Free Delivery Canada Wide • 120-Night Sleep Trial • 15-Year Warranty • Secure Payments',
+    content: 'Free Delivery Canada Wide • 120-Night Sleep Trial • 15-Year Warranty • Cash on Delivery Available',
     image: '/assets/images/hero_luna_sectional_1796358996933.jpg',
     buttonText: 'SHOP NOW',
     buttonUrl: '/shop',
@@ -1486,6 +1515,17 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     order: 2
   },
   {
+    id: 'sec-mattresses',
+    type: 'mattresses',
+    title: 'LUXURY CANADIAN MATTRESSES',
+    subtitle: '7", 9" & 12" High-Density Foam, Cooling Bamboo & Orthopedic Hybrid Mattresses — Twin to California King',
+    image: '/assets/images/nh_mattress_12in_1796406068456.jpg',
+    buttonText: 'VIEW ALL MATTRESSES',
+    buttonUrl: '/category/mattresses',
+    enabled: true,
+    order: 3
+  },
+  {
     id: 'sec-studio-3d',
     type: 'studio_3d',
     title: 'INTERACTIVE 3D FURNITURE STUDIO',
@@ -1493,7 +1533,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'BROWSE FULL CATALOG',
     buttonUrl: '/shop',
     enabled: true,
-    order: 3
+    order: 4
   },
   {
     id: 'sec-value-props',
@@ -1501,7 +1541,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     title: 'THE NORTH HAVEN STANDARD',
     subtitle: 'Handcrafted comfort backed by honest materials',
     enabled: true,
-    order: 4
+    order: 5
   },
   {
     id: 'sec-bestsellers',
@@ -1511,28 +1551,28 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'VIEW ALL',
     buttonUrl: '/shop',
     enabled: true,
-    order: 5
+    order: 6
   },
   {
     id: 'sec-featured',
     type: 'featured_products',
     title: 'FULL TORONTO SHOWROOM CATALOG',
-    subtitle: 'Bedroom Suites (Felicia, Katrina, Jenna), Pull-Out Sectionals, Bunk Beds, Bedframes & Dining Sets',
+    subtitle: '500+ Sectionals, Beds, Bedroom Suites, Dining Sets, Bunk Beds, Sofa Beds & Mattresses',
     buttonText: 'EXPLORE ALL',
     buttonUrl: '/shop',
     enabled: true,
-    order: 6
+    order: 7
   },
   {
     id: 'sec-promo-sleep',
     type: 'promo_banner',
     title: 'Better Sleep Starts Here',
-    subtitle: 'Experience the perfect balance of support and comfort with North Haven Mattresses.',
-    image: '/assets/images/product_royal_mattress_1796358997224.jpg',
+    subtitle: 'Experience the perfect balance of support and comfort with North Haven 7", 9" & 12" Mattresses.',
+    image: '/assets/images/nh_mattress_12in_1796406068456.jpg',
     buttonText: 'EXPLORE MATTRESSES',
     buttonUrl: '/category/mattresses',
     enabled: true,
-    order: 7
+    order: 8
   },
   {
     id: 'sec-testimonials',
@@ -1540,7 +1580,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     title: 'WHAT OUR CUSTOMERS SAY',
     subtitle: '4.9 (2,500+ Reviews)',
     enabled: true,
-    order: 8
+    order: 9
   },
   {
     id: 'sec-guarantees',
@@ -1548,7 +1588,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     title: 'CANADA WIDE PROMISES',
     subtitle: 'Peace of mind with every order',
     enabled: true,
-    order: 9
+    order: 10
   },
   {
     id: 'sec-showroom',
@@ -1560,7 +1600,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'GET SHOWROOM DIRECTIONS',
     buttonUrl: '/showroom',
     enabled: false,
-    order: 10
+    order: 11
   }
 ];
 
@@ -1576,7 +1616,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   themeColorPrimary: '#2F2D2A',
   themeColorAccent: '#B4925A',
   header: {
-    announcementText: 'Free Delivery Canada Wide  |  120-Night Sleep Trial  |  15-Year Warranty',
+    announcementText: 'Free Delivery Canada Wide',
     showAnnouncement: true,
     logoText: 'NORTH HAVEN',
     logoSubtext: 'Dream in Luxury, Sleep in Comfort.',
