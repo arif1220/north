@@ -253,7 +253,7 @@ export function createApiRouter() {
   router.post('/admin/users', requireAdminAuth, (req, res) => {
     const result = createUserByAdmin(req.body || {});
     if (!result.success) {
-      return res.status(400).json({ success: false, error: result.error });
+      return res.status(400).json({ success: false, error: 'error' in result ? result.error : 'Could not create user.' });
     }
     return res.status(201).json({ success: true, user: result.user, users: result.users });
   });
