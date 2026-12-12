@@ -7,7 +7,7 @@ export const ShowroomSection: React.FC = () => {
   const { settings } = useCMS();
 
   const directionsUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(settings.showroomAddress)}`;
-  const whatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello North Haven, I would like to book a showroom consultation at 120 Norfinch Dr.')}`;
+  const whatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello North Haven Customer Support, I have a question about showroom hours or product details.')}`;
 
   return (
     <section className="py-16 bg-[#F3EFE8]/80 border-y border-stone-200 font-sans">
@@ -102,15 +102,25 @@ export const ShowroomSection: React.FC = () => {
                 <span>GET DIRECTIONS</span>
               </a>
 
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd59] text-white py-3 px-4 rounded-xs text-xs font-bold tracking-wider transition-all"
-              >
-                <MessageSquare className="w-4 h-4" />
-                <span>BOOK ON WHATSAPP</span>
-              </a>
+              {settings.header.enableWhatsApp !== false ? (
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd59] text-white py-3 px-4 rounded-xs text-xs font-bold tracking-wider transition-all"
+                >
+                  <MessageSquare className="w-4 h-4" />
+                  <span>WHATSAPP SUPPORT</span>
+                </a>
+              ) : (
+                <a
+                  href={`tel:${settings.phone}`}
+                  className="flex items-center justify-center gap-2 border border-[#D8CFC2] hover:border-[#2F2D2A] text-[#2F2D2A] py-3 px-4 rounded-xs text-xs font-bold tracking-wider transition-all"
+                >
+                  <Phone className="w-4 h-4 text-[#B4925A]" />
+                  <span>CALL SHOWROOM</span>
+                </a>
+              )}
             </div>
           </motion.div>
 

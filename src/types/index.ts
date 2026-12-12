@@ -53,6 +53,7 @@ export interface HomepageSection {
     | 'promo_split'
     | 'location_map'
     | 'studio_3d'
+    | 'christmas_3d_banner'
     | 'mattresses'
     | 'custom_text';
   title: string;
@@ -138,6 +139,13 @@ export interface ThemeSettings {
   buttonRadius?: string;
 }
 
+export interface PromoSettings {
+  enabled: boolean;
+  title: string;
+  discountPercent: number;
+  badgeText: string;
+}
+
 export interface SiteSettings {
   brandName: string;
   domain: string;
@@ -151,6 +159,7 @@ export interface SiteSettings {
   header: HeaderSettings;
   footer: FooterSettings;
   theme?: ThemeSettings;
+  promo?: PromoSettings;
 }
 
 export interface AISettings {

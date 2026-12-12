@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { useCMS } from '../../context/CMSContext';
 import { Order, OrderStatus, OrderItem } from '../../types';
-import { parsePriceNumber } from '../../context/CartContext';
+import { getDiscountedUnitPrice, resolvePromoSettings } from '../../utils/pricing';
 import {
   PackageCheck,
   Search,
@@ -29,7 +29,8 @@ const STATUS_OPTIONS: { value: OrderStatus; label: string }[] = [
 const CANADIAN_PROVINCES = ['ON', 'QC', 'BC', 'AB', 'MB', 'SK', 'NS', 'NB', 'NL', 'PE', 'YT', 'NT', 'NU'];
 
 export const AdminOrders: React.FC = () => {
-  const { orders, products, createOrderAdmin, updateOrderAdmin, deleteOrderAdmin } = useCMS();
+  const { orders, products, settings, createOrderAdmin, updateOrderAdmin, deleteOrderAdmin } = useCMS();
+  const resolvedPromo = resolvePromoSettings(settings.promo);
   const [searchTerm, setSearchTerm] = useState('');
   const [statusFilter, setStatusFilter] = useState<'all' | OrderStatus>('all');
   const [confirmDeleteId, setConfirmDeleteId] = useState<string | null>(null);
@@ -100,6 +101,8 @@ export const AdminOrders: React.FC = () => {
     setPostalCode(order.postalCode || '');
     setStatus(order.status);
     setNotes(order.notes || '');
+    setSelectedProductId(products[0]?.id || '');
+    setItemQty(1);
     setDraftItems(order.items || []);
     setIsModalOpen(true);
   };
@@ -108,14 +111,19 @@ export const AdminOrders: React.FC = () => {
     const prod = products.find((p) => p.id === selectedProductId);
     if (!prod) return;
     const qty = Math.max(1, Number(itemQty) || 1);
-    const unitPrice = parsePriceNumber(prod.price);
+    const unitPrice = getDiscountedUnitPrice(prod.price, resolvedPromo);
     setDraftItems((prev) => [
       ...prev,
       {
         productId: prod.id,
         name: prod.name,
         sku: prod.sku,
-        price: prod.price || 'Quote',
+        price:
+          unitPrice > 0
+            ? resolvedPromo.enabled
+              ? `$${unitPrice.toLocaleString()} (${resolvedPromo.discountPercent}% Off)`
+              : `$${unitPrice.toLocaleString()}`
+            : prod.price || 'Quote',
         unitPrice,
         quantity: qty,
         image: prod.image
@@ -126,6 +134,10 @@ export const AdminOrders: React.FC = () => {
   const handleSaveOrder = async (e: React.FormEvent) => {
     e.preventDefault();
     setFeedback(null);
+    if (draftItems.length === 0) {
+      setFeedback({ type: 'error', text: 'Add at least one furniture or mattress item to the order.' });
+      return;
+    }
     setSaving(true);
     try {
       if (editingOrder) {
@@ -138,15 +150,11 @@ export const AdminOrders: React.FC = () => {
           province,
           postalCode: postalCode.trim().toUpperCase(),
           status,
-          notes: notes.trim()
+          notes: notes.trim(),
+          items: draftItems
         });
         setFeedback({ type: 'success', text: `Updated order ${editingOrder.orderNumber}.` });
       } else {
-        if (draftItems.length === 0) {
-          setFeedback({ type: 'error', text: 'Add at least one furniture or mattress item to the order.' });
-          setSaving(false);
-          return;
-        }
         const created = await createOrderAdmin({
           customerName: customerName.trim(),
           customerPhone: customerPhone.trim(),
@@ -392,8 +400,9 @@ export const AdminOrders: React.FC = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 bg-[#25D366] text-white px-3 py-1.5 rounded-lg text-[11px] font-bold uppercase hover:bg-[#1ebd59]"
+                      title="Send delivery support update via WhatsApp"
                     >
-                      <MessageSquare className="w-3.5 h-3.5" /> WhatsApp
+                      <MessageSquare className="w-3.5 h-3.5" /> Support Chat
                     </a>
                     <button
                       type="button"
@@ -525,62 +534,81 @@ export const AdminOrders: React.FC = () => {
                 </div>
               </div>
 
-              {!editingOrder && (
-                <div className="p-3 bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg space-y-2">
+              <div className="p-3 bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg space-y-2">
+                <div className="flex items-center justify-between">
                   <label className="font-bold text-[#5C554C] uppercase block">Order Items *</label>
-                  <div className="flex gap-2">
-                    <select
-                      value={selectedProductId}
-                      onChange={(e) => setSelectedProductId(e.target.value)}
-                      className="flex-1 bg-white border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
-                    >
-                      {products.slice(0, 200).map((p) => (
-                        <option key={p.id} value={p.id}>
-                          {p.name} ({p.price || 'Quote'})
-                        </option>
-                      ))}
-                    </select>
-                    <input
-                      type="number"
-                      min={1}
-                      value={itemQty}
-                      onChange={(e) => setItemQty(Number(e.target.value))}
-                      className="w-16 bg-white border border-[#EAE3D7] rounded-lg p-2 text-center tabular-nums"
-                    />
-                    <button
-                      type="button"
-                      onClick={handleAddDraftItem}
-                      className="bg-[#B4925A] text-white font-bold px-3 rounded-lg cursor-pointer"
-                    >
-                      + Add
-                    </button>
-                  </div>
-
-                  {draftItems.length > 0 && (
-                    <div className="space-y-1 pt-2">
-                      {draftItems.map((it, idx) => (
-                        <div key={idx} className="flex items-center justify-between bg-white px-2.5 py-1.5 rounded border border-[#EAE3D7]">
-                          <span>
-                            {it.name} × {it.quantity}
-                          </span>
-                          <div className="flex items-center gap-3">
-                            <span className="font-bold tabular-nums">
-                              ${(it.unitPrice * it.quantity).toLocaleString()}
-                            </span>
-                            <button
-                              type="button"
-                              onClick={() => setDraftItems((prev) => prev.filter((_, i) => i !== idx))}
-                              className="text-rose-600 font-bold cursor-pointer"
-                            >
-                              ✕
-                            </button>
-                          </div>
-                        </div>
-                      ))}
-                    </div>
-                  )}
+                  <span className="text-[11px] font-bold text-[#2F2D2A] tabular-nums">
+                    Total: $
+                    {draftItems
+                      .reduce((sum, it) => sum + (Number(it.unitPrice) || 0) * Math.max(1, Number(it.quantity) || 1), 0)
+                      .toLocaleString()}{' '}
+                    CAD
+                  </span>
                 </div>
-              )}
+                <div className="flex gap-2">
+                  <select
+                    value={selectedProductId}
+                    onChange={(e) => setSelectedProductId(e.target.value)}
+                    className="flex-1 bg-white border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
+                  >
+                    {products.slice(0, 250).map((p) => (
+                      <option key={p.id} value={p.id}>
+                        {p.name} ({p.price || 'Quote'})
+                      </option>
+                    ))}
+                  </select>
+                  <input
+                    type="number"
+                    min={1}
+                    value={itemQty}
+                    onChange={(e) => setItemQty(Number(e.target.value))}
+                    className="w-16 bg-white border border-[#EAE3D7] rounded-lg p-2 text-center tabular-nums"
+                  />
+                  <button
+                    type="button"
+                    onClick={handleAddDraftItem}
+                    className="bg-[#B4925A] text-white font-bold px-3 rounded-lg cursor-pointer"
+                  >
+                    + Add
+                  </button>
+                </div>
+
+                {draftItems.length > 0 && (
+                  <div className="space-y-1 pt-2">
+                    {draftItems.map((it, idx) => (
+                      <div key={idx} className="flex items-center justify-between bg-white px-2.5 py-1.5 rounded border border-[#EAE3D7]">
+                        <span className="truncate pr-2">{it.name}</span>
+                        <div className="flex items-center gap-2 shrink-0">
+                          <input
+                            type="number"
+                            min={1}
+                            max={99}
+                            value={it.quantity}
+                            onChange={(e) => {
+                              const nextQ = Math.max(1, Math.min(99, Number(e.target.value) || 1));
+                              setDraftItems((prev) =>
+                                prev.map((row, rIdx) => (rIdx === idx ? { ...row, quantity: nextQ } : row))
+                              );
+                            }}
+                            className="w-12 bg-[#FAF8F4] border border-[#EAE3D7] rounded px-1.5 py-0.5 text-center tabular-nums"
+                          />
+                          <span className="font-bold tabular-nums w-20 text-right">
+                            ${((Number(it.unitPrice) || 0) * it.quantity).toLocaleString()}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => setDraftItems((prev) => prev.filter((_, i) => i !== idx))}
+                            className="text-rose-600 font-bold cursor-pointer px-1"
+                            title="Remove Item"
+                          >
+                            ✕
+                          </button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+              </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div className="space-y-1">

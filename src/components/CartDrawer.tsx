@@ -1,8 +1,9 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { useCart, parsePriceNumber } from '../context/CartContext';
+import { useCart } from '../context/CartContext';
 import { useCMS } from '../context/CMSContext';
 import { BrandedProductImage } from './BrandedProductImage';
+import { formatChristmasPrice, getDiscountedUnitPrice } from '../utils/pricing';
 import { Order } from '../types';
 import {
   X,
@@ -35,7 +36,21 @@ const CANADIAN_PROVINCES = [
 ];
 
 export const CartDrawer: React.FC = () => {
-  const { items, isCartOpen, setIsCartOpen, updateQuantity, removeFromCart, clearCart, subtotal, totalCount } = useCart();
+  const {
+    items,
+    isCartOpen,
+    setIsCartOpen,
+    updateQuantity,
+    removeFromCart,
+    clearCart,
+    originalSubtotal,
+    christmasSavings,
+    discountPercent,
+    promoTitle,
+    promoActive,
+    subtotal,
+    totalCount
+  } = useCart();
   const { settings, submitOrder, currentCustomer } = useCMS();
 
   const [customerName, setCustomerName] = useState('');
@@ -64,12 +79,8 @@ export const CartDrawer: React.FC = () => {
 
   if (!isCartOpen) return null;
 
-  const summaryLines = items
-    .map((i) => `• ${i.product.name} (${i.product.sku}) x${i.quantity} — ${i.product.price || 'Custom Quote'}`)
-    .join('\n');
-
-  const whatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(
-    `Hello North Haven, I would like to place a Cash on Delivery order:\n\n${summaryLines}\n\nEstimated Subtotal: $${subtotal.toLocaleString()} CAD`
+  const supportWhatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(
+    'Hello North Haven Customer Support, I have a question about furniture/delivery before completing my website order.'
   )}`;
 
   const handleCheckoutSubmit = async (e: React.FormEvent) => {
@@ -91,15 +102,23 @@ export const CartDrawer: React.FC = () => {
       province: province.trim() || 'ON',
       postalCode: postalCode.trim().toUpperCase(),
       notes: deliveryNotes.trim(),
-      items: items.map((i) => ({
-        productId: i.product.id,
-        name: i.product.name,
-        sku: i.product.sku,
-        price: i.product.price || 'Custom Quote',
-        unitPrice: parsePriceNumber(i.product.price),
-        quantity: i.quantity,
-        image: i.product.image
-      }))
+      items: items.map((i) => {
+        const discountedUnit = getDiscountedUnitPrice(i.product.price, settings.promo);
+        return {
+          productId: i.product.id,
+          name: i.product.name,
+          sku: i.product.sku,
+          price:
+            discountedUnit > 0
+              ? promoActive && discountPercent > 0
+                ? `$${discountedUnit.toLocaleString()} (${discountPercent}% Off)`
+                : `$${discountedUnit.toLocaleString()}`
+              : i.product.price || 'Custom Quote',
+          unitPrice: discountedUnit,
+          quantity: i.quantity,
+          image: i.product.image
+        };
+      })
     });
     setSubmitting(false);
 
@@ -229,7 +248,8 @@ export const CartDrawer: React.FC = () => {
             <>
               <div className="space-y-3">
                 {items.map(({ product, quantity }) => {
-                  const unitNum = parsePriceNumber(product.price);
+                  const pInfo = formatChristmasPrice(product.price, settings.promo);
+                  const unitNum = pInfo.discountedNum;
                   return (
                     <div
                       key={product.id}
@@ -292,11 +312,18 @@ export const CartDrawer: React.FC = () => {
                             </button>
                           </div>
 
-                          <span className="text-sm font-semibold text-[#2F2D2A] tabular-nums">
-                            {unitNum > 0
-                              ? `$${(unitNum * quantity).toLocaleString()}`
-                              : product.price || 'Quote'}
-                          </span>
+                          <div className="text-right">
+                            <span className="text-sm font-semibold text-[#2F2D2A] tabular-nums block">
+                              {unitNum > 0
+                                ? `$${(unitNum * quantity).toLocaleString()}`
+                                : pInfo.discountedDisplay}
+                            </span>
+                            {pInfo.discountActive && pInfo.originalNum > 0 && (
+                              <span className="text-[10px] text-[#8A8073] line-through tabular-nums">
+                                ${(pInfo.originalNum * quantity).toLocaleString()}
+                              </span>
+                            )}
+                          </div>
                         </div>
                       </div>
                     </div>
@@ -419,14 +446,27 @@ export const CartDrawer: React.FC = () => {
         {/* Footer Totals */}
         {items.length > 0 && !confirmedOrder && (
           <div className="p-6 bg-white border-t border-[#E6DFD3] space-y-3">
+            {promoActive && christmasSavings > 0 && (
+              <div className="space-y-1 text-xs border-b border-[#EFEAE0] pb-2">
+                <div className="flex items-center justify-between text-[#7D7469]">
+                  <span>Regular Price</span>
+                  <span className="line-through tabular-nums">${originalSubtotal.toLocaleString()} CAD</span>
+                </div>
+                <div className="flex items-center justify-between text-[#9C7F52] font-semibold">
+                  <span>{promoTitle} ({discountPercent}% Off All Products)</span>
+                  <span className="tabular-nums">-${christmasSavings.toLocaleString()} CAD</span>
+                </div>
+              </div>
+            )}
             <div className="flex items-center justify-between text-sm">
-              <span className="text-[#6D655C]">Subtotal (Cash on Delivery)</span>
+              <span className="text-[#6D655C]">Total Due (Cash on Delivery)</span>
               <span className="font-serif text-lg font-bold text-[#2F2D2A] tabular-nums">
                 ${subtotal.toLocaleString()} CAD
               </span>
             </div>
             <p className="text-[11px] text-[#7D7469]">
-              Free Delivery Canada Wide • Pay Upon Arrival • 120-Night Sleep Trial
+              {promoActive && discountPercent > 0 ? `${discountPercent}% ${promoTitle} Applied • ` : ''}
+              Free Delivery Canada Wide • Book Exclusively on Website
             </p>
 
             <div className="space-y-2 pt-1">
@@ -440,15 +480,17 @@ export const CartDrawer: React.FC = () => {
                 </button>
               )}
 
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2 border border-[#D8CFC2] hover:border-[#25D366] hover:text-[#1D8C47] text-[#2F2D2A] py-2.5 rounded-sm text-xs font-semibold uppercase tracking-wider transition-colors"
-              >
-                <MessageSquare className="w-4 h-4 text-[#25D366]" />
-                <span>Order via WhatsApp</span>
-              </a>
+              {settings.header.enableWhatsApp !== false && (
+                <a
+                  href={supportWhatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full flex items-center justify-center gap-1.5 text-[11px] font-medium text-[#5C554C] hover:text-[#1D8C47] pt-1 transition-colors"
+                >
+                  <MessageSquare className="w-3.5 h-3.5 text-[#25D366]" />
+                  <span>Need help before ordering? WhatsApp Customer Support</span>
+                </a>
+              )}
             </div>
           </div>
         )}

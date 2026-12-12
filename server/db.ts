@@ -603,13 +603,41 @@ function seedInitialDataIfEmpty() {
           now
         );
       });
-    } else if (prodCount < 100) {
-      const hasMattressSec = db.prepare("SELECT id FROM homepage_sections WHERE id = 'sec-mattresses' OR type = 'mattresses'").get();
-      if (!hasMattressSec) {
-        const mattressSec = DEFAULT_HOMEPAGE_SECTIONS.find((s) => s.id === 'sec-mattresses');
-        if (mattressSec) {
-          db.prepare('UPDATE homepage_sections SET sort_order = sort_order + 1 WHERE sort_order >= 3').run();
-          const clean = normalizeHomepageSection(mattressSec, 2);
+    } else {
+      if (prodCount < 100) {
+        const hasMattressSec = db.prepare("SELECT id FROM homepage_sections WHERE id = 'sec-mattresses' OR type = 'mattresses'").get();
+        if (!hasMattressSec) {
+          const mattressSec = DEFAULT_HOMEPAGE_SECTIONS.find((s) => s.id === 'sec-mattresses');
+          if (mattressSec) {
+            db.prepare('UPDATE homepage_sections SET sort_order = sort_order + 1 WHERE sort_order >= 3').run();
+            const clean = normalizeHomepageSection(mattressSec, 2);
+            insertSectionStmt.run(
+              clean.id,
+              clean.type,
+              clean.title,
+              clean.subtitle ?? null,
+              clean.content ?? null,
+              clean.image ?? null,
+              clean.buttonText ?? null,
+              clean.buttonUrl ?? null,
+              clean.secondaryButtonText ?? null,
+              clean.secondaryButtonUrl ?? null,
+              clean.enabled ? 1 : 0,
+              clean.order,
+              now
+            );
+          }
+        }
+      }
+
+      const hasChristmasSec = db
+        .prepare("SELECT id FROM homepage_sections WHERE id = 'sec-christmas-3d' OR type = 'christmas_3d_banner'")
+        .get();
+      if (!hasChristmasSec) {
+        const christmasSec = DEFAULT_HOMEPAGE_SECTIONS.find((s) => s.id === 'sec-christmas-3d');
+        if (christmasSec) {
+          db.prepare('UPDATE homepage_sections SET sort_order = sort_order + 1 WHERE sort_order >= 2').run();
+          const clean = normalizeHomepageSection(christmasSec, 1);
           insertSectionStmt.run(
             clean.id,
             clean.type,
@@ -666,6 +694,10 @@ function seedInitialDataIfEmpty() {
       }
       if (!currentSettings.footer?.logoImageUrl) {
         currentSettings.footer = { ...currentSettings.footer, logoImageUrl: '/assets/aistudio/image_59b37dc8.png' };
+        changed = true;
+      }
+      if (!currentSettings.promo) {
+        currentSettings.promo = DEFAULT_SITE_SETTINGS.promo;
         changed = true;
       }
       if (changed) {
@@ -1105,11 +1137,22 @@ export function updateOrderRecord(
     postalCode: string;
     status: OrderStatus;
     notes: string;
+    items: OrderItem[];
   }>
 ): Order | null {
   const existing = findOrderById(id);
   if (!existing) return null;
   const now = new Date().toISOString();
+  const nextItems =
+    Array.isArray(patch.items) && patch.items.length > 0 ? patch.items : existing.items;
+  const nextSubtotal = Array.isArray(patch.items) && patch.items.length > 0
+    ? nextItems.reduce((sum, i) => sum + (Number(i.unitPrice) || 0) * Math.max(1, Number(i.quantity) || 1), 0)
+    : existing.subtotal;
+  const nextDeliveryFee = Array.isArray(patch.items) && patch.items.length > 0 ? 0 : existing.deliveryFee;
+  const nextTotal = Array.isArray(patch.items) && patch.items.length > 0
+    ? nextSubtotal + nextDeliveryFee
+    : existing.total;
+
   db.prepare(`
     UPDATE orders SET
       customer_name = ?,
@@ -1119,6 +1162,10 @@ export function updateOrderRecord(
       city = ?,
       province = ?,
       postal_code = ?,
+      items_json = ?,
+      subtotal = ?,
+      delivery_fee = ?,
+      total = ?,
       status = ?,
       notes = ?,
       updated_at = ?
@@ -1131,6 +1178,10 @@ export function updateOrderRecord(
     patch.city ?? existing.city,
     patch.province ?? existing.province,
     patch.postalCode ?? existing.postalCode,
+    JSON.stringify(nextItems),
+    nextSubtotal,
+    nextDeliveryFee,
+    nextTotal,
     patch.status ?? existing.status,
     patch.notes ?? existing.notes ?? '',
     now,

@@ -49,7 +49,7 @@ export const AdminDashboard: React.FC = () => {
     | 'inquiries'
     | 'security'
     | 'database'
-  >('builder');
+  >('orders');
   const navigate = useNavigate();
 
   const handleLogout = async () => {

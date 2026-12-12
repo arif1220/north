@@ -1,5 +1,11 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 import { Product } from '../types';
+import { useCMS } from './CMSContext';
+import {
+  getDiscountedUnitPrice,
+  parseOriginalPrice,
+  resolvePromoSettings
+} from '../utils/pricing';
 
 export interface CartItem {
   product: Product;
@@ -15,6 +21,11 @@ interface CartContextType {
   updateQuantity: (productId: string, quantity: number) => void;
   clearCart: () => void;
   totalCount: number;
+  originalSubtotal: number;
+  christmasSavings: number;
+  discountPercent: number;
+  promoTitle: string;
+  promoActive: boolean;
   subtotal: number;
 }
 
@@ -23,13 +34,13 @@ const CartContext = createContext<CartContextType | undefined>(undefined);
 const CART_STORAGE_KEY = 'nh_shopping_cart_v1';
 
 export function parsePriceNumber(priceStr?: string): number {
-  if (!priceStr) return 0;
-  const cleaned = priceStr.replace(/[^0-9.]/g, '');
-  const num = parseFloat(cleaned);
-  return Number.isFinite(num) ? num : 0;
+  return getDiscountedUnitPrice(priceStr);
 }
 
 export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const { settings } = useCMS();
+  const resolvedPromo = resolvePromoSettings(settings.promo);
+
   const [items, setItems] = useState<CartItem[]>(() => {
     try {
       const saved = localStorage.getItem(CART_STORAGE_KEY);
@@ -85,10 +96,15 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
   };
 
   const totalCount = items.reduce((sum, item) => sum + item.quantity, 0);
-  const subtotal = items.reduce(
-    (sum, item) => sum + parsePriceNumber(item.product.price) * item.quantity,
+  const originalSubtotal = items.reduce(
+    (sum, item) => sum + parseOriginalPrice(item.product.price) * item.quantity,
     0
   );
+  const subtotal = items.reduce(
+    (sum, item) => sum + getDiscountedUnitPrice(item.product.price, resolvedPromo) * item.quantity,
+    0
+  );
+  const christmasSavings = Math.max(0, Math.round((originalSubtotal - subtotal) * 100) / 100);
 
   return (
     <CartContext.Provider
@@ -101,6 +117,11 @@ export const CartProvider: React.FC<{ children: React.ReactNode }> = ({ children
         updateQuantity,
         clearCart,
         totalCount,
+        originalSubtotal,
+        christmasSavings,
+        discountPercent: resolvedPromo.enabled ? resolvedPromo.discountPercent : 0,
+        promoTitle: resolvedPromo.title,
+        promoActive: resolvedPromo.enabled,
         subtotal
       }}
     >

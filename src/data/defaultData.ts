@@ -1505,6 +1505,19 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     order: 1
   },
   {
+    id: 'sec-christmas-3d',
+    type: 'christmas_3d_banner',
+    title: 'Christmas Atelier Offer — 10% Off All Products',
+    subtitle: 'Celebrate the season with an automatic 10% Christmas discount across every sofa, sleeper sectional, orthopedic mattress, bedroom suite & dining set.',
+    content: '10% holiday discount applied automatically sitewide and at Cash on Delivery checkout · Free Delivery Canada Wide.',
+    buttonText: 'SHOP 10% OFF CATALOG',
+    buttonUrl: '/shop',
+    secondaryButtonText: 'MATTRESSES (10% OFF)',
+    secondaryButtonUrl: '/category/mattresses',
+    enabled: true,
+    order: 2
+  },
+  {
     id: 'sec-categories',
     type: 'categories',
     title: 'SHOP BY CATEGORY',
@@ -1512,7 +1525,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'VIEW ALL',
     buttonUrl: '/shop',
     enabled: true,
-    order: 2
+    order: 3
   },
   {
     id: 'sec-mattresses',
@@ -1523,7 +1536,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'VIEW ALL MATTRESSES',
     buttonUrl: '/category/mattresses',
     enabled: true,
-    order: 3
+    order: 4
   },
   {
     id: 'sec-studio-3d',
@@ -1533,7 +1546,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'BROWSE FULL CATALOG',
     buttonUrl: '/shop',
     enabled: true,
-    order: 4
+    order: 5
   },
   {
     id: 'sec-value-props',
@@ -1541,7 +1554,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     title: 'THE NORTH HAVEN STANDARD',
     subtitle: 'Handcrafted comfort backed by honest materials',
     enabled: true,
-    order: 5
+    order: 6
   },
   {
     id: 'sec-bestsellers',
@@ -1551,7 +1564,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'VIEW ALL',
     buttonUrl: '/shop',
     enabled: true,
-    order: 6
+    order: 7
   },
   {
     id: 'sec-featured',
@@ -1561,7 +1574,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'EXPLORE ALL',
     buttonUrl: '/shop',
     enabled: true,
-    order: 7
+    order: 8
   },
   {
     id: 'sec-promo-sleep',
@@ -1572,7 +1585,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'EXPLORE MATTRESSES',
     buttonUrl: '/category/mattresses',
     enabled: true,
-    order: 8
+    order: 9
   },
   {
     id: 'sec-testimonials',
@@ -1580,7 +1593,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     title: 'WHAT OUR CUSTOMERS SAY',
     subtitle: '4.9 (2,500+ Reviews)',
     enabled: true,
-    order: 9
+    order: 10
   },
   {
     id: 'sec-guarantees',
@@ -1588,7 +1601,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     title: 'CANADA WIDE PROMISES',
     subtitle: 'Peace of mind with every order',
     enabled: true,
-    order: 10
+    order: 11
   },
   {
     id: 'sec-showroom',
@@ -1600,7 +1613,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     buttonText: 'GET SHOWROOM DIRECTIONS',
     buttonUrl: '/showroom',
     enabled: false,
-    order: 11
+    order: 12
   }
 ];
 
@@ -1721,7 +1734,13 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
       }
     ]
   },
-  theme: DEFAULT_THEME_SETTINGS
+  theme: DEFAULT_THEME_SETTINGS,
+  promo: {
+    enabled: true,
+    title: 'Christmas Offer',
+    discountPercent: 10,
+    badgeText: 'Christmas Offer · 10% Off'
+  }
 };
 
 export const DEFAULT_AI_SETTINGS: AISettings = {
@@ -1737,7 +1756,7 @@ export const DEFAULT_AI_SETTINGS: AISettings = {
     'Tell me about NH-2334 Velvet Storage Bed',
     'Where is your North York showroom located?'
   ],
-  whatsAppCtaText: 'Inquire on WhatsApp (+1 438-985-7452)',
+  whatsAppCtaText: 'WhatsApp Customer Support (+1 438-985-7452)',
   modelAlias: 'gemini-4-hydrogen'
 };
 

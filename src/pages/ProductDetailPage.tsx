@@ -6,6 +6,7 @@ import { useCart } from '../context/CartContext';
 import { ProductCard } from '../components/ProductCard';
 import { BrandedProductImage } from '../components/BrandedProductImage';
 import { mapProductCategoryToModelKey } from '../three/threeModels';
+import { formatChristmasPrice } from '../utils/pricing';
 import { MessageSquare, Phone, MapPin, CheckCircle2, Truck, ShieldCheck, ShoppingCart, Image as ImageIcon, Box } from 'lucide-react';
 
 const Furniture3DViewer = lazy(() =>
@@ -41,9 +42,9 @@ export const ProductDetailPage: React.FC = () => {
   const currentMainImage = selectedImage || product.image;
   const matched3DModel = mapProductCategoryToModelKey(product.category, product.subcategory, product.name);
 
-  const whatsappMessage = `Hello North Haven,
+  const whatsappMessage = `Hello North Haven Customer Support,
 
-I am interested in:
+I have a product support question before placing my website order:
 
 Product: ${product.name}
 SKU: ${product.sku}
@@ -52,9 +53,7 @@ Material: ${product.material}
 Dimensions: ${product.dimensions || 'N/A'}
 Product URL: ${window.location.origin}/product/${product.slug}
 
-Please confirm showroom display at 120 Norfinch Dr, availability, and lead time.
-
-Thank you.`;
+Could you please clarify availability or delivery details? Thank you.`;
 
   const whatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -190,11 +189,30 @@ Thank you.`;
             </h1>
 
             <div className="mt-3 flex flex-wrap items-center gap-3">
-              {product.price && (
-                <span className="text-xl font-semibold text-[#2F2D2A] tabular-nums">
-                  {product.price}
-                </span>
-              )}
+              {(() => {
+                const priceInfo = formatChristmasPrice(product.price, settings.promo);
+                return priceInfo.hasNumericPrice ? (
+                  <div className="flex items-baseline gap-2.5 flex-wrap">
+                    <span className="text-2xl font-semibold text-[#2F2D2A] tabular-nums">
+                      {priceInfo.discountedDisplay}
+                    </span>
+                    {priceInfo.discountActive && (
+                      <>
+                        <span className="text-sm text-[#8A8073] line-through tabular-nums">
+                          {priceInfo.originalDisplay}
+                        </span>
+                        <span className="text-[11px] font-semibold uppercase tracking-wider text-[#9C7F52]">
+                          {priceInfo.badgeText}
+                        </span>
+                      </>
+                    )}
+                  </div>
+                ) : (
+                  <span className="text-base font-semibold text-[#9C7F52]">
+                    {priceInfo.discountedDisplay}
+                  </span>
+                );
+              })()}
               <span className="inline-flex items-center gap-1 bg-emerald-50 text-emerald-800 text-[11px] font-semibold px-2.5 py-0.5 rounded-sm border border-emerald-200">
                 <CheckCircle2 className="w-3.5 h-3.5" />
                 {product.availability || 'In Stock'}
@@ -236,15 +254,17 @@ Thank you.`;
               <span>Add to Cart</span>
             </button>
 
-            <a
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-full flex items-center justify-center gap-2 bg-[#2F2D2A] hover:bg-[#25D366] text-white py-3 px-4 rounded-[4px] font-semibold text-xs tracking-widest uppercase transition-colors"
-            >
-              <MessageSquare className="w-4 h-4 text-[#25D366]" />
-              <span>Inquire on WhatsApp</span>
-            </a>
+            {settings.header.enableWhatsApp !== false && (
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full flex items-center justify-center gap-2 bg-[#2F2D2A] hover:bg-[#25D366] text-white py-3 px-4 rounded-[4px] font-semibold text-xs tracking-widest uppercase transition-colors"
+              >
+                <MessageSquare className="w-4 h-4 text-[#25D366]" />
+                <span>WhatsApp Customer Support</span>
+              </a>
+            )}
 
             <a
               href={`tel:${settings.phone}`}

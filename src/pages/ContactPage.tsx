@@ -30,7 +30,7 @@ export const ContactPage: React.FC = () => {
     }
   };
 
-  const whatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello North Haven, I am submitting a contact inquiry regarding your furniture showroom.')}`;
+  const whatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent('Hello North Haven Customer Support, I need assistance with your furniture or delivery.')}`;
 
   return (
     <div className="space-y-12 pb-16 font-sans">
@@ -197,17 +197,19 @@ export const ContactPage: React.FC = () => {
               </div>
             </div>
 
-            <div className="pt-4 border-t border-stone-800">
-              <a
-                href={whatsappUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd59] text-white py-3 px-4 rounded-xs text-xs font-bold tracking-wider uppercase transition-all"
-              >
-                <MessageSquare className="w-4 h-4" />
-                <span>CHAT INSTANTLY ON WHATSAPP</span>
-              </a>
-            </div>
+            {settings.header.enableWhatsApp !== false && (
+              <div className="pt-4 border-t border-stone-800">
+                <a
+                  href={whatsappUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1ebd59] text-white py-3 px-4 rounded-xs text-xs font-bold tracking-wider uppercase transition-all"
+                >
+                  <MessageSquare className="w-4 h-4" />
+                  <span>WHATSAPP CUSTOMER SUPPORT</span>
+                </a>
+              </div>
+            )}
           </div>
         </motion.div>
       </div>

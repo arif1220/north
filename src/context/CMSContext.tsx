@@ -175,6 +175,15 @@ function mergeSiteSettings(raw: Partial<SiteSettings> | null | undefined): SiteS
     theme: {
       ...DEFAULT_THEME_SETTINGS,
       ...(raw.theme || {})
+    },
+    promo: {
+      ...(DEFAULT_SITE_SETTINGS.promo || {
+        enabled: true,
+        title: 'Christmas Offer',
+        discountPercent: 10,
+        badgeText: 'Christmas Offer · 10% Off'
+      }),
+      ...(raw.promo || {})
     }
   };
 }
@@ -570,7 +579,7 @@ export const CMSProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     } catch (e) {
       console.error('AI Concierge call error:', e);
       return {
-        reply: 'Welcome to North Haven Fine Furniture! Please contact our North York showroom team on WhatsApp (+1 438-985-7452) for immediate assistance.',
+        reply: 'Welcome to North Haven Fine Furniture! Add any piece to your Cart to book on our website with Cash on Delivery, or contact WhatsApp Customer Support (+1 438-985-7452) for product questions.',
         recommendedProductIds: products.slice(0, 2).map(p => p.id)
       };
     }

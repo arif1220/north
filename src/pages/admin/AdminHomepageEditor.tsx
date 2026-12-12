@@ -72,7 +72,16 @@ export const AdminHomepageEditor: React.FC = () => {
 
   const handleChangeField = (
     id: string,
-    field: 'title' | 'subtitle' | 'content' | 'image' | 'buttonText' | 'buttonUrl',
+    field:
+      | 'title'
+      | 'subtitle'
+      | 'content'
+      | 'image'
+      | 'buttonText'
+      | 'buttonUrl'
+      | 'secondaryButtonText'
+      | 'secondaryButtonUrl'
+      | 'type',
     value: string
   ) => {
     setLocalSections(prev => prev.map(s => (s.id === id ? { ...s, [field]: value } : s)));
@@ -223,7 +232,7 @@ export const AdminHomepageEditor: React.FC = () => {
                 />
               </div>
 
-              {(sec.type === 'hero' || sec.type === 'showroom_banner' || sec.type === 'ai_concierge_banner' || sec.type === 'custom_text' || sec.type === 'promo_split' || sec.type === 'promo_banner') && (
+              {(sec.type === 'hero' || sec.type === 'christmas_3d_banner' || sec.type === 'showroom_banner' || sec.type === 'ai_concierge_banner' || sec.type === 'custom_text' || sec.type === 'promo_split' || sec.type === 'promo_banner') && (
                 <div className="sm:col-span-2 space-y-1">
                   <label className="font-bold text-[#5C554C] uppercase">Section Copy / Body</label>
                   <textarea
@@ -235,7 +244,7 @@ export const AdminHomepageEditor: React.FC = () => {
                 </div>
               )}
 
-              {(sec.type === 'hero' || sec.type === 'showroom_banner' || sec.type === 'promo_split' || sec.type === 'promo_banner' || sec.type === 'mattresses' || sec.type === 'categories' || sec.type === 'bestsellers' || sec.type === 'featured_products') && (
+              {(sec.type === 'hero' || sec.type === 'christmas_3d_banner' || sec.type === 'showroom_banner' || sec.type === 'promo_split' || sec.type === 'promo_banner' || sec.type === 'mattresses' || sec.type === 'categories' || sec.type === 'bestsellers' || sec.type === 'featured_products') && (
                 <>
                   {(sec.type === 'hero' || sec.type === 'showroom_banner' || sec.type === 'promo_split' || sec.type === 'promo_banner') && (
                     <div className="space-y-1">
@@ -259,7 +268,7 @@ export const AdminHomepageEditor: React.FC = () => {
                   )}
                   <div className="grid grid-cols-2 gap-2">
                     <div className="space-y-1">
-                      <label className="font-bold text-[#5C554C] uppercase">Button Label</label>
+                      <label className="font-bold text-[#5C554C] uppercase">Primary Button Label</label>
                       <input
                         type="text"
                         value={sec.buttonText || ''}
@@ -268,7 +277,7 @@ export const AdminHomepageEditor: React.FC = () => {
                       />
                     </div>
                     <div className="space-y-1">
-                      <label className="font-bold text-[#5C554C] uppercase">Button URL</label>
+                      <label className="font-bold text-[#5C554C] uppercase">Primary Button URL</label>
                       <input
                         type="text"
                         value={sec.buttonUrl || ''}
@@ -277,6 +286,28 @@ export const AdminHomepageEditor: React.FC = () => {
                       />
                     </div>
                   </div>
+                  {(sec.type === 'hero' || sec.type === 'christmas_3d_banner') && (
+                    <div className="sm:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      <div className="space-y-1">
+                        <label className="font-bold text-[#5C554C] uppercase">Secondary Button Label</label>
+                        <input
+                          type="text"
+                          value={sec.secondaryButtonText || ''}
+                          onChange={(e) => handleChangeField(sec.id, 'secondaryButtonText', e.target.value)}
+                          className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A]"
+                        />
+                      </div>
+                      <div className="space-y-1">
+                        <label className="font-bold text-[#5C554C] uppercase">Secondary Button URL</label>
+                        <input
+                          type="text"
+                          value={sec.secondaryButtonUrl || ''}
+                          onChange={(e) => handleChangeField(sec.id, 'secondaryButtonUrl', e.target.value)}
+                          className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
+                        />
+                      </div>
+                    </div>
+                  )}
                 </>
               )}
             </div>

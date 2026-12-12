@@ -67,12 +67,14 @@ import {
   normalizeOrderInput,
   normalizePageInput,
   normalizeProductInput,
+  parseNumericPrice,
   sanitizeAISettings,
+  sanitizeSafeUrl,
   sanitizeSiteSettings,
   sanitizeText,
   VALID_ORDER_STATUSES
 } from '../validators.js';
-import { MediaItem, OrderStatus } from '../../src/types/index.js';
+import { MediaItem, OrderItem, OrderStatus } from '../../src/types/index.js';
 
 const UPLOADS_DIR = path.resolve(process.cwd(), 'public', 'uploads');
 
@@ -332,6 +334,35 @@ export function createApiRouter() {
     if (nextStatus !== undefined && !VALID_ORDER_STATUSES.has(nextStatus as OrderStatus)) {
       return res.status(400).json({ success: false, error: 'Invalid order status' });
     }
+
+    let sanitizedItems: OrderItem[] | undefined;
+    if (Array.isArray(req.body?.items)) {
+      sanitizedItems = [];
+      for (const raw of req.body.items) {
+        if (!raw || typeof raw !== 'object') continue;
+        const item = raw as Record<string, unknown>;
+        const name = sanitizeText(item.name, 200);
+        if (!name) continue;
+        const qty = Math.max(1, Math.min(99, Math.floor(Number(item.quantity) || 1)));
+        const unitPrice = parseNumericPrice(
+          (item.unitPrice as number | string | undefined) ?? (item.price as string | undefined)
+        );
+        sanitizedItems.push({
+          productId: sanitizeText(item.productId, 100) || `custom-${sanitizedItems.length + 1}`,
+          name,
+          sku: sanitizeText(item.sku, 80) || 'NH-ITEM',
+          image: sanitizeSafeUrl(item.image, '/assets/images/hero_luna_sectional_1796358996933.jpg'),
+          price: sanitizeText(item.price, 60) || (unitPrice > 0 ? `$${unitPrice.toLocaleString()}` : '$0'),
+          unitPrice,
+          quantity: qty,
+          selectedVariant: sanitizeText(item.selectedVariant, 120) || undefined
+        });
+      }
+      if (sanitizedItems.length === 0) {
+        return res.status(400).json({ success: false, error: 'Order must contain at least one item' });
+      }
+    }
+
     const updated = updateOrderRecord(existing.id, {
       customerName: typeof req.body?.customerName === 'string' ? sanitizeText(req.body.customerName, 140) : undefined,
       customerPhone: typeof req.body?.customerPhone === 'string' ? sanitizeText(req.body.customerPhone, 60) : undefined,
@@ -341,7 +372,8 @@ export function createApiRouter() {
       province: typeof req.body?.province === 'string' ? sanitizeText(req.body.province, 60) : undefined,
       postalCode: typeof req.body?.postalCode === 'string' ? sanitizeText(req.body.postalCode, 30) : undefined,
       status: nextStatus as OrderStatus | undefined,
-      notes: typeof req.body?.notes === 'string' ? sanitizeText(req.body.notes, 1000) : undefined
+      notes: typeof req.body?.notes === 'string' ? sanitizeText(req.body.notes, 1000) : undefined,
+      items: sanitizedItems
     });
     return res.json({ success: true, order: updated });
   });
@@ -573,7 +605,7 @@ export function createApiRouter() {
       if (!apiKey) {
         const fallbackIds = publishedProducts.slice(0, 3).map(p => p.id);
         const fallbackReply =
-          'Welcome to North Haven Fine Furniture! Our flagship showroom is located at 120 Norfinch Dr, North York, ON. You can also chat directly with our team on WhatsApp (+1 438-985-7452) for custom orders.';
+          'Welcome to North Haven Fine Furniture! Add any furniture or mattress to your website Cart to book with Cash on Delivery (Free Delivery Canada Wide). For Customer Support only, reach our team on WhatsApp (+1 438-985-7452) or visit 120 Norfinch Dr, North York.';
         logAIConversation(userMessage, fallbackReply, fallbackIds);
         return res.json({ reply: fallbackReply, recommendedProductIds: fallbackIds });
       }
@@ -603,7 +635,7 @@ INSTRUCTIONS FOR AI:
 1. You are North Haven's luxury furniture showroom expert at 120 Norfinch Dr, North York, ON.
 2. ONLY recommend real products from the live catalog above.
 3. Include specific product names, materials, and exact dimensions in your answer.
-4. If asked about prices or stock, mention availability and invite them to click the "BUY NOW -> WHATSAPP" button or call +1 438-985-7452.
+4. Orders are booked strictly on our website via "Add to Cart" -> "Book Order · Cash on Delivery" with Free Delivery Canada Wide. WhatsApp (+1 438-985-7452) is strictly for Customer Support only—never instruct customers to place orders on WhatsApp.
 5. When recommending products, append an array of recommended product IDs at the very end formatted as: [[RECOMMENDED_IDS: ["nh-101", "nh-103"]]]`;
 
       const contents: string[] = [];
@@ -659,7 +691,7 @@ INSTRUCTIONS FOR AI:
       console.error('AI Concierge error:', err);
       res.status(500).json({
         error: 'AI service temporarily unavailable',
-        reply: 'Thank you for contacting North Haven Fine Furniture! Please browse our catalog or contact our North York showroom team on WhatsApp (+1 438-985-7452).'
+        reply: 'Thank you for contacting North Haven Fine Furniture! You can book any piece directly on our website with Cash on Delivery, or reach WhatsApp Customer Support (+1 438-985-7452) for assistance.'
       });
     }
   });

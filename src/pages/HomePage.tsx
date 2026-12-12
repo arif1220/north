@@ -7,6 +7,7 @@ import { ProductCard } from '../components/ProductCard';
 import { BrandedProductImage } from '../components/BrandedProductImage';
 import { ShowroomSection } from '../components/ShowroomSection';
 import { ContentSlideCarousel } from '../components/ContentSlideCarousel';
+import { formatChristmasPrice } from '../utils/pricing';
 import {
   ArrowRight,
   Truck,
@@ -30,6 +31,10 @@ import { Product } from '../types';
 
 const Furniture3DViewer = lazy(() =>
   import('../components/Furniture3DViewer').then((m) => ({ default: m.Furniture3DViewer }))
+);
+
+const Christmas3DBanner = lazy(() =>
+  import('../components/Christmas3DBanner').then((m) => ({ default: m.Christmas3DBanner }))
 );
 
 interface HomePageProps {
@@ -139,7 +144,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
   const orderedCategories = [...categories].sort((a, b) => a.displayOrder - b.displayOrder);
 
   const formattedWhatsAppUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(
-    'Hello North Haven, I am interested in your luxury furniture and mattresses.'
+    'Hello North Haven Customer Support, I need help with furniture or delivery details.'
   )}`;
 
   const heroSection = activeSections.find((s) => s.type === 'hero');
@@ -388,6 +393,22 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
                   </div>
                 </div>
               </section>
+            );
+
+          case 'christmas_3d_banner':
+            return (
+              <Suspense
+                key={sec.id}
+                fallback={
+                  <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+                    <div className="h-[380px] rounded-xl border border-[#E3D9C8] bg-[#F3EFE7] flex items-center justify-center text-xs text-[#6D655C]">
+                      Loading 3D Christmas Atelier Offer...
+                    </div>
+                  </section>
+                }
+              >
+                <Christmas3DBanner section={sec} />
+              </Suspense>
             );
 
           case 'categories':
@@ -783,15 +804,17 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
                         <span>Ask AI Concierge</span>
                       </button>
                     )}
-                    <a
-                      href={formattedWhatsAppUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="bg-[#25D366] hover:bg-[#1ebd59] text-white font-semibold px-6 py-3 text-xs tracking-wider uppercase rounded-[4px] flex items-center gap-2 transition-transform hover:-translate-y-0.5"
-                    >
-                      <MessageSquare className="w-4 h-4" />
-                      <span>WhatsApp</span>
-                    </a>
+                    {settings.header.enableWhatsApp !== false && (
+                      <a
+                        href={formattedWhatsAppUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="bg-[#25D366] hover:bg-[#1ebd59] text-white font-semibold px-6 py-3 text-xs tracking-wider uppercase rounded-[4px] flex items-center gap-2 transition-transform hover:-translate-y-0.5"
+                      >
+                        <MessageSquare className="w-4 h-4" />
+                        <span>WhatsApp Customer Support</span>
+                      </a>
+                    )}
                   </div>
                 </motion.div>
               </section>
@@ -838,11 +861,26 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
                 <h3 className="font-serif text-2xl font-normal text-[#2F2D2A]">
                   {quickViewProduct.name}
                 </h3>
-                {quickViewProduct.price && (
-                  <div className="text-base font-semibold text-[#2F2D2A] tabular-nums">
-                    {quickViewProduct.price}
-                  </div>
-                )}
+                {(() => {
+                  const pInfo = formatChristmasPrice(quickViewProduct.price, settings.promo);
+                  return pInfo.hasNumericPrice ? (
+                    <div className="flex items-baseline gap-2 flex-wrap">
+                      <span className="text-lg font-semibold text-[#2F2D2A] tabular-nums">
+                        {pInfo.discountedDisplay}
+                      </span>
+                      {pInfo.discountActive && (
+                        <>
+                          <span className="text-xs text-[#8A8073] line-through tabular-nums">
+                            {pInfo.originalDisplay}
+                          </span>
+                          <span className="text-[10px] font-semibold uppercase tracking-wider text-[#9C7F52]">
+                            {pInfo.badgeText}
+                          </span>
+                        </>
+                      )}
+                    </div>
+                  ) : null;
+                })()}
                 <p className="text-xs text-[#5C554C] leading-relaxed">
                   {quickViewProduct.description}
                 </p>

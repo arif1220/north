@@ -56,7 +56,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAIChat }) => {
   };
 
   const formattedWhatsAppUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(
-    'Hello North Haven, I am inquiring about your luxury furniture and mattresses.'
+    'Hello North Haven Customer Support, I need assistance with a product or delivery question.'
   )}`;
 
   const tickerText = (settings.header.announcementText || 'Free Delivery Canada Wide').trim() || 'Free Delivery Canada Wide';
@@ -338,7 +338,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAIChat }) => {
                 className="flex items-center justify-center gap-1.5 bg-[#25D366] text-white py-2.5 rounded-sm text-xs font-semibold"
               >
                 <MessageSquare className="w-4 h-4" />
-                <span>WhatsApp</span>
+                <span>WhatsApp Support</span>
               </a>
             )}
           </div>

@@ -4,6 +4,7 @@ import { motion } from 'motion/react';
 import { useCMS } from '../context/CMSContext';
 import { ProductCard } from '../components/ProductCard';
 import { BrandedProductImage } from '../components/BrandedProductImage';
+import { formatChristmasPrice } from '../utils/pricing';
 import { Product } from '../types';
 import { useCart } from '../context/CartContext';
 import { Search, Filter, RefreshCw, Layers, ShoppingCart } from 'lucide-react';
@@ -98,7 +99,7 @@ export const ShopPage: React.FC = () => {
           FINE FURNITURE COLLECTION
         </h1>
         <p className="text-xs text-stone-600 mt-2 max-w-2xl leading-relaxed">
-          Browse our handcrafted custom sectionals, solid wood dining tables, channel-tufted upholstered beds, and orthopedic mattresses. Inquire directly on WhatsApp for availability and custom lead times.
+          Browse our handcrafted custom sectionals, solid wood dining tables, channel-tufted upholstered beds, and orthopedic mattresses. Book your order directly on our website with Cash on Delivery, or message WhatsApp Customer Support for product questions.
         </p>
       </div>
 
@@ -300,6 +301,26 @@ export const ShopPage: React.FC = () => {
                 <h3 className="font-serif text-xl font-bold text-stone-900">
                   {quickViewProduct.name}
                 </h3>
+                {(() => {
+                  const pInfo = formatChristmasPrice(quickViewProduct.price, settings.promo);
+                  return pInfo.hasNumericPrice ? (
+                    <div className="flex items-baseline gap-2 flex-wrap">
+                      <span className="text-lg font-semibold text-[#2F2D2A] tabular-nums">
+                        {pInfo.discountedDisplay}
+                      </span>
+                      {pInfo.discountActive && (
+                        <>
+                          <span className="text-xs text-[#8A8073] line-through tabular-nums">
+                            {pInfo.originalDisplay}
+                          </span>
+                          <span className="text-[10px] font-semibold uppercase tracking-wider text-[#9C7F52]">
+                            {pInfo.badgeText}
+                          </span>
+                        </>
+                      )}
+                    </div>
+                  ) : null;
+                })()}
                 <p className="text-xs text-stone-600 leading-relaxed">
                   {quickViewProduct.description}
                 </p>
@@ -320,14 +341,16 @@ export const ShopPage: React.FC = () => {
                     <ShoppingCart className="w-4 h-4" />
                     <span>Add to Cart</span>
                   </button>
-                  <a
-                    href={`https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello North Haven, I am interested in ${quickViewProduct.name} (SKU: ${quickViewProduct.sku})`)}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="block text-center bg-[#2F2D2A] hover:bg-[#25D366] text-white py-2.5 text-xs font-semibold rounded-[4px] uppercase tracking-wider transition-colors"
-                  >
-                    Inquire on WhatsApp
-                  </a>
+                  {settings.header.enableWhatsApp !== false && (
+                    <a
+                      href={`https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello North Haven Customer Support, I have a question about ${quickViewProduct.name} (SKU: ${quickViewProduct.sku})`)}`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="block text-center bg-[#2F2D2A] hover:bg-[#25D366] text-white py-2.5 text-xs font-semibold rounded-[4px] uppercase tracking-wider transition-colors"
+                    >
+                      WhatsApp Customer Support
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

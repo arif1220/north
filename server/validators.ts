@@ -9,6 +9,7 @@ import {
   OrderItem,
   OrderStatus,
   Product,
+  PromoSettings,
   SiteSettings
 } from '../src/types/index.js';
 
@@ -218,7 +219,27 @@ export function sanitizeSiteSettings(current: SiteSettings, incoming: Partial<Si
     theme: {
       ...(current.theme || {}),
       ...(incoming.theme || {})
-    }
+    },
+    promo: (() => {
+      const basePromo: PromoSettings = current.promo || {
+        enabled: true,
+        title: 'Christmas Offer',
+        discountPercent: 10,
+        badgeText: 'Christmas Offer · 10% Off'
+      };
+      const inc: Partial<PromoSettings> = incoming.promo || {};
+      const pctNum = Number(inc.discountPercent ?? basePromo.discountPercent);
+      const clampedPct = Number.isFinite(pctNum) ? Math.max(0, Math.min(90, Math.round(pctNum))) : 10;
+      const title = sanitizeText(inc.title ?? basePromo.title, 80) || 'Christmas Offer';
+      const badgeText =
+        sanitizeText(inc.badgeText ?? basePromo.badgeText, 100) || `${title} · ${clampedPct}% Off`;
+      return {
+        enabled: inc.enabled !== undefined ? Boolean(inc.enabled) : basePromo.enabled,
+        title,
+        discountPercent: clampedPct,
+        badgeText
+      };
+    })()
   };
   if (merged.googleMapsEmbedUrl) {
     merged.googleMapsEmbedUrl = sanitizeSafeUrl(merged.googleMapsEmbedUrl, current.googleMapsEmbedUrl);

@@ -1,7 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useCMS } from '../context/CMSContext';
+import { useCart } from '../context/CartContext';
 import { AIMessage } from '../types';
-import { Bot, Send, X, MessageSquare, Sparkles, ArrowRight } from 'lucide-react';
+import { Bot, Send, X, MessageSquare, Sparkles, ArrowRight, ShoppingCart } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
 interface AIChatWidgetProps {
@@ -11,6 +12,7 @@ interface AIChatWidgetProps {
 
 export const AIChatWidget: React.FC<AIChatWidgetProps> = ({ isOpen, onClose }) => {
   const { aiSettings, askAIConcierge, products, settings } = useCMS();
+  const { addToCart } = useCart();
   const [input, setInput] = useState('');
   const [messages, setMessages] = useState<AIMessage[]>([
     {
@@ -20,6 +22,10 @@ export const AIChatWidget: React.FC<AIChatWidgetProps> = ({ isOpen, onClose }) =
   ]);
   const [loading, setLoading] = useState(false);
   const chatEndRef = useRef<HTMLDivElement>(null);
+
+  const supportWhatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(
+    'Hello North Haven Customer Support, I need assistance with your furniture or delivery.'
+  )}`;
 
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: 'smooth' });
@@ -72,13 +78,27 @@ export const AIChatWidget: React.FC<AIChatWidgetProps> = ({ isOpen, onClose }) =
             </span>
           </div>
         </div>
-        <button
-          onClick={onClose}
-          className="text-stone-400 hover:text-white p-1 rounded-sm"
-          aria-label="Close Assistant"
-        >
-          <X className="w-5 h-5" />
-        </button>
+        <div className="flex items-center gap-2">
+          {settings.header.enableWhatsApp !== false && (
+            <a
+              href={supportWhatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              title="WhatsApp Customer Support"
+              className="inline-flex items-center gap-1 text-[10px] font-semibold bg-[#25D366]/20 hover:bg-[#25D366] text-[#FAF8F4] border border-[#25D366]/50 px-2 py-1 rounded-sm transition-colors"
+            >
+              <MessageSquare className="w-3 h-3" />
+              <span>Support</span>
+            </a>
+          )}
+          <button
+            onClick={onClose}
+            className="text-stone-400 hover:text-white p-1 rounded-sm cursor-pointer"
+            aria-label="Close Assistant"
+          >
+            <X className="w-5 h-5" />
+          </button>
+        </div>
       </div>
 
       {/* Messages Scroll Area */}
@@ -107,8 +127,6 @@ export const AIChatWidget: React.FC<AIChatWidgetProps> = ({ isOpen, onClose }) =
                     const prod = products.find(p => p.id === id);
                     if (!prod) return null;
 
-                    const whatsappUrl = `https://wa.me/${settings.whatsAppNumber.replace(/[^0-9]/g, '')}?text=${encodeURIComponent(`Hello North Haven, I am interested in ${prod.name} (SKU: ${prod.sku}) recommended by your AI Assistant.`)}`;
-
                     return (
                       <div
                         key={prod.id}
@@ -123,7 +141,7 @@ export const AIChatWidget: React.FC<AIChatWidgetProps> = ({ isOpen, onClose }) =
                         <div className="flex-1 min-w-0">
                           <span className="font-bold text-stone-900 block truncate">{prod.name}</span>
                           <span className="text-[10px] text-stone-500 block truncate">{prod.material}</span>
-                          <div className="flex items-center gap-2 mt-1">
+                          <div className="flex items-center gap-3 mt-1">
                             <Link
                               to={`/product/${prod.slug}`}
                               onClick={onClose}
@@ -131,14 +149,16 @@ export const AIChatWidget: React.FC<AIChatWidgetProps> = ({ isOpen, onClose }) =
                             >
                               Details <ArrowRight className="w-2.5 h-2.5" />
                             </Link>
-                            <a
-                              href={whatsappUrl}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-[10px] font-bold text-emerald-700 hover:underline flex items-center gap-0.5"
+                            <button
+                              type="button"
+                              onClick={() => {
+                                addToCart(prod, 1);
+                                onClose();
+                              }}
+                              className="text-[10px] font-bold text-[#9C7F52] hover:text-[#2F2D2A] flex items-center gap-0.5 cursor-pointer"
                             >
-                              WhatsApp <MessageSquare className="w-2.5 h-2.5" />
-                            </a>
+                              <ShoppingCart className="w-2.5 h-2.5" /> Add to Cart
+                            </button>
                           </div>
                         </div>
                       </div>

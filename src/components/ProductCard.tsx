@@ -3,7 +3,9 @@ import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Product } from '../types';
 import { useCart } from '../context/CartContext';
+import { useCMS } from '../context/CMSContext';
 import { BrandedProductImage } from './BrandedProductImage';
+import { formatChristmasPrice } from '../utils/pricing';
 import { ShoppingCart, Eye, Check } from 'lucide-react';
 
 interface ProductCardProps {
@@ -13,8 +15,10 @@ interface ProductCardProps {
 
 export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }) => {
   const { addToCart } = useCart();
+  const { settings } = useCMS();
   const [imgHover, setImgHover] = useState(false);
   const [justAdded, setJustAdded] = useState(false);
+  const priceInfo = formatChristmasPrice(product.price, settings.promo);
 
   const handleAdd = (e: React.MouseEvent) => {
     e.preventDefault();
@@ -66,16 +70,38 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
 
       {/* Product Title + Price & Add To Cart Row */}
       <div className="p-4 space-y-3 flex-1 flex flex-col justify-between">
-        <Link to={`/product/${product.slug}`} className="block">
-          <h3 className="font-sans text-[15px] font-medium text-[#2F2D2A] group-hover:text-[#B4925A] transition-colors line-clamp-1">
-            {product.name}
-          </h3>
-        </Link>
+        <div className="space-y-1">
+          {priceInfo.discountActive && (
+            <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-[#9C7F52]">
+              {priceInfo.badgeText}
+            </div>
+          )}
+          <Link to={`/product/${product.slug}`} className="block">
+            <h3 className="font-sans text-[15px] font-medium text-[#2F2D2A] group-hover:text-[#B4925A] transition-colors line-clamp-1">
+              {product.name}
+            </h3>
+          </Link>
+        </div>
 
         <div className="flex items-center justify-between gap-2 pt-1">
-          <span className="text-[15px] font-semibold text-[#2F2D2A] tabular-nums">
-            {product.price || 'Custom Quote'}
-          </span>
+          <div className="min-w-0">
+            {priceInfo.hasNumericPrice ? (
+              <div className="flex items-baseline gap-1.5 flex-wrap">
+                <span className="text-[15px] font-semibold text-[#2F2D2A] tabular-nums">
+                  {priceInfo.discountedDisplay}
+                </span>
+                {priceInfo.discountActive && (
+                  <span className="text-[11px] text-[#8A8073] line-through tabular-nums">
+                    {priceInfo.originalDisplay}
+                  </span>
+                )}
+              </div>
+            ) : (
+              <span className="text-[13px] font-semibold text-[#2F2D2A]">
+                {priceInfo.discountedDisplay}
+              </span>
+            )}
+          </div>
 
           <button
             type="button"

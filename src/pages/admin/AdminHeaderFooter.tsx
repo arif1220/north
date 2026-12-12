@@ -1,7 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import { useCMS } from '../../context/CMSContext';
-import { HeaderSettings, FooterSettings, HeaderNavItem, FooterColumn, FooterColumnLink } from '../../types';
-import { Save, Check, Plus, Trash2, Layout, Image as ImageIcon, AlertCircle } from 'lucide-react';
+import {
+  HeaderSettings,
+  FooterSettings,
+  HeaderNavItem,
+  FooterColumn,
+  FooterColumnLink,
+  PromoSettings
+} from '../../types';
+import { resolvePromoSettings } from '../../utils/pricing';
+import { Save, Check, Plus, Trash2, Layout, Image as ImageIcon, AlertCircle, Tag } from 'lucide-react';
 import { MediaPickerModal } from '../../components/admin/MediaPickerModal';
 
 export const AdminHeaderFooter: React.FC = () => {
@@ -9,6 +17,7 @@ export const AdminHeaderFooter: React.FC = () => {
 
   const [header, setHeader] = useState<HeaderSettings>(headerSettings);
   const [footer, setFooter] = useState<FooterSettings>(footerSettings);
+  const [promo, setPromo] = useState<PromoSettings>(() => resolvePromoSettings(settings.promo));
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
@@ -23,6 +32,10 @@ export const AdminHeaderFooter: React.FC = () => {
     if (footerSettings) setFooter(footerSettings);
   }, [footerSettings]);
 
+  useEffect(() => {
+    setPromo(resolvePromoSettings(settings.promo));
+  }, [settings.promo]);
+
   const handleSaveAll = async () => {
     setErrorMsg('');
     setSaving(true);
@@ -34,12 +47,13 @@ export const AdminHeaderFooter: React.FC = () => {
         email: footer.email || settings.email,
         showroomAddress: footer.address || settings.showroomAddress,
         header,
-        footer
+        footer,
+        promo
       });
       setSaved(true);
       setTimeout(() => setSaved(false), 3000);
     } catch (err: any) {
-      setErrorMsg(err?.message || 'Error saving header & footer settings.');
+      setErrorMsg(err?.message || 'Error saving header, footer & offer settings.');
     } finally {
       setSaving(false);
     }
@@ -132,7 +146,7 @@ export const AdminHeaderFooter: React.FC = () => {
             <Layout className="text-[#B4925A]" size={20} /> Visual Header &amp; Footer Builder
           </h2>
           <p className="text-xs text-[#7A7165] mt-1">
-            Manage header navigation, announcement bar, logo assets, showroom contact details, and footer columns.
+            Manage sitewide Christmas offer discounts, WhatsApp customer support toggles, header navigation, announcement ticker, and footer columns.
           </p>
         </div>
 
@@ -143,7 +157,7 @@ export const AdminHeaderFooter: React.FC = () => {
           className="bg-[#B4925A] hover:bg-[#9E7F4B] text-white font-bold px-6 py-2.5 text-xs tracking-wider uppercase flex items-center gap-2 rounded-lg shadow-xs transition-all cursor-pointer disabled:opacity-50"
         >
           {saved ? <Check size={16} className="text-white" /> : <Save size={16} />}
-          <span>{saving ? 'Saving...' : saved ? 'Saved Live!' : 'Save Header & Footer'}</span>
+          <span>{saving ? 'Saving...' : saved ? 'Saved Live!' : 'Save All Settings'}</span>
         </button>
       </div>
 
@@ -153,6 +167,69 @@ export const AdminHeaderFooter: React.FC = () => {
           <span>{errorMsg}</span>
         </div>
       )}
+
+      {/* 0. SITEWIDE OFFER & DISCOUNT CONTROL */}
+      <div className="bg-white p-8 border border-[#EAE3D7] rounded-xl shadow-xs space-y-5">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#EAE3D7] pb-3">
+          <div>
+            <h3 className="font-serif text-base font-bold text-[#2F2D2A] flex items-center gap-2">
+              <Tag size={17} className="text-[#B4925A]" />
+              <span>Sitewide Offer &amp; Discount Control</span>
+            </h3>
+            <p className="text-xs text-[#7A7165] mt-0.5">
+              Controls all product cards, quick views, product pages, cart totals, and the 3D Holiday Banner live.
+            </p>
+          </div>
+          <label className="inline-flex items-center gap-2 cursor-pointer bg-[#FAF8F4] border border-[#E5DDD0] px-3.5 py-2 rounded-lg text-xs font-bold text-[#2F2D2A]">
+            <input
+              type="checkbox"
+              checked={promo.enabled}
+              onChange={(e) => setPromo((prev) => ({ ...prev, enabled: e.target.checked }))}
+              className="rounded accent-[#B4925A]"
+            />
+            <span>{promo.enabled ? 'Offer Active Sitewide' : 'Offer Paused'}</span>
+          </label>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <div className="space-y-1.5">
+            <label className="text-xs font-bold text-[#5C554C] uppercase">Offer Title</label>
+            <input
+              type="text"
+              value={promo.title}
+              onChange={(e) => setPromo((prev) => ({ ...prev, title: e.target.value }))}
+              placeholder="Christmas Offer"
+              className="w-full bg-[#FAF8F4] border border-[#E5DDD0] rounded-lg p-2.5 text-xs text-[#2F2D2A]"
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <label className="text-xs font-bold text-[#5C554C] uppercase">Discount Percent (%)</label>
+            <input
+              type="number"
+              min={0}
+              max={90}
+              value={promo.discountPercent}
+              onChange={(e) => {
+                const val = Math.max(0, Math.min(90, Number(e.target.value) || 0));
+                setPromo((prev) => ({ ...prev, discountPercent: val }));
+              }}
+              className="w-full bg-[#FAF8F4] border border-[#E5DDD0] rounded-lg p-2.5 text-xs text-[#2F2D2A] font-mono"
+            />
+          </div>
+
+          <div className="space-y-1.5">
+            <label className="text-xs font-bold text-[#5C554C] uppercase">Product Card Badge Label</label>
+            <input
+              type="text"
+              value={promo.badgeText}
+              onChange={(e) => setPromo((prev) => ({ ...prev, badgeText: e.target.value }))}
+              placeholder="Christmas Offer · 10% Off"
+              className="w-full bg-[#FAF8F4] border border-[#E5DDD0] rounded-lg p-2.5 text-xs text-[#2F2D2A]"
+            />
+          </div>
+        </div>
+      </div>
 
       {/* 1. VISUAL HEADER BUILDER */}
       <div className="bg-white p-8 border border-[#EAE3D7] rounded-xl shadow-xs space-y-6">
@@ -218,7 +295,7 @@ export const AdminHeaderFooter: React.FC = () => {
           </div>
 
           <div className="space-y-2">
-            <label className="text-xs font-bold text-[#5C554C] uppercase">Header WhatsApp Number</label>
+            <label className="text-xs font-bold text-[#5C554C] uppercase">WhatsApp Customer Support Number</label>
             <input
               type="text"
               value={header.whatsAppNumber || ''}
@@ -245,7 +322,7 @@ export const AdminHeaderFooter: React.FC = () => {
               onChange={(e) => setHeader({ ...header, enableWhatsApp: e.target.checked })}
               className="rounded accent-[#B4925A]"
             />
-            <span>Enable WhatsApp Header CTA</span>
+            <span>Enable WhatsApp Customer Support (Orders Stay Website-Only)</span>
           </label>
           <label className="flex items-center gap-2 cursor-pointer">
             <input
