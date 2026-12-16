@@ -7,6 +7,7 @@ import { ProductCard } from '../components/ProductCard';
 import { BrandedProductImage } from '../components/BrandedProductImage';
 import { ShowroomSection } from '../components/ShowroomSection';
 import { ContentSlideCarousel } from '../components/ContentSlideCarousel';
+import { SEOHead } from '../components/SEOHead';
 import { formatChristmasPrice } from '../utils/pricing';
 import {
   ArrowRight,
@@ -92,7 +93,7 @@ const TESTIMONIALS = [
 ];
 
 const PROMISE_ITEMS = [
-  { icon: Truck, top: 'FREE DELIVERY', sub: 'Canada Wide' },
+  { icon: Truck, top: 'FREE DELIVERY', sub: 'GTA' },
   { icon: Moon, top: '120-NIGHT', sub: 'Sleep Trial' },
   { icon: ShieldCheck, top: '15-YEAR', sub: 'Warranty' },
   { icon: CreditCard, top: 'SECURE PAYMENTS', sub: '100% Protected' },
@@ -232,8 +233,59 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
 
   const currentHeroSlide = heroSlides[heroSlideIdx] || heroSlides[0];
 
+  const homeSchema = useMemo(
+    () => [
+      {
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'Do you offer free furniture and mattress delivery in the GTA?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes. North Haven includes Free Delivery GTA on furniture and mattresses across the Greater Toronto Area from our North York showroom at 120 Norfinch Dr.'
+            }
+          },
+          {
+            '@type': 'Question',
+            name: 'Are North Haven prices listed in Canadian Dollars (CAD) and can I pay Cash on Delivery?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes. Every sofa, sectional, bed frame, dining set, and mattress is priced transparently in Canadian Dollars (CAD) and can be booked directly on our website with Cash on Delivery.'
+            }
+          },
+          {
+            '@type': 'Question',
+            name: 'What sleep trial and warranty come with North Haven mattresses?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Every North Haven mattress includes a 120-Night Sleep Trial and our 15-Year Warranty covering coils, seams, and kiln-dried hardwood sofa frames.'
+            }
+          }
+        ]
+      },
+      {
+        '@type': 'ItemList',
+        name: 'Featured Canadian Furniture & Mattresses',
+        itemListElement: featuredProducts.slice(0, 12).map((p, idx) => ({
+          '@type': 'ListItem',
+          position: idx + 1,
+          url: `https://northhavenca.com/product/${p.slug}`,
+          name: p.name
+        }))
+      }
+    ],
+    [featuredProducts]
+  );
+
   return (
     <div className="bg-transparent text-[#2F2D2A] font-sans overflow-x-hidden">
+      <SEOHead
+        title="North Haven | Luxury Furniture & Mattresses Canada"
+        description="Shop luxury sofas, sleeper sectionals, beds & Canadian mattresses in CAD. Free delivery GTA, Cash on Delivery & 120-night sleep trial."
+        image={currentHeroSlide.image}
+        schema={homeSchema}
+      />
       {activeSections.map((sec) => {
         switch (sec.type) {
           case 'hero':
@@ -362,7 +414,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAIChat }) => {
                         <span className="leading-tight">
                           FREE DELIVERY
                           <br />
-                          <span className="font-normal text-[#6D655C]">CANADA WIDE</span>
+                          <span className="font-normal text-[#6D655C]">GTA</span>
                         </span>
                       </div>
                       <div className="flex items-center gap-2">

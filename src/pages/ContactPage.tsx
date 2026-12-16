@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion } from 'motion/react';
 import { useCMS } from '../context/CMSContext';
 import { ShowroomSection } from '../components/ShowroomSection';
+import { SEOHead } from '../components/SEOHead';
 import { Send, CheckCircle2, MessageSquare, Phone, Mail, MapPin } from 'lucide-react';
 
 export const ContactPage: React.FC = () => {
@@ -34,6 +35,24 @@ export const ContactPage: React.FC = () => {
 
   return (
     <div className="space-y-12 pb-16 font-sans">
+      <SEOHead
+        title="Contact North Haven Furniture Showroom | North York"
+        description="Contact North Haven Fine Furniture at 120 Norfinch Dr, North York. Call +1-438-985-7452 or message WhatsApp Customer Support for delivery & sizing."
+        schema={[
+          {
+            '@type': 'ContactPage',
+            name: 'Contact North Haven Fine Furniture',
+            url: 'https://northhavenca.com/contact'
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://northhavenca.com/' },
+              { '@type': 'ListItem', position: 2, name: 'Contact', item: 'https://northhavenca.com/contact' }
+            ]
+          }
+        ]}
+      />
       <motion.div
         initial={{ opacity: 0, y: -14 }}
         animate={{ opacity: 1, y: 0 }}

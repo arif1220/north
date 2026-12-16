@@ -317,7 +317,7 @@ export function normalizeOrderInput(
   if (items.length === 0) return null;
 
   const subtotal = items.reduce((sum, i) => sum + i.unitPrice * i.quantity, 0);
-  const deliveryFee = 0; // Free Delivery Canada Wide
+  const deliveryFee = 0; // Free Delivery GTA
   const total = subtotal + deliveryFee;
   const now = new Date().toISOString();
   const suffix = Math.floor(1000 + Math.random() * 9000);

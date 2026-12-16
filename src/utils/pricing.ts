@@ -71,13 +71,18 @@ export interface FormattedChristmasPrice {
   discountedNum: number;
   savingsNum: number;
   originalDisplay: string;
+  originalDisplayCAD: string;
   discountedDisplay: string;
 }
 
-function formatDollarAmount(num: number): string {
+export function formatDollarAmount(num: number): string {
   return Number.isInteger(num)
     ? `$${num.toLocaleString('en-CA')}`
     : `$${num.toLocaleString('en-CA', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+}
+
+export function formatCAD(num: number): string {
+  return `${formatDollarAmount(num)} CAD`;
 }
 
 export function formatChristmasPrice(
@@ -100,10 +105,11 @@ export function formatChristmasPrice(
       originalNum: 0,
       discountedNum: 0,
       savingsNum: 0,
-      originalDisplay: raw || 'Custom Quote',
+      originalDisplay: raw || 'Custom Quote (CAD)',
+      originalDisplayCAD: raw || 'Custom Quote (CAD)',
       discountedDisplay: resolved.enabled
         ? `${raw || 'Custom Quote'} · ${resolved.discountPercent}% Off`
-        : raw || 'Custom Quote'
+        : raw || 'Custom Quote (CAD)'
     };
   }
 
@@ -122,6 +128,7 @@ export function formatChristmasPrice(
     discountedNum,
     savingsNum,
     originalDisplay: `${prefix}${formatDollarAmount(originalNum)}`,
-    discountedDisplay: `${prefix}${formatDollarAmount(discountedNum)}`
+    originalDisplayCAD: `${prefix}${formatCAD(originalNum)}`,
+    discountedDisplay: `${prefix}${formatCAD(discountedNum)}`
   };
 }

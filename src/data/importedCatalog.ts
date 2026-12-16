@@ -27,10 +27,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/09/platform-bed.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/09/platform-bed.webp",
@@ -72,10 +72,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/09/Isabella-Classic-3-Piece-Living-Room-Set-5.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/09/Isabella-Classic-3-Piece-Living-Room-Set-5.webp",
@@ -118,10 +118,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/09/Velvet-3-Piece-Sofa-Set-with-Gold-Accents.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/09/Velvet-3-Piece-Sofa-Set-with-Gold-Accents.webp",
@@ -163,10 +163,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/09/Modern-Velvet-3-Piece-Sofa-Set-with-Gold-Accents-.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/09/Modern-Velvet-3-Piece-Sofa-Set-with-Gold-Accents-.webp",
@@ -207,10 +207,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/09/Modern-Glass-Dining-Set.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/09/Modern-Glass-Dining-Set.webp",
@@ -251,10 +251,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/09/Marble-Look-Dining-Table-1.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/09/Marble-Look-Dining-Table-1.webp",
@@ -294,10 +294,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/08/2030-GREY.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/08/2030-GREY.webp",
@@ -338,10 +338,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/08/Velvet-Blue.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/08/Velvet-Blue.webp",
@@ -384,10 +384,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/08/2018.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/08/2018.webp",
@@ -429,10 +429,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/08/WHITE.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/08/WHITE.webp",
@@ -473,10 +473,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/08/Grey-1.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/08/Grey-1.webp",
@@ -517,10 +517,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/08/Black-1.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/08/Black-1.webp",
@@ -560,10 +560,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/08/Grey.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/08/Grey.webp",
@@ -603,10 +603,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/08/Cream.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/08/Cream.webp",
@@ -649,10 +649,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/BLACK-4.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/BLACK-4.webp",
@@ -693,10 +693,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/2511-CREAM.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/2511-CREAM.webp",
@@ -736,10 +736,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/2510-reversible-corduroy-sofa-set-Grey.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/2510-reversible-corduroy-sofa-set-Grey.webp",
@@ -780,10 +780,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/2509-Reversible-Corduroy-Sectional-Sofa.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/2509-Reversible-Corduroy-Sectional-Sofa.webp"
@@ -822,10 +822,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/BLACK-3.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/BLACK-3.webp",
@@ -867,10 +867,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/Blue.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/Blue.webp",
@@ -915,10 +915,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/Black-1.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/Black-1.webp",
@@ -958,10 +958,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/Grey-Sofa-2.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/Grey-Sofa-2.webp",
@@ -1003,10 +1003,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/07/BLACK.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/07/BLACK.webp",
@@ -1048,10 +1048,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/06/Classic-Black.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/06/Classic-Black.webp",
@@ -1093,10 +1093,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/06/Luxury-Black-Marble-Coffee-Table.png",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/06/Luxury-Black-Marble-Coffee-Table.png",
@@ -1137,10 +1137,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/05/Beige-1.png",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/05/Beige-1.png",
@@ -1189,7 +1189,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Sleep Trial & Warranty": "120-Night Sleep Trial · 15-Year Warranty"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "/assets/images/nh_mattress_12in_1796406068456.jpg",
     "gallery": [
       "/assets/images/nh_mattress_12in_1796406068456.jpg",
@@ -1239,7 +1239,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Sleep Trial & Warranty": "120-Night Sleep Trial · 15-Year Warranty"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "/assets/images/nh_mattress_9in_1796406082531.jpg",
     "gallery": [
       "/assets/images/nh_mattress_9in_1796406082531.jpg",
@@ -1284,10 +1284,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRCHR247B.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRCHR247B.jpg",
@@ -1328,10 +1328,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRCHR246B.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRCHR246B.jpg",
@@ -1372,10 +1372,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRCHR241W.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRCHR241W.jpg"
@@ -1414,10 +1414,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRCHR240BG.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRCHR240BG.jpg"
@@ -1456,10 +1456,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRDS3022.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRDS3022.jpg"
@@ -1498,10 +1498,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRDS3009-265SET.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRDS3009-265SET.jpg"
@@ -1540,10 +1540,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRDS3009-246SET.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRDS3009-246SET.jpg",
@@ -1587,10 +1587,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRDS3009-220SET.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRDS3009-220SET.jpg"
@@ -1629,10 +1629,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1176-Leatherate.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1176-Leatherate.jpg",
@@ -1665,15 +1665,15 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Showroom Collection)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1173.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1173.jpg",
@@ -1715,10 +1715,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1130Caramel.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1130Caramel.jpg",
@@ -1758,10 +1758,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1121Charcoal.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1121Charcoal.jpg",
@@ -1801,10 +1801,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1119Charcoal.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRSF1119Charcoal.jpg",
@@ -1848,7 +1848,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Sleep Trial & Warranty": "120-Night Sleep Trial · 15-Year Warranty"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "/assets/images/nh_mattress_7in_1796406101873.jpg",
     "gallery": [
       "/assets/images/nh_mattress_7in_1796406101873.jpg",
@@ -1893,10 +1893,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRBED2110-W-1.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRBED2110-W-1.jpg",
@@ -1944,10 +1944,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRBED2109-B.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRBED2109-B.jpg",
@@ -1989,10 +1989,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/RRBED2108-B.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/RRBED2108-B.jpg",
@@ -2034,10 +2034,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/2107-Platform-Bed-B.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/2107-Platform-Bed-B.jpg",
@@ -2077,10 +2077,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/03/2106-•-Platform-Bed.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/03/2106-•-Platform-Bed.jpg",
@@ -2120,10 +2120,10 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "specifications": {
       "Collection": "North Haven Showroom Collection",
       "Warranty": "15-Year Structural Warranty",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/02/T2105B_WEB.jpg",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/02/T2105B_WEB.jpg",
@@ -2157,7 +2157,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Available in Twin, Twin XL, Full, Queen, King & California King",
       "Firm, Medium-Firm & Plush comfort calibration",
       "120-Night Sleep Trial & 15-Year Warranty",
-      "Free Delivery Canada Wide"
+      "Free Delivery GTA"
     ],
     "specifications": {
       "Available Sizes": "Twin, Twin XL, Full, Queen, King, California King",
@@ -2166,7 +2166,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Warranty": "15-Year Canadian Warranty"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "/assets/images/nh_mattress_7in_1796406101873.jpg",
     "gallery": [
       "/assets/images/nh_mattress_7in_1796406101873.jpg",
@@ -2203,7 +2203,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Available in Twin, Twin XL, Full, Queen, King & California King",
       "Firm, Medium-Firm & Plush comfort calibration",
       "120-Night Sleep Trial & 15-Year Warranty",
-      "Free Delivery Canada Wide"
+      "Free Delivery GTA"
     ],
     "specifications": {
       "Available Sizes": "Twin, Twin XL, Full, Queen, King, California King",
@@ -2212,7 +2212,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Warranty": "15-Year Canadian Warranty"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/05/10.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/05/10.webp",
@@ -2247,7 +2247,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Available in Twin, Twin XL, Full, Queen, King & California King",
       "Firm, Medium-Firm & Plush comfort calibration",
       "120-Night Sleep Trial & 15-Year Warranty",
-      "Free Delivery Canada Wide"
+      "Free Delivery GTA"
     ],
     "specifications": {
       "Available Sizes": "Twin, Twin XL, Full, Queen, King, California King",
@@ -2256,7 +2256,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
       "Warranty": "15-Year Canadian Warranty"
     },
     "availability": "In Stock",
-    "leadTime": "In Stock — Free Canada Delivery",
+    "leadTime": "In Stock — Free Delivery GTA",
     "image": "https://royalrest.ca/wp-content/uploads/2026/05/6.webp",
     "gallery": [
       "https://royalrest.ca/wp-content/uploads/2026/05/6.webp",
@@ -2280,7 +2280,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R119",
     "category": "North Haven Atelier Custom",
     "subcategory": "Custom Platform Beds",
-    "description": "North Haven R119 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R119 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R119 Custom Platform Beds — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$1,149",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2290,13 +2290,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2323,7 +2323,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R118",
     "category": "North Haven Atelier Custom",
     "subcategory": "Custom Platform Beds",
-    "description": "North Haven R118 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R118 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R118 Custom Platform Beds — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$1,149",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2333,13 +2333,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2366,7 +2366,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R114",
     "category": "North Haven Atelier Custom",
     "subcategory": "Custom Platform Beds",
-    "description": "North Haven R114 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R114 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R114 Custom Platform Beds — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$1,149",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2376,13 +2376,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2409,7 +2409,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R113",
     "category": "North Haven Atelier Custom",
     "subcategory": "Custom Platform Beds",
-    "description": "North Haven R113 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R113 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R113 Custom Platform Beds — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$1,149",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2419,13 +2419,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2452,7 +2452,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R111",
     "category": "North Haven Atelier Custom",
     "subcategory": "Custom Platform Beds",
-    "description": "North Haven R111 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R111 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R111 Custom Platform Beds — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$1,149",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2462,13 +2462,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2495,7 +2495,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R109",
     "category": "North Haven Atelier Custom",
     "subcategory": "Custom Platform Beds",
-    "description": "North Haven R109 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R109 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R109 Custom Platform Beds — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$1,149",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2505,13 +2505,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2538,7 +2538,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R108",
     "category": "North Haven Atelier Custom",
     "subcategory": "Custom Platform Beds",
-    "description": "North Haven R108 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R108 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R108 Custom Platform Beds — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$1,149",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2548,13 +2548,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2581,7 +2581,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R106",
     "category": "North Haven Atelier Custom",
     "subcategory": "Custom Platform Beds",
-    "description": "North Haven R106 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R106 Custom Platform Beds combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R106 Custom Platform Beds — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$1,149",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2591,13 +2591,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2634,13 +2634,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2683,13 +2683,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2731,13 +2731,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2775,13 +2775,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2821,13 +2821,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2858,7 +2858,7 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "sku": "NH-R105-3",
     "category": "Beds & Bedroom Sets",
     "subcategory": "Bedroom Suites",
-    "description": "North Haven R105 Bedroom Suites combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery Canada Wide.",
+    "description": "North Haven R105 Bedroom Suites combines architectural elegance with everyday durability. Upholstered and finished to North Haven showroom standards with Free Delivery GTA.",
     "shortDescription": "North Haven R105 Bedroom Suites — Crafted for modern Canadian homes. Available through our 120 Norfinch Dr, North York showroom.",
     "price": "$649",
     "material": "Kiln-Dried Frame & Premium Upholstery",
@@ -2868,13 +2868,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2910,13 +2910,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -2955,13 +2955,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3000,13 +3000,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3045,13 +3045,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3088,13 +3088,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3131,13 +3131,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3174,13 +3174,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3222,13 +3222,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3270,13 +3270,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3317,13 +3317,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3365,13 +3365,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3416,13 +3416,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3467,13 +3467,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3514,13 +3514,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3559,13 +3559,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3610,13 +3610,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3658,13 +3658,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3709,13 +3709,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3760,13 +3760,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3811,13 +3811,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3856,13 +3856,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3899,13 +3899,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3942,13 +3942,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -3987,13 +3987,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4030,13 +4030,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4078,13 +4078,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4123,13 +4123,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4169,13 +4169,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4212,13 +4212,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4255,13 +4255,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4303,13 +4303,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4351,13 +4351,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4394,13 +4394,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4437,13 +4437,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4480,13 +4480,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4525,13 +4525,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4568,13 +4568,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4614,13 +4614,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4660,13 +4660,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4708,13 +4708,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4755,13 +4755,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4799,13 +4799,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4845,13 +4845,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4891,13 +4891,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4937,13 +4937,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -4985,13 +4985,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5031,13 +5031,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5078,13 +5078,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5124,13 +5124,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5167,13 +5167,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5216,13 +5216,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5263,13 +5263,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5309,13 +5309,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5355,13 +5355,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5406,13 +5406,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5457,13 +5457,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5507,13 +5507,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5557,13 +5557,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5608,13 +5608,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Dining Chairs)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Dining Chairs",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5654,13 +5654,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5700,13 +5700,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5747,13 +5747,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5791,13 +5791,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5838,13 +5838,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5885,13 +5885,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Dining Chairs)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Dining Chairs",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5932,13 +5932,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Dining Chairs)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Dining Chairs",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -5979,13 +5979,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6026,13 +6026,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sectionals)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sectionals",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6072,13 +6072,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6121,13 +6121,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6171,13 +6171,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6220,13 +6220,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6269,13 +6269,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6316,13 +6316,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6363,13 +6363,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6410,13 +6410,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6461,13 +6461,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6510,13 +6510,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6557,13 +6557,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6606,13 +6606,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6652,13 +6652,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6703,13 +6703,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6752,13 +6752,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6799,13 +6799,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6845,13 +6845,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6894,13 +6894,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6945,13 +6945,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -6994,13 +6994,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sectionals)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sectionals",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7045,13 +7045,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7096,13 +7096,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7139,13 +7139,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7185,13 +7185,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7236,13 +7236,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7283,13 +7283,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7329,13 +7329,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7375,13 +7375,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7421,13 +7421,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7467,13 +7467,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7515,13 +7515,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7562,13 +7562,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7610,13 +7610,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7660,13 +7660,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7708,13 +7708,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7756,13 +7756,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7804,13 +7804,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7850,13 +7850,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7898,13 +7898,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7944,13 +7944,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -7992,13 +7992,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8041,13 +8041,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8089,13 +8089,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sectionals)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sectionals",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8140,13 +8140,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sectionals)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sectionals",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8191,13 +8191,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sectionals)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sectionals",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8242,13 +8242,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8291,13 +8291,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8338,13 +8338,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8384,13 +8384,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8430,13 +8430,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8481,13 +8481,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8530,13 +8530,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8580,13 +8580,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8631,13 +8631,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8682,13 +8682,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8730,13 +8730,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8778,13 +8778,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8826,13 +8826,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8876,13 +8876,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8922,13 +8922,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -8973,13 +8973,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9016,13 +9016,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9062,13 +9062,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9108,13 +9108,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9154,13 +9154,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9202,13 +9202,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9252,13 +9252,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9302,13 +9302,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9352,13 +9352,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9399,13 +9399,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9445,13 +9445,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9491,13 +9491,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9537,13 +9537,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9584,13 +9584,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9631,13 +9631,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9677,13 +9677,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9728,13 +9728,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9776,13 +9776,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9824,13 +9824,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9871,13 +9871,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9919,13 +9919,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -9967,13 +9967,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10014,13 +10014,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10060,13 +10060,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10106,13 +10106,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10154,13 +10154,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10201,13 +10201,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10248,13 +10248,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10296,13 +10296,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10345,13 +10345,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10392,13 +10392,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Storage Benches & Ottomans)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Accent Chairs & Benches",
       "Subcategory": "Storage Benches & Ottomans",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10439,13 +10439,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10486,13 +10486,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10532,13 +10532,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10583,13 +10583,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10634,13 +10634,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10685,13 +10685,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10731,13 +10731,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10778,13 +10778,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10825,13 +10825,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10873,13 +10873,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10922,13 +10922,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -10973,13 +10973,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11024,13 +11024,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11075,13 +11075,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11123,13 +11123,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11174,13 +11174,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11223,13 +11223,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11272,13 +11272,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11321,13 +11321,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11369,13 +11369,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11420,13 +11420,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11471,13 +11471,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11522,13 +11522,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11573,13 +11573,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11624,13 +11624,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11675,13 +11675,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11724,13 +11724,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11770,13 +11770,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11820,13 +11820,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11871,13 +11871,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11917,13 +11917,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -11964,13 +11964,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12015,13 +12015,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12064,13 +12064,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12113,13 +12113,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12163,13 +12163,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12211,13 +12211,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12258,13 +12258,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12308,13 +12308,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12356,13 +12356,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12404,13 +12404,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12453,13 +12453,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12500,13 +12500,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12546,13 +12546,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12592,13 +12592,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12639,13 +12639,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12686,13 +12686,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12734,13 +12734,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12780,13 +12780,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12826,13 +12826,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12872,13 +12872,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12919,13 +12919,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -12966,13 +12966,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13014,13 +13014,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13062,13 +13062,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13108,13 +13108,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13154,13 +13154,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13200,13 +13200,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13248,13 +13248,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13295,13 +13295,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13342,13 +13342,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13389,13 +13389,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13436,13 +13436,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13485,13 +13485,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13534,13 +13534,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13585,13 +13585,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13634,13 +13634,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13681,13 +13681,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13727,13 +13727,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13774,13 +13774,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13820,13 +13820,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13866,13 +13866,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13916,13 +13916,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -13963,13 +13963,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14011,13 +14011,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14060,13 +14060,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14106,13 +14106,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14154,13 +14154,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14202,13 +14202,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14248,13 +14248,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14295,13 +14295,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14342,13 +14342,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14391,13 +14391,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14439,13 +14439,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14486,13 +14486,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14533,13 +14533,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14581,13 +14581,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14629,13 +14629,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14677,13 +14677,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14724,13 +14724,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14771,13 +14771,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sectionals)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sectionals",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14822,13 +14822,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14869,13 +14869,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14915,13 +14915,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -14962,13 +14962,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15012,13 +15012,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15062,13 +15062,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Dining Chairs)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Dining Chairs",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15111,13 +15111,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15161,13 +15161,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15207,13 +15207,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15253,13 +15253,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15300,13 +15300,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15346,13 +15346,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15391,13 +15391,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15437,13 +15437,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15486,13 +15486,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15537,13 +15537,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15588,13 +15588,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15639,13 +15639,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15690,13 +15690,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15741,13 +15741,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15792,13 +15792,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15843,13 +15843,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15894,13 +15894,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15945,13 +15945,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -15996,13 +15996,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16046,13 +16046,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16096,13 +16096,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16144,13 +16144,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16194,13 +16194,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16244,13 +16244,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16294,13 +16294,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16344,13 +16344,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16392,13 +16392,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16442,13 +16442,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16490,13 +16490,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16540,13 +16540,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16590,13 +16590,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16640,13 +16640,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16687,13 +16687,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16733,13 +16733,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16779,13 +16779,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16825,13 +16825,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16871,13 +16871,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16917,13 +16917,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -16963,13 +16963,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17009,13 +17009,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17058,13 +17058,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17107,13 +17107,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17156,13 +17156,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17202,13 +17202,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17248,13 +17248,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17294,13 +17294,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17344,13 +17344,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17391,13 +17391,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17441,13 +17441,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17487,13 +17487,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17537,13 +17537,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17584,13 +17584,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17628,13 +17628,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17679,13 +17679,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (High-Density Foam)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Mattresses",
       "Subcategory": "High-Density Foam",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17726,13 +17726,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17773,13 +17773,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17820,13 +17820,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17867,13 +17867,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17914,13 +17914,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -17962,13 +17962,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18010,13 +18010,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18057,13 +18057,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18103,13 +18103,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18149,13 +18149,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18197,13 +18197,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18247,13 +18247,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18298,13 +18298,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18349,13 +18349,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18400,13 +18400,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18451,13 +18451,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18498,13 +18498,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18545,13 +18545,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Storage Benches & Ottomans)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Accent Chairs & Benches",
       "Subcategory": "Storage Benches & Ottomans",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18596,13 +18596,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Dining Chairs)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Dining Chairs",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18642,13 +18642,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18693,13 +18693,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18738,13 +18738,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18788,13 +18788,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18839,13 +18839,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18885,13 +18885,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18931,13 +18931,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -18977,13 +18977,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19025,13 +19025,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19076,13 +19076,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19127,13 +19127,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19177,13 +19177,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19223,13 +19223,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19271,13 +19271,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19317,13 +19317,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19365,13 +19365,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19412,13 +19412,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19459,13 +19459,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19506,13 +19506,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19552,13 +19552,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19600,13 +19600,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19651,13 +19651,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19702,13 +19702,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19748,13 +19748,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19799,13 +19799,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19850,13 +19850,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19901,13 +19901,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19948,13 +19948,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -19999,13 +19999,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20050,13 +20050,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20101,13 +20101,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20152,13 +20152,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20198,13 +20198,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20246,13 +20246,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20290,13 +20290,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20334,13 +20334,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20383,13 +20383,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20432,13 +20432,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20480,13 +20480,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20527,13 +20527,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20577,13 +20577,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20627,13 +20627,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20677,13 +20677,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20727,13 +20727,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20777,13 +20777,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20827,13 +20827,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20877,13 +20877,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20927,13 +20927,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -20977,13 +20977,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21023,13 +21023,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21071,13 +21071,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21119,13 +21119,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21170,13 +21170,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21221,13 +21221,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21272,13 +21272,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21323,13 +21323,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21374,13 +21374,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21425,13 +21425,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21476,13 +21476,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21527,13 +21527,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21578,13 +21578,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21629,13 +21629,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21680,13 +21680,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21731,13 +21731,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21782,13 +21782,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21833,13 +21833,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21884,13 +21884,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21934,13 +21934,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -21985,13 +21985,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22033,13 +22033,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22084,13 +22084,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22133,13 +22133,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22181,13 +22181,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22230,13 +22230,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22277,13 +22277,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22324,13 +22324,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22371,13 +22371,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22418,13 +22418,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22465,13 +22465,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22512,13 +22512,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Adjustable Metal Frames)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Adjustable Metal Frames",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22559,13 +22559,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (High-Density Foam)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Mattresses",
       "Subcategory": "High-Density Foam",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22606,13 +22606,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22654,13 +22654,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Media Consoles & Storage)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "TV Stands, Desks & Storage",
       "Subcategory": "Media Consoles & Storage",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22701,13 +22701,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22749,13 +22749,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22800,13 +22800,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22847,13 +22847,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22893,13 +22893,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22939,13 +22939,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (3-Piece Table Sets)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Coffee & Occasional Tables",
       "Subcategory": "3-Piece Table Sets",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -22985,13 +22985,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23031,13 +23031,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23077,13 +23077,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23123,13 +23123,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23173,13 +23173,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23219,13 +23219,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23266,13 +23266,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Marble & Glass Dining)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Marble & Glass Dining",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23315,13 +23315,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Solid Wood Tables)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Dining Sets & Chairs",
       "Subcategory": "Solid Wood Tables",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23361,13 +23361,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23412,13 +23412,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Convertible Sofa Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Sofa Beds & Futons",
       "Subcategory": "Convertible Sofa Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23463,13 +23463,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Sofas)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Sofas & Sectionals",
       "Subcategory": "Sofas",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23505,13 +23505,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23552,13 +23552,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23601,13 +23601,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23651,13 +23651,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23702,13 +23702,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23753,13 +23753,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23804,13 +23804,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23853,13 +23853,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23902,13 +23902,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -23953,13 +23953,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24002,13 +24002,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24052,13 +24052,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24099,13 +24099,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24148,13 +24148,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Upholstered Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Upholstered Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24196,13 +24196,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Staircase Bunks)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "Bunk Beds & Bedframes",
       "Subcategory": "Staircase Bunks",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24244,13 +24244,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24293,13 +24293,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24342,13 +24342,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24391,13 +24391,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24440,13 +24440,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24489,13 +24489,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24538,13 +24538,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24587,13 +24587,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24636,13 +24636,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24685,13 +24685,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24734,13 +24734,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24783,13 +24783,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24832,13 +24832,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24880,13 +24880,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24929,13 +24929,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -24977,13 +24977,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -25025,13 +25025,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -25074,13 +25074,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -25122,13 +25122,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -25171,13 +25171,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -25220,13 +25220,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Custom Platform Beds)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Rosemount Atelier",
       "Category": "North Haven Atelier Custom",
       "Subcategory": "Custom Platform Beds",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -25268,13 +25268,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (Bedroom Suites)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Beds & Bedroom Sets",
       "Subcategory": "Bedroom Suites",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -25310,13 +25310,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (High-Density Foam)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Mattresses",
       "Subcategory": "High-Density Foam",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",
@@ -25361,13 +25361,13 @@ export const IMPORTED_CATALOG_PRODUCTS: Product[] = [
     "features": [
       "Crafted for lasting comfort (High-Density Foam)",
       "Kiln-dried structural support & reinforced joinery",
-      "Free Delivery Canada Wide & Showroom Support at 120 Norfinch Dr"
+      "Free Delivery GTA & Showroom Support at 120 Norfinch Dr"
     ],
     "specifications": {
       "Collection": "North Haven Master Catalog",
       "Category": "Mattresses",
       "Subcategory": "High-Density Foam",
-      "Delivery": "Free Delivery Canada Wide"
+      "Delivery": "Free Delivery GTA"
     },
     "availability": "In Stock",
     "leadTime": "In Stock / 1–2 Weeks Delivery",

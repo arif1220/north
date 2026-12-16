@@ -59,7 +59,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAIChat }) => {
     'Hello North Haven Customer Support, I need assistance with a product or delivery question.'
   )}`;
 
-  const tickerText = (settings.header.announcementText || 'Free Delivery Canada Wide').trim() || 'Free Delivery Canada Wide';
+  const tickerText = (settings.header.announcementText || 'Free Delivery GTA').trim() || 'Free Delivery GTA';
 
   const navItems =
     settings.header.navItems && settings.header.navItems.length > 0

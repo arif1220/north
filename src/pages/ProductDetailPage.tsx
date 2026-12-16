@@ -5,6 +5,7 @@ import { useCMS } from '../context/CMSContext';
 import { useCart } from '../context/CartContext';
 import { ProductCard } from '../components/ProductCard';
 import { BrandedProductImage } from '../components/BrandedProductImage';
+import { SEOHead } from '../components/SEOHead';
 import { mapProductCategoryToModelKey } from '../three/threeModels';
 import { formatChristmasPrice } from '../utils/pricing';
 import { MessageSquare, Phone, MapPin, CheckCircle2, Truck, ShieldCheck, ShoppingCart, Image as ImageIcon, Box } from 'lucide-react';
@@ -61,8 +62,86 @@ Could you please clarify availability or delivery details? Thank you.`;
     .filter((p) => p.id !== product.id && (p.category === product.category || p.subcategory === product.subcategory))
     .slice(0, 4);
 
+  const prodPriceInfo = formatChristmasPrice(product.price, settings.promo);
+  const categorySlug = product.category.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  const productUrl = `${window.location.origin}/product/${product.slug}`;
+  const productSeoTitle = product.seoTitle || `${product.name} | North Haven Canada`;
+  const rawShort = product.seoDescription || product.shortDescription || product.description || '';
+  const productSeoDesc = `${rawShort.slice(0, 108).trim()} Priced in CAD with free delivery GTA & Cash on Delivery.`.trim();
+
+  const productSchema = [
+    {
+      '@type': 'Product',
+      name: product.name,
+      sku: product.sku,
+      mpn: product.sku,
+      category: product.category,
+      material: product.material,
+      color: product.color || product.finish,
+      description: product.description,
+      image: [
+        product.image,
+        ...(product.gallery || []).filter((g) => g !== product.image)
+      ].map((img) => (img.startsWith('http') ? img : `${window.location.origin}${img.startsWith('/') ? img : `/${img}`}`)),
+      brand: {
+        '@type': 'Brand',
+        name: 'North Haven'
+      },
+      ...(prodPriceInfo.hasNumericPrice
+        ? {
+            offers: {
+              '@type': 'Offer',
+              url: productUrl,
+              priceCurrency: 'CAD',
+              price: String(prodPriceInfo.discountedNum),
+              availability: 'https://schema.org/InStock',
+              itemCondition: 'https://schema.org/NewCondition',
+              seller: {
+                '@type': 'Organization',
+                name: 'North Haven Fine Furniture'
+              },
+              shippingDetails: {
+                '@type': 'OfferShippingDetails',
+                shippingRate: {
+                  '@type': 'MonetaryAmount',
+                  value: '0',
+                  currency: 'CAD'
+                },
+                shippingDestination: {
+                  '@type': 'DefinedRegion',
+                  addressCountry: 'CA'
+                }
+              },
+              hasMerchantReturnPolicy: {
+                '@type': 'MerchantReturnPolicy',
+                applicableCountry: 'CA',
+                returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
+                merchantReturnDays: 30
+              }
+            }
+          }
+        : {})
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${window.location.origin}/` },
+        { '@type': 'ListItem', position: 2, name: 'Shop', item: `${window.location.origin}/shop` },
+        { '@type': 'ListItem', position: 3, name: product.category, item: `${window.location.origin}/category/${categorySlug}` },
+        { '@type': 'ListItem', position: 4, name: product.name, item: productUrl }
+      ]
+    }
+  ];
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 font-sans space-y-12 text-[#2F2D2A]">
+      <SEOHead
+        title={productSeoTitle}
+        description={productSeoDesc}
+        image={product.image}
+        type="product"
+        schema={productSchema}
+      />
       {/* Breadcrumbs */}
       <div className="flex items-center gap-2 text-xs text-[#6D655C] font-medium">
         <Link to="/" className="hover:text-[#2F2D2A]">Home</Link>

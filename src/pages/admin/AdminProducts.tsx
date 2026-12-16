@@ -112,7 +112,7 @@ export const AdminProducts: React.FC = () => {
       features: ['Spill-resistant performance upholstery', 'Kiln-dried solid hardwood frame'],
       specifications: { 'Frame Material': 'Kiln-Dried Hardwood', 'Origin': 'Canada' },
       availability: 'In Stock',
-      leadTime: 'Free Delivery Canada Wide',
+      leadTime: 'Free Delivery GTA',
       image: '/assets/images/hero_luna_sectional_1796358996933.jpg',
       gallery: [],
       isFeatured: false,
@@ -555,12 +555,12 @@ export const AdminProducts: React.FC = () => {
                   </div>
 
                   <div className="space-y-1">
-                    <label className="font-bold text-[#5C554C] uppercase">Price (Optional)</label>
+                    <label className="font-bold text-[#5C554C] uppercase">Price in CAD (Optional)</label>
                     <input
                       type="text"
                       value={editingProduct.price || ''}
                       onChange={(e) => setEditingProduct({ ...editingProduct, price: e.target.value })}
-                      placeholder="e.g. $1,890 or Request Quote"
+                      placeholder="e.g. $1,890 CAD or Request Quote"
                       className="w-full bg-[#FAF8F4] border border-[#EAE3D7] rounded-lg p-2 text-[#2F2D2A] font-mono"
                     />
                   </div>

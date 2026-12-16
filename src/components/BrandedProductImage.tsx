@@ -47,7 +47,7 @@ export const BrandedProductImage: React.FC<BrandedProductImageProps> = ({
         className={className}
       />
       <div
-        className={`pointer-events-none absolute ${posClass} z-10 bg-[#FAF8F4]/92 backdrop-blur-[2px] border border-[#B4925A]/45 rounded-[4px] shadow-xs ${
+        className={`pointer-events-none absolute ${posClass} z-10 bg-[#FAF8F4]/95 backdrop-blur-[2px] border border-[#B4925A]/50 rounded-[4px] shadow-xs ${
           compactBadge ? 'px-1.5 py-0.5' : 'px-2.5 py-1'
         }`}
       >
@@ -55,7 +55,7 @@ export const BrandedProductImage: React.FC<BrandedProductImageProps> = ({
           src={DEFAULT_BRAND_LOGO_URL}
           alt="North Haven"
           className={`${
-            compactBadge ? 'h-5 sm:h-6' : 'h-8 sm:h-9'
+            compactBadge ? 'h-6 sm:h-7' : 'h-9 sm:h-11'
           } w-auto object-contain mix-blend-multiply select-none`}
         />
       </div>

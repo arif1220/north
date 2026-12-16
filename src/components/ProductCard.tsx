@@ -86,12 +86,12 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onQuickView }
         <div className="flex items-center justify-between gap-2 pt-1">
           <div className="min-w-0">
             {priceInfo.hasNumericPrice ? (
-              <div className="flex items-baseline gap-1.5 flex-wrap">
-                <span className="text-[15px] font-semibold text-[#2F2D2A] tabular-nums">
+              <div className="flex items-baseline gap-x-1.5 gap-y-0.5 flex-wrap">
+                <span className="text-[14px] sm:text-[15px] font-semibold text-[#2F2D2A] tabular-nums whitespace-nowrap">
                   {priceInfo.discountedDisplay}
                 </span>
                 {priceInfo.discountActive && (
-                  <span className="text-[11px] text-[#8A8073] line-through tabular-nums">
+                  <span className="text-[11px] text-[#8A8073] line-through tabular-nums whitespace-nowrap">
                     {priceInfo.originalDisplay}
                   </span>
                 )}

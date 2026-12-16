@@ -517,7 +517,7 @@ function seedInitialDataIfEmpty() {
   const secCount = (db.prepare('SELECT COUNT(*) AS count FROM homepage_sections').get() as { count: number }).count;
   const pageCount = (db.prepare('SELECT COUNT(*) AS count FROM pages').get() as { count: number }).count;
   const siteSet = db.prepare('SELECT settings_json FROM site_settings WHERE id = 1').get() as { settings_json?: string } | undefined;
-  const aiSet = db.prepare('SELECT id FROM ai_settings WHERE id = 1').get();
+  const aiSet = db.prepare('SELECT settings_json FROM ai_settings WHERE id = 1').get() as { settings_json?: string } | undefined;
 
   runInTransaction(() => {
     // Seed or upgrade categories when initial or upgrading from pre-catalog DB
@@ -684,16 +684,17 @@ function seedInitialDataIfEmpty() {
     } else {
       const currentSettings = safeJsonParse<SiteSettings>(siteSet.settings_json, DEFAULT_SITE_SETTINGS);
       let changed = false;
-      if (currentSettings.header?.announcementText?.includes('|')) {
-        currentSettings.header.announcementText = 'Free Delivery Canada Wide';
+      if (!currentSettings.header?.announcementText || currentSettings.header.announcementText.includes('|') || /canada\s*wide/i.test(currentSettings.header.announcementText)) {
+        currentSettings.header = { ...currentSettings.header, announcementText: 'Free Delivery GTA' };
         changed = true;
       }
-      if (!currentSettings.header?.logoImageUrl) {
-        currentSettings.header = { ...currentSettings.header, logoImageUrl: '/assets/aistudio/image_59b37dc8.png' };
+      const NEW_LOGO_URL = '/assets/aistudio/93232c16-a26e-4271-a8f8-1c6e49fb4e04__1__2692e7aa.png';
+      if (!currentSettings.header?.logoImageUrl || currentSettings.header.logoImageUrl.includes('image_59b37dc8.png')) {
+        currentSettings.header = { ...currentSettings.header, logoImageUrl: NEW_LOGO_URL };
         changed = true;
       }
-      if (!currentSettings.footer?.logoImageUrl) {
-        currentSettings.footer = { ...currentSettings.footer, logoImageUrl: '/assets/aistudio/image_59b37dc8.png' };
+      if (!currentSettings.footer?.logoImageUrl || currentSettings.footer.logoImageUrl.includes('image_59b37dc8.png')) {
+        currentSettings.footer = { ...currentSettings.footer, logoImageUrl: NEW_LOGO_URL };
         changed = true;
       }
       if (!currentSettings.promo) {
@@ -713,7 +714,46 @@ function seedInitialDataIfEmpty() {
         JSON.stringify(DEFAULT_AI_SETTINGS),
         now
       );
+    } else {
+      const currentAi = safeJsonParse<AISettings>(aiSet.settings_json, DEFAULT_AI_SETTINGS);
+      if (currentAi.systemInstructions && /canada[- ]wide/i.test(currentAi.systemInstructions)) {
+        currentAi.systemInstructions = currentAi.systemInstructions.replace(/free\s+canada[- ]wide\s+delivery/gi, 'Free Delivery GTA');
+        db.prepare('UPDATE ai_settings SET settings_json = ?, updated_at = ? WHERE id = 1').run(
+          JSON.stringify(currentAi),
+          now
+        );
+      }
     }
+
+    // Migrate legacy Canada-wide delivery labels in existing SQLite rows to Free Delivery GTA
+    db.prepare(`
+      UPDATE homepage_sections
+      SET
+        title = replace(title, 'CANADA WIDE PROMISES', 'GTA DELIVERY PROMISES'),
+        content = replace(content, 'Free Delivery Canada Wide', 'Free Delivery GTA'),
+        updated_at = ?
+      WHERE title LIKE '%CANADA WIDE%' OR content LIKE '%Free Delivery Canada Wide%'
+    `).run(now);
+
+    db.prepare(`
+      UPDATE products
+      SET
+        description = replace(replace(description, 'Free Delivery Canada Wide', 'Free Delivery GTA'), 'Free Canada Delivery', 'Free Delivery GTA'),
+        lead_time = replace(replace(lead_time, 'Free Delivery Canada Wide', 'Free Delivery GTA'), 'Free Canada Delivery', 'Free Delivery GTA'),
+        features_json = replace(features_json, 'Free Delivery Canada Wide', 'Free Delivery GTA'),
+        specifications_json = replace(specifications_json, 'Free Delivery Canada Wide', 'Free Delivery GTA'),
+        updated_at = ?
+      WHERE description LIKE '%Canada%' OR lead_time LIKE '%Canada%' OR features_json LIKE '%Canada Wide%' OR specifications_json LIKE '%Canada Wide%'
+    `).run(now);
+
+    db.prepare(`
+      UPDATE pages
+      SET
+        content = replace(replace(replace(content, 'Free Delivery Canada Wide', 'Free Delivery GTA'), 'free delivery Canada wide', 'Free Delivery GTA'), 'Canada-wide deliveries', 'GTA deliveries'),
+        seo_description = replace(replace(seo_description, 'Free delivery Canada wide', 'Free delivery GTA'), 'Canada-wide', 'GTA'),
+        updated_at = ?
+      WHERE content LIKE '%Canada%' OR seo_description LIKE '%Canada%'
+    `).run(now);
   });
 }
 

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 
-export const DEFAULT_BRAND_LOGO_URL = '/assets/aistudio/image_59b37dc8.png';
+export const DEFAULT_BRAND_LOGO_URL = '/assets/aistudio/93232c16-a26e-4271-a8f8-1c6e49fb4e04__1__2692e7aa.png';
 
 interface BrandLogoProps {
   brandName?: string;
@@ -19,7 +19,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
 }) => {
   const [imgError, setImgError] = useState(false);
   const resolvedLogoUrl =
-    logoImageUrl && logoImageUrl.trim() !== ''
+    logoImageUrl && logoImageUrl.trim() !== '' && !logoImageUrl.includes('image_59b37dc8.png')
       ? logoImageUrl.trim()
       : DEFAULT_BRAND_LOGO_URL;
 
@@ -30,7 +30,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
         alt={tagline ? `${brandName} — ${tagline}` : brandName}
         onError={() => setImgError(true)}
         className={`${
-          compact ? 'h-12 sm:h-[58px]' : 'h-16 sm:h-20'
+          compact ? 'h-12 sm:h-[60px]' : 'h-16 sm:h-20'
         } w-auto object-contain mix-blend-multiply select-none`}
       />
     );

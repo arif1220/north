@@ -50,7 +50,7 @@ const CURATED_PRODUCTS: Product[] = [
       'Origin': 'Crafted in Canada'
     },
     availability: 'In Stock',
-    leadTime: 'Free Delivery Canada Wide',
+    leadTime: 'Free Delivery GTA',
     image: '/assets/images/hero_luna_sectional_1796358996933.jpg',
     gallery: [
       '/assets/images/hero_luna_sectional_1796358996933.jpg',
@@ -131,7 +131,7 @@ const CURATED_PRODUCTS: Product[] = [
       'Trial & Warranty': '120-Night Trial • 15-Year Warranty'
     },
     availability: 'In Stock',
-    leadTime: 'Free Delivery Canada Wide',
+    leadTime: 'Free Delivery GTA',
     image: '/assets/images/product_royal_mattress_1796358997224.jpg',
     gallery: [
       '/assets/images/product_royal_mattress_1796358997224.jpg',
@@ -170,7 +170,7 @@ const CURATED_PRODUCTS: Product[] = [
       'Cover': 'Removable Breathable Organic Blend'
     },
     availability: 'In Stock',
-    leadTime: 'Free Delivery Canada Wide',
+    leadTime: 'Free Delivery GTA',
     image: '/assets/images/product_cloud_mattress_1796358996894.jpg',
     gallery: [
       '/assets/images/product_cloud_mattress_1796358996894.jpg',
@@ -1299,7 +1299,7 @@ const CURATED_PRODUCTS: Product[] = [
       'Sizes': 'Twin, Double, Queen, King'
     },
     availability: 'In Stock',
-    leadTime: 'Free Delivery Canada Wide',
+    leadTime: 'Free Delivery GTA',
     image: '/assets/images/product_royal_mattress_1796358997224.jpg',
     gallery: [
       '/assets/images/product_royal_mattress_1796358997224.jpg',
@@ -1335,7 +1335,7 @@ const CURATED_PRODUCTS: Product[] = [
       'Origin': 'Made in Canada'
     },
     availability: 'In Stock',
-    leadTime: 'Free Delivery Canada Wide',
+    leadTime: 'Free Delivery GTA',
     image: '/assets/images/product_cloud_mattress_1796358996894.jpg',
     gallery: ['/assets/images/product_cloud_mattress_1796358996894.jpg'],
     isNew: true,
@@ -1495,7 +1495,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     type: 'hero',
     title: 'Elevate Your Space.\nElevate Your Life.',
     subtitle: 'Luxury furniture, complete bedroom suites, and hybrid mattresses crafted for unmatched comfort across Canada.',
-    content: 'Free Delivery Canada Wide • 120-Night Sleep Trial • 15-Year Warranty • Cash on Delivery Available',
+    content: 'Free Delivery GTA • 120-Night Sleep Trial • 15-Year Warranty • Cash on Delivery Available',
     image: '/assets/images/hero_luna_sectional_1796358996933.jpg',
     buttonText: 'SHOP NOW',
     buttonUrl: '/shop',
@@ -1509,7 +1509,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
     type: 'christmas_3d_banner',
     title: 'Christmas Atelier Offer — 10% Off All Products',
     subtitle: 'Celebrate the season with an automatic 10% Christmas discount across every sofa, sleeper sectional, orthopedic mattress, bedroom suite & dining set.',
-    content: '10% holiday discount applied automatically sitewide and at Cash on Delivery checkout · Free Delivery Canada Wide.',
+    content: '10% holiday discount applied automatically sitewide and at Cash on Delivery checkout · Free Delivery GTA.',
     buttonText: 'SHOP 10% OFF CATALOG',
     buttonUrl: '/shop',
     secondaryButtonText: 'MATTRESSES (10% OFF)',
@@ -1598,7 +1598,7 @@ export const DEFAULT_HOMEPAGE_SECTIONS: HomepageSection[] = [
   {
     id: 'sec-guarantees',
     type: 'guarantees',
-    title: 'CANADA WIDE PROMISES',
+    title: 'GTA DELIVERY PROMISES',
     subtitle: 'Peace of mind with every order',
     enabled: true,
     order: 11
@@ -1629,11 +1629,11 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   themeColorPrimary: '#2F2D2A',
   themeColorAccent: '#B4925A',
   header: {
-    announcementText: 'Free Delivery Canada Wide',
+    announcementText: 'Free Delivery GTA',
     showAnnouncement: true,
     logoText: 'NORTH HAVEN',
     logoSubtext: 'Dream in Luxury, Sleep in Comfort.',
-    logoImageUrl: '/assets/aistudio/image_59b37dc8.png',
+    logoImageUrl: '/assets/aistudio/93232c16-a26e-4271-a8f8-1c6e49fb4e04__1__2692e7aa.png',
     phoneNumber: '1.800.555.1234',
     whatsAppNumber: '+14389857452',
     enableSearch: true,
@@ -1683,7 +1683,7 @@ export const DEFAULT_SITE_SETTINGS: SiteSettings = {
   },
   footer: {
     logoText: 'NORTH HAVEN',
-    logoImageUrl: '/assets/aistudio/image_59b37dc8.png',
+    logoImageUrl: '/assets/aistudio/93232c16-a26e-4271-a8f8-1c6e49fb4e04__1__2692e7aa.png',
     aboutText: 'Luxury furniture and mattresses designed for better living.',
     address: '120 Norfinch Dr, North York, ON M3N, Canada',
     phone: '1.800.555.1234',
@@ -1749,7 +1749,7 @@ export const DEFAULT_AI_SETTINGS: AISettings = {
   welcomeMessage:
     'Hello! Welcome to North Haven. How can I help you choose the right sofa, bedroom suite (Felicia, Katrina, Ashford), bunk bed, dining set, or mattress today?',
   systemInstructions:
-    'You are the official Furniture & Sleep Concierge for NORTH HAVEN (northhavenca.com). Be warm, articulate, and helpful. Reference our full North Haven catalog: Sofas & Sectionals (Luna Modular Sectional, Norfinch NH-1226 Reversible Pull-Out Sleeper Sectional, St. Clair Power Reclining Set, Aria Linen Sofa, Yorkville Click-Clack Sofa Bed), Beds & Bedroom Suites (Felicia, Katrina, Charley, Jenna, Olivia, Ashford, Wellington, NH-2196 Winged Bed, NH-2334 Velvet Gold-Trim 4-Drawer Storage Bed, NH-2178 Shelved Storage Bed, Champagne Wingback LED Bed, North Haven Atelier Custom Scandi & Hydraulic Lift Beds), Bunk Beds & Bedframes (Muskoka Twin-Over-Full Staircase Bunk, Aurora Steel Bunk, NH-T51 Adjustable Steel Frame), Dining Sets (Calacatta Sintered Stone, NH-3201 High-Gloss Faux Marble, NH-3106 Classic Espresso, NH-3107 Extended Espresso, Montcalm Solid Oak, Vaughan Champagne Velvet Dining Chairs), Coffee Tables (Kensington 3-Piece Marble Set, Halifax Wood Set), Accent Chairs & Benches (Belgrave Lounge Chair, Eglinton Boucle Storage Bench), and Mattresses (Royal Comfort, Cloud Plush, Orthopedic Firm, NH-10" High-Density Canadian Foam). Mention our 120-night sleep trial, 15-year warranty, free Canada-wide delivery, and North York showroom at 120 Norfinch Dr.',
+    'You are the official Furniture & Sleep Concierge for NORTH HAVEN (northhavenca.com). Be warm, articulate, and helpful. Reference our full North Haven catalog: Sofas & Sectionals (Luna Modular Sectional, Norfinch NH-1226 Reversible Pull-Out Sleeper Sectional, St. Clair Power Reclining Set, Aria Linen Sofa, Yorkville Click-Clack Sofa Bed), Beds & Bedroom Suites (Felicia, Katrina, Charley, Jenna, Olivia, Ashford, Wellington, NH-2196 Winged Bed, NH-2334 Velvet Gold-Trim 4-Drawer Storage Bed, NH-2178 Shelved Storage Bed, Champagne Wingback LED Bed, North Haven Atelier Custom Scandi & Hydraulic Lift Beds), Bunk Beds & Bedframes (Muskoka Twin-Over-Full Staircase Bunk, Aurora Steel Bunk, NH-T51 Adjustable Steel Frame), Dining Sets (Calacatta Sintered Stone, NH-3201 High-Gloss Faux Marble, NH-3106 Classic Espresso, NH-3107 Extended Espresso, Montcalm Solid Oak, Vaughan Champagne Velvet Dining Chairs), Coffee Tables (Kensington 3-Piece Marble Set, Halifax Wood Set), Accent Chairs & Benches (Belgrave Lounge Chair, Eglinton Boucle Storage Bench), and Mattresses (Royal Comfort, Cloud Plush, Orthopedic Firm, NH-10" High-Density Canadian Foam). Mention our 120-night sleep trial, 15-year warranty, Free Delivery GTA, and North York showroom at 120 Norfinch Dr.',
   suggestedQuestions: [
     'Show me pull-out sleeper sectionals (NH-1226)',
     'Compare Felicia, Katrina, and Ashford Bedroom Suites',
@@ -1766,7 +1766,7 @@ export const DEFAULT_PAGES: CustomPage[] = [
     title: 'Our Story',
     slug: 'our-story',
     content:
-      'Founded in Canada with a passion for quiet luxury and restorative rest, North Haven crafts enduring sofas, pull-out sectionals, complete bedroom suites, bunk beds, sintered stone dining sets, and hybrid mattresses. Every silhouette combines kiln-dried hardwood joinery, OEKO-TEX certified textiles, and timeless proportions made for everyday living.\n\nVisit our flagship showroom at 120 Norfinch Dr, North York, or explore online with free delivery Canada wide.',
+      'Founded in Canada with a passion for quiet luxury and restorative rest, North Haven crafts enduring sofas, pull-out sectionals, complete bedroom suites, bunk beds, sintered stone dining sets, and hybrid mattresses. Every silhouette combines kiln-dried hardwood joinery, OEKO-TEX certified textiles, and timeless proportions made for everyday living.\n\nVisit our flagship showroom at 120 Norfinch Dr, North York, or explore online with Free Delivery GTA.',
     seoTitle: 'Our Story | North Haven Fine Furniture',
     seoDescription: 'Discover the craftsmanship, Canadian heritage, and materials behind North Haven furniture and mattresses.',
     published: true,
@@ -1777,7 +1777,7 @@ export const DEFAULT_PAGES: CustomPage[] = [
     title: 'Why Choose North Haven',
     slug: 'why-choose-us',
     content:
-      '• Premium Materials: Kiln-dried birch, solid white oak, walnut veneers, Calacatta sintered stone, and breathable performance fabrics.\n• 120-Night Sleep Trial: Test any North Haven mattress at home with confidence.\n• 15-Year Warranty: Long-term protection covering structural frames and coil systems.\n• Free Delivery Canada Wide: Direct white-glove and courier options coast to coast.',
+      '• Premium Materials: Kiln-dried birch, solid white oak, walnut veneers, Calacatta sintered stone, and breathable performance fabrics.\n• 120-Night Sleep Trial: Test any North Haven mattress at home with confidence.\n• 15-Year Warranty: Long-term protection covering structural frames and coil systems.\n• Free Delivery GTA: Fast white-glove and courier delivery across the Greater Toronto Area.',
     seoTitle: 'Why Choose Us | North Haven',
     seoDescription: 'Learn why thousands of Canadian households trust North Haven for sofas, mattresses, and bedroom furniture.',
     published: true,
@@ -1801,7 +1801,7 @@ export const DEFAULT_PAGES: CustomPage[] = [
     content:
       'Once your furniture or mattress dispatches from our North York warehouse, our logistics coordinator sends an SMS and email tracking link with your delivery window. For live updates, call 1.800.555.1234 or message our showroom team on WhatsApp with your order reference.',
     seoTitle: 'Track My Order | North Haven',
-    seoDescription: 'Check dispatch and Canada-wide delivery updates for your North Haven furniture order.',
+    seoDescription: 'Check dispatch and GTA delivery updates for your North Haven furniture order.',
     published: true,
     updatedAt: new Date().toISOString()
   },
@@ -1821,9 +1821,9 @@ export const DEFAULT_PAGES: CustomPage[] = [
     title: 'Shipping Information',
     slug: 'shipping-information',
     content:
-      'North Haven offers Free Delivery Canada Wide on furniture and mattress orders. In-stock GTA orders typically arrive within 2–5 business days via white-glove or doorstep courier, while coast-to-coast shipments arrive in 5–10 business days.',
+      'North Haven offers Free Delivery GTA on furniture and mattress orders across Toronto, North York, Mississauga, Brampton, Vaughan, Markham, and Richmond Hill. In-stock GTA orders typically arrive within 2–5 business days via white-glove or doorstep courier.',
     seoTitle: 'Shipping Information | North Haven',
-    seoDescription: 'Free delivery Canada wide details and Greater Toronto Area white-glove service.',
+    seoDescription: 'Free Delivery GTA details and Greater Toronto Area white-glove service.',
     published: true,
     updatedAt: new Date().toISOString()
   },
@@ -1854,7 +1854,7 @@ export const DEFAULT_PAGES: CustomPage[] = [
     title: 'Privacy Policy',
     slug: 'privacy-policy',
     content:
-      'North Haven respects your privacy and collects only the contact details required to fulfill furniture consultations, showroom appointments, and Canada-wide deliveries. We never sell or rent customer information.',
+      'North Haven respects your privacy and collects only the contact details required to fulfill furniture consultations, showroom appointments, and GTA deliveries. We never sell or rent customer information.',
     seoTitle: 'Privacy Policy | North Haven',
     seoDescription: 'Privacy practices for North Haven Fine Furniture customers.',
     published: true,

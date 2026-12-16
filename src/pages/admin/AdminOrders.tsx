@@ -121,9 +121,9 @@ export const AdminOrders: React.FC = () => {
         price:
           unitPrice > 0
             ? resolvedPromo.enabled
-              ? `$${unitPrice.toLocaleString()} (${resolvedPromo.discountPercent}% Off)`
-              : `$${unitPrice.toLocaleString()}`
-            : prod.price || 'Quote',
+              ? `$${unitPrice.toLocaleString('en-CA')} CAD (${resolvedPromo.discountPercent}% Off)`
+              : `$${unitPrice.toLocaleString('en-CA')} CAD`
+            : prod.price || 'Quote (CAD)',
         unitPrice,
         quantity: qty,
         image: prod.image
@@ -361,9 +361,9 @@ export const AdminOrders: React.FC = () => {
                         <span className="text-[11px] font-mono text-[#7A7165]">({it.sku})</span> ×{' '}
                         <strong className="tabular-nums">{it.quantity}</strong>
                       </span>
-                      <span className="font-semibold text-[#2F2D2A] tabular-nums">
+                      <span className="font-semibold text-[#2F2D2A] tabular-nums whitespace-nowrap">
                         {it.unitPrice > 0
-                          ? `$${(it.unitPrice * it.quantity).toLocaleString()}`
+                          ? `$${(it.unitPrice * it.quantity).toLocaleString('en-CA')} CAD`
                           : it.price}
                       </span>
                     </div>
@@ -592,8 +592,8 @@ export const AdminOrders: React.FC = () => {
                             }}
                             className="w-12 bg-[#FAF8F4] border border-[#EAE3D7] rounded px-1.5 py-0.5 text-center tabular-nums"
                           />
-                          <span className="font-bold tabular-nums w-20 text-right">
-                            ${((Number(it.unitPrice) || 0) * it.quantity).toLocaleString()}
+                          <span className="font-bold tabular-nums w-24 text-right whitespace-nowrap">
+                            ${((Number(it.unitPrice) || 0) * it.quantity).toLocaleString('en-CA')} CAD
                           </span>
                           <button
                             type="button"

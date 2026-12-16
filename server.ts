@@ -3,7 +3,16 @@ import express from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
 import { createApiRouter } from './server/routes/api.js';
-import { closeDatabase } from './server/db.js';
+import { closeDatabase, listCategories, listPages, listProducts } from './server/db.js';
+
+function escapeXml(str: string): string {
+  return str
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
 
 async function startServer() {
   const app = express();
@@ -21,6 +30,71 @@ async function startServer() {
 
   // Mount North Haven SQLite-backed REST API
   app.use('/api', createApiRouter());
+
+  // Dynamic Search-Engine Sitemap covering all categories, CMS pages, and published products
+  app.get('/sitemap.xml', (_req, res) => {
+    const baseUrl = 'https://northhavenca.com';
+    const today = new Date().toISOString().slice(0, 10);
+    const categories = listCategories();
+    const pages = listPages(false);
+    const products = listProducts(false);
+
+    const staticUrls = [
+      { loc: `${baseUrl}/`, changefreq: 'daily', priority: '1.0' },
+      { loc: `${baseUrl}/shop`, changefreq: 'daily', priority: '0.95' },
+      { loc: `${baseUrl}/showroom`, changefreq: 'weekly', priority: '0.85' },
+      { loc: `${baseUrl}/contact`, changefreq: 'monthly', priority: '0.75' }
+    ];
+
+    const categoryUrls = categories.map((cat) => ({
+      loc: `${baseUrl}/category/${encodeURIComponent(cat.slug)}`,
+      changefreq: 'weekly',
+      priority: '0.88',
+      image: cat.image,
+      title: cat.name
+    }));
+
+    const pageUrls = pages.map((pg) => ({
+      loc: `${baseUrl}/page/${encodeURIComponent(pg.slug)}`,
+      changefreq: 'monthly',
+      priority: '0.7'
+    }));
+
+    const productUrls = products.map((prod) => ({
+      loc: `${baseUrl}/product/${encodeURIComponent(prod.slug)}`,
+      changefreq: 'weekly',
+      priority: '0.82',
+      image: prod.image,
+      title: prod.name
+    }));
+
+    const entries = [...staticUrls, ...categoryUrls, ...pageUrls, ...productUrls];
+    const xmlLines = [
+      '<?xml version="1.0" encoding="UTF-8"?>',
+      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">',
+      ...entries.map((entry) => {
+        const imgPath = 'image' in entry && entry.image ? String(entry.image) : '';
+        const absImg = imgPath
+          ? imgPath.startsWith('http')
+            ? imgPath
+            : `${baseUrl}${imgPath.startsWith('/') ? imgPath : `/${imgPath}`}`
+          : '';
+        const imgBlock = absImg
+          ? `\n    <image:image>\n      <image:loc>${escapeXml(absImg)}</image:loc>${
+              'title' in entry && entry.title
+                ? `\n      <image:title>${escapeXml(String(entry.title))}</image:title>`
+                : ''
+            }\n    </image:image>`
+          : '';
+        return `  <url>\n    <loc>${escapeXml(entry.loc)}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${entry.changefreq}</changefreq>\n    <priority>${entry.priority}</priority>${imgBlock}\n  </url>`;
+      }),
+      '</urlset>'
+    ];
+
+    res.setHeader('Content-Type', 'application/xml; charset=utf-8');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.status(200).send(xmlLines.join('\n'));
+  });
 
   // Static uploads & public assets
   const uploadsDir = path.resolve(process.cwd(), 'public', 'uploads');

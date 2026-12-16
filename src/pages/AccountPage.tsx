@@ -155,7 +155,7 @@ export const AccountPage: React.FC = () => {
             </span>
             <h1 className="font-serif text-2xl font-normal">Customer Account &amp; Orders</h1>
             <p className="text-xs text-[#C7BEB2]">
-              Track your Cash on Delivery orders and save your Canada-wide delivery address.
+              Track your Cash on Delivery orders and save your GTA delivery address.
             </p>
           </div>
 
@@ -552,9 +552,9 @@ export const AccountPage: React.FC = () => {
                           <span>
                             {item.name} <span className="text-[#7A7165]">× {item.quantity}</span>
                           </span>
-                          <span className="font-semibold tabular-nums">
+                          <span className="font-semibold tabular-nums whitespace-nowrap">
                             {item.unitPrice > 0
-                              ? `$${(item.unitPrice * item.quantity).toLocaleString()}`
+                              ? `$${(item.unitPrice * item.quantity).toLocaleString('en-CA')} CAD`
                               : item.price}
                           </span>
                         </div>

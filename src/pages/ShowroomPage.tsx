@@ -1,11 +1,23 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { ShowroomSection } from '../components/ShowroomSection';
+import { SEOHead } from '../components/SEOHead';
 import { ShieldCheck, Sparkles, Navigation } from 'lucide-react';
 
 export const ShowroomPage: React.FC = () => {
   return (
     <div className="space-y-12 pb-16 font-sans">
+      <SEOHead
+        title="North York & Toronto Furniture Showroom | North Haven"
+        description="Visit the North Haven showroom at 120 Norfinch Dr, North York, ON. Test custom sectionals, beds & Canadian mattresses 7 days a week."
+        schema={{
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://northhavenca.com/' },
+            { '@type': 'ListItem', position: 2, name: 'Showroom', item: 'https://northhavenca.com/showroom' }
+          ]
+        }}
+      />
       {/* Banner */}
       <motion.div
         initial={{ opacity: 0, y: -16 }}

@@ -812,9 +812,9 @@ export const Christmas3DBanner: React.FC<Christmas3DBannerProps> = ({ section })
               </div>
               <div className="border-l border-[#EAE3D7] pl-4">
                 <div className="font-serif text-xl sm:text-2xl font-semibold text-[#2F2D2A] tabular-nums">
-                  $0
+                  $0 CAD
                 </div>
-                <div className="text-[11px] text-[#6D655C] mt-0.5">Canada Delivery</div>
+                <div className="text-[11px] text-[#6D655C] mt-0.5">GTA Delivery</div>
               </div>
             </div>
 
@@ -886,7 +886,7 @@ export const Christmas3DBanner: React.FC<Christmas3DBannerProps> = ({ section })
                 {resolvedPromo.enabled ? `${resolvedPromo.discountPercent}% Off All Products` : resolvedPromo.title}
               </div>
               <p className="text-xs text-[#5C554C] max-w-sm">
-                North Haven Atelier Event — {resolvedPromo.enabled ? `${resolvedPromo.discountPercent}% savings applied across our entire Canadian catalog.` : 'Website Cash on Delivery booking across Canada.'}
+                North Haven Atelier Event — {resolvedPromo.enabled ? `${resolvedPromo.discountPercent}% savings applied across our entire Canadian catalog.` : 'Website Cash on Delivery booking with Free Delivery GTA.'}
               </p>
             </div>
           ) : (

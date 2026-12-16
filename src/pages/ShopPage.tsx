@@ -4,6 +4,7 @@ import { motion } from 'motion/react';
 import { useCMS } from '../context/CMSContext';
 import { ProductCard } from '../components/ProductCard';
 import { BrandedProductImage } from '../components/BrandedProductImage';
+import { SEOHead } from '../components/SEOHead';
 import { formatChristmasPrice } from '../utils/pricing';
 import { Product } from '../types';
 import { useCart } from '../context/CartContext';
@@ -88,8 +89,59 @@ export const ShopPage: React.FC = () => {
     setSelectedMaterial('');
   };
 
+  const activeCategoryObj = categories.find(
+    (c) =>
+      c.slug.toLowerCase() === selectedCategory.toLowerCase() ||
+      c.name.toLowerCase() === selectedCategory.toLowerCase()
+  );
+
+  const seoTitle = activeCategoryObj
+    ? `${activeCategoryObj.name} Canada (CAD) | North Haven`
+    : search
+      ? `Search "${search}" Furniture (CAD) | North Haven`
+      : 'Luxury Furniture & Mattresses Catalog (CAD) | North Haven';
+
+  const seoDescription = activeCategoryObj
+    ? `Shop ${activeCategoryObj.name} at North Haven in Canadian Dollars (CAD). Free delivery GTA, Cash on Delivery checkout & North York showroom support.`
+    : 'Browse 570+ luxury sofas, sectionals, bedroom suites, bunk beds, dining sets & Canadian mattresses in CAD with free delivery GTA.';
+
+  const shopSchema = useMemo(
+    () => [
+      {
+        '@type': 'CollectionPage',
+        name: activeCategoryObj ? activeCategoryObj.name : 'North Haven Furniture & Mattresses Catalog',
+        description: seoDescription,
+        numberOfItems: filteredProducts.length
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://northhavenca.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Shop', item: 'https://northhavenca.com/shop' },
+          ...(activeCategoryObj
+            ? [
+                {
+                  '@type': 'ListItem',
+                  position: 3,
+                  name: activeCategoryObj.name,
+                  item: `https://northhavenca.com/category/${activeCategoryObj.slug}`
+                }
+              ]
+            : [])
+        ]
+      }
+    ],
+    [activeCategoryObj, seoDescription, filteredProducts.length]
+  );
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 font-sans">
+      <SEOHead
+        title={seoTitle}
+        description={seoDescription}
+        image={activeCategoryObj?.image || '/assets/images/hero_luna_sectional_1796358996933.jpg'}
+        schema={shopSchema}
+      />
       {/* Page Header */}
       <div className="border-b border-stone-200 pb-8 mb-8">
         <span className="text-[11px] font-bold tracking-[0.25em] text-[#c5a880] uppercase block">

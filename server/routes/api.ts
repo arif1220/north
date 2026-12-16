@@ -605,7 +605,7 @@ export function createApiRouter() {
       if (!apiKey) {
         const fallbackIds = publishedProducts.slice(0, 3).map(p => p.id);
         const fallbackReply =
-          'Welcome to North Haven Fine Furniture! Add any furniture or mattress to your website Cart to book with Cash on Delivery (Free Delivery Canada Wide). For Customer Support only, reach our team on WhatsApp (+1 438-985-7452) or visit 120 Norfinch Dr, North York.';
+          'Welcome to North Haven Fine Furniture! Add any furniture or mattress to your website Cart to book with Cash on Delivery (Free Delivery GTA). For Customer Support only, reach our team on WhatsApp (+1 438-985-7452) or visit 120 Norfinch Dr, North York.';
         logAIConversation(userMessage, fallbackReply, fallbackIds);
         return res.json({ reply: fallbackReply, recommendedProductIds: fallbackIds });
       }
@@ -635,7 +635,7 @@ INSTRUCTIONS FOR AI:
 1. You are North Haven's luxury furniture showroom expert at 120 Norfinch Dr, North York, ON.
 2. ONLY recommend real products from the live catalog above.
 3. Include specific product names, materials, and exact dimensions in your answer.
-4. Orders are booked strictly on our website via "Add to Cart" -> "Book Order · Cash on Delivery" with Free Delivery Canada Wide. WhatsApp (+1 438-985-7452) is strictly for Customer Support only—never instruct customers to place orders on WhatsApp.
+4. Orders are booked strictly on our website via "Add to Cart" -> "Book Order · Cash on Delivery" with Free Delivery GTA. WhatsApp (+1 438-985-7452) is strictly for Customer Support only—never instruct customers to place orders on WhatsApp.
 5. When recommending products, append an array of recommended product IDs at the very end formatted as: [[RECOMMENDED_IDS: ["nh-101", "nh-103"]]]`;
 
       const contents: string[] = [];

@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { useCMS } from '../context/CMSContext';
 import { ProductCard } from '../components/ProductCard';
 import { ShowroomSection } from '../components/ShowroomSection';
+import { SEOHead } from '../components/SEOHead';
 import { Bot } from 'lucide-react';
 
 export const CustomPageView: React.FC = () => {
@@ -27,6 +28,28 @@ export const CustomPageView: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-transparent font-sans pb-16 text-[#2F2D2A]">
+      <SEOHead
+        title={page.seoTitle || `${page.title} | North Haven Canada`}
+        description={
+          page.seoDescription ||
+          page.metaDescription ||
+          `${page.title} — North Haven Fine Furniture & Mattresses Canada. Priced in CAD with Free Delivery GTA.`
+        }
+        schema={[
+          {
+            '@type': 'WebPage',
+            name: page.title,
+            url: `https://northhavenca.com/page/${page.slug}`
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://northhavenca.com/' },
+              { '@type': 'ListItem', position: 2, name: page.title, item: `https://northhavenca.com/page/${page.slug}` }
+            ]
+          }
+        ]}
+      />
       {/* Page Header */}
       <div className="bg-[#2F2D2A] text-white py-12 px-4 text-center border-b border-[#B4925A]">
         <div className="max-w-4xl mx-auto space-y-2">

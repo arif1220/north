@@ -111,9 +111,9 @@ export const CartDrawer: React.FC = () => {
           price:
             discountedUnit > 0
               ? promoActive && discountPercent > 0
-                ? `$${discountedUnit.toLocaleString()} (${discountPercent}% Off)`
-                : `$${discountedUnit.toLocaleString()}`
-              : i.product.price || 'Custom Quote',
+                ? `$${discountedUnit.toLocaleString('en-CA')} CAD (${discountPercent}% Off)`
+                : `$${discountedUnit.toLocaleString('en-CA')} CAD`
+              : i.product.price || 'Custom Quote (CAD)',
           unitPrice: discountedUnit,
           quantity: i.quantity,
           image: i.product.image
@@ -192,7 +192,7 @@ export const CartDrawer: React.FC = () => {
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-[#6D655C]">Delivery</span>
-                  <span className="font-semibold text-[#2F2D2A]">FREE (Canada Wide)</span>
+                  <span className="font-semibold text-[#2F2D2A]">FREE (GTA)</span>
                 </div>
                 <div className="flex items-center justify-between pt-1 border-t border-[#EAE3D7]">
                   <span className="font-semibold text-[#2F2D2A]">Amount Due on Delivery</span>
@@ -313,14 +313,14 @@ export const CartDrawer: React.FC = () => {
                           </div>
 
                           <div className="text-right">
-                            <span className="text-sm font-semibold text-[#2F2D2A] tabular-nums block">
+                            <span className="text-sm font-semibold text-[#2F2D2A] tabular-nums block whitespace-nowrap">
                               {unitNum > 0
-                                ? `$${(unitNum * quantity).toLocaleString()}`
+                                ? `$${(unitNum * quantity).toLocaleString('en-CA')} CAD`
                                 : pInfo.discountedDisplay}
                             </span>
                             {pInfo.discountActive && pInfo.originalNum > 0 && (
                               <span className="text-[10px] text-[#8A8073] line-through tabular-nums">
-                                ${(pInfo.originalNum * quantity).toLocaleString()}
+                                ${(pInfo.originalNum * quantity).toLocaleString('en-CA')} CAD
                               </span>
                             )}
                           </div>
@@ -426,7 +426,7 @@ export const CartDrawer: React.FC = () => {
                   <div className="bg-[#FAF8F4] border border-[#EAE3D7] rounded-sm px-3 py-2 flex items-center gap-2 text-[11px] text-[#5C554C]">
                     <Truck className="w-4 h-4 text-[#B4925A] shrink-0" />
                     <span>
-                      <strong className="text-[#2F2D2A]">Cash on Delivery:</strong> Free Canada-wide shipping. Pay at your doorstep.
+                      <strong className="text-[#2F2D2A]">Cash on Delivery:</strong> Free GTA delivery. Pay at your doorstep.
                     </span>
                   </div>
 
@@ -435,7 +435,7 @@ export const CartDrawer: React.FC = () => {
                     disabled={submitting}
                     className="w-full bg-[#2F2D2A] hover:bg-[#1E1C1A] text-white py-2.5 rounded-sm text-xs font-semibold uppercase tracking-wider cursor-pointer disabled:opacity-50"
                   >
-                    {submitting ? 'Confirming Order...' : `Confirm Order · $${subtotal.toLocaleString()} COD`}
+                    {submitting ? 'Confirming Order...' : `Confirm Order · $${subtotal.toLocaleString('en-CA')} CAD (COD)`}
                   </button>
                 </form>
               )}
@@ -466,7 +466,7 @@ export const CartDrawer: React.FC = () => {
             </div>
             <p className="text-[11px] text-[#7D7469]">
               {promoActive && discountPercent > 0 ? `${discountPercent}% ${promoTitle} Applied • ` : ''}
-              Free Delivery Canada Wide • Book Exclusively on Website
+              Free Delivery GTA • Book Exclusively on Website
             </p>
 
             <div className="space-y-2 pt-1">
